@@ -1,0 +1,80 @@
+---
+title: "AI:GO 2.0 leva agentes ao PC, mas modo local exige memória e cuidado com permissões"
+seoTitle: "AI:GO 2.0 roda IA local com agentes e limites de hardware"
+excerpt: "App gratuito da Lablup reúne modelos locais e edição de arquivos. Uso de nuvem é opcional; desempenho e isolamento dependem da máquina e do sistema."
+category: ia
+subcategory: ferramentas
+date: "2026-11-28T10:20:00-03:00"
+featured: false
+kicker: "IA no computador"
+author: "nicholas"
+cover: "/images/posts/lablup-aigo-2-ia-local-agentes/cover.jpg"
+coverAlt: "Tela do AI:GO com interface clara em coreano, menu lateral, campo de conversa e indicadores de memória na parte inferior."
+coverCredit: "Lablup / Divulgação; captura de tela"
+cover_source: real
+---
+
+A Lablup anunciou em **27 de novembro** o **AI:GO 2.0**, aplicativo gratuito para executar modelos de inteligência artificial no próprio computador e trabalhar com arquivos em uma pasta escolhida pelo usuário. A proposta reúne conversa, imagens, transcrição e agentes em um só programa. Não significa, porém, que qualquer PC rode qualquer modelo ou que todas as funções dispensem conexão externa.
+
+O [comunicado oficial](https://www.lablup.com/press/2026-11-lablup-launches-ai-go-v2) apresenta a nova fase do produto mostrado na CES 2026 como Backend.AI:GO. A data é do anúncio: o instalador estável destacado no site, versão 2.0.3, já havia sido [publicado no GitHub em 25 de novembro](https://github.com/lablup/backend.ai-go-releases/releases/tag/v2.0.3). Não se trata de um binário que apareceu pela primeira vez no dia 27.
+
+<Verdict overrated="Confundir aplicativo gratuito e execução local com custo zero e segurança automática" underrated="Escolher um modelo que caiba na memória e limitar a pasta que o agente pode alterar" />
+
+## O que o aplicativo reúne
+
+Segundo a Lablup, a tela principal aceita conversa de texto, geração de imagens, transcrição de fala e tradução de documentos. Um teste de desempenho integrado ajuda a comparar a velocidade de modelos no computador utilizado. É uma medição para orientar a escolha naquela máquina, não uma garantia de qualidade das respostas.
+
+O recurso Cowork começa quando o usuário anexa uma pasta de trabalho. O agente pode ler e editar arquivos nessa área, com aplicações como organização de documentos, análise de dados e alterações em código. O Squad distribui tarefas entre agentes com papéis diferentes. São funções descritas pela fabricante e pela [cobertura do ZDNet Korea](https://zdnet.co.kr/view/?no=20261127153208), sem teste prático da nossa redação.
+
+A [página do produto](https://go.backend.ai/en/) também informa que o programa consegue aproveitar modelos já guardados por Ollama, LM Studio ou Hugging Face sem copiar novamente os arquivos. Para quem já mantém uma biblioteca local, isso pode reduzir downloads e ocupação duplicada. A compatibilidade do modelo e do mecanismo de execução ainda precisa ser conferida.
+
+## Local é uma escolha, não uma propriedade de toda sessão
+
+A distinção mais importante está no [FAQ oficial](https://go.backend.ai/en/manual/reference/faq/). Depois de baixar o modelo, é possível conversar e trabalhar offline com execução local. Baixar modelos, pesquisar na web e chamar provedores de nuvem exigem internet.
+
+O mesmo aplicativo permite selecionar serviços externos. Nessa situação, a documentação informa que o pedido e o contexto anexado naquela interação são enviados à API do provedor escolhido. Portanto, ter o AI:GO instalado não prova, sozinho, que um documento permanece no computador. O usuário precisa conferir o modelo ativo e as conexões habilitadas antes de trabalhar com dados sensíveis.
+
+O aplicativo não exige cadastro e o download é gratuito. Serviços pagos de nuvem conectados por opção continuam sujeitos à cobrança correspondente. Além disso, cada modelo tem sua própria licença: a permissão de usar o programa comercialmente não substitui a leitura dos termos do modelo escolhido.
+
+## A memória define o tamanho da experiência
+
+A documentação de instalação informa mínimo de **8 GB de RAM** e recomenda **16 GB ou mais**. O repositório oficial ressalta que a necessidade varia com o modelo e o tamanho do contexto. Os pesos, o mecanismo de execução e a memória usada durante a conversa precisam caber na RAM, na memória unificada ou na memória da GPU disponível.
+
+Isso impede tratar o requisito mínimo como promessa de desempenho confortável para qualquer tarefa. Manter navegador, editor e outras aplicações abertos também disputa os recursos da máquina. Antes de comprar hardware, faz mais sentido experimentar um modelo pequeno com documentos sem informação sensível e observar velocidade e consumo de memória.
+
+| Plataforma ou recurso | Condição a conferir |
+| --- | --- |
+| Mac | macOS 15 ou posterior e Apple Silicon; sem versão nativa para Mac Intel |
+| Windows | Aplicativo para Windows 10/11 de 64 bits; isolamento exige checagem separada |
+| Linux | Página de instalação atual informa glibc 2.39 ou mais recente para os binários publicados |
+| Modelos locais | Precisam caber na memória junto do mecanismo de execução e do contexto |
+
+O [guia de instalação](https://go.backend.ai/en/manual/getting-started/installation/) é especialmente relevante no Linux. Embora o FAQ mencione Ubuntu 22.04, o guia detalhado informa que essa distribuição tem glibc abaixo do piso dos binários publicados e orienta outra forma de implantação. Não basta ler apenas a lista resumida de sistemas.
+
+## Isolamento reduz acesso, não elimina erro
+
+A Lablup afirma integrar o Microsoft Execution Containers, ou MXC, para limitar a execução de Python e comandos de terminal. Segundo a empresa, o código trabalha na pasta de isolamento designada, com acesso externo e rede bloqueados por padrão. A marca também declara exigir aprovação para ações sensíveis, como pagamentos, envios e exclusões.
+
+Há uma diferença entre suporte do aplicativo e suporte desse isolamento. A documentação da Microsoft para [execução por ProcessContainer no Windows](https://learn.microsoft.com/en-us/windows/apps/develop/mxc/quickstart) exige Windows 11, versão 24H2 ou posterior, em ambiente compatível. Assim, a lista Windows 10/11 do aplicativo não comprova proteção equivalente em todas as instalações.
+
+A própria [Microsoft explica](https://learn.microsoft.com/en-us/windows/apps/develop/mxc/) que os controles variam conforme versão, sistema e mecanismo de isolamento. Conter o código não torna corretos seus resultados nem inofensivas as ações permitidas. Uma pasta autorizada ainda pode conter arquivos importantes; cópia de segurança e revisão das alterações continuam necessárias. Não auditamos a implementação do AI:GO.
+
+## O que isso significa no Brasil
+
+O download gratuito está disponível pelo site oficial consultado em 28 de novembro, sem uma assinatura obrigatória em reais para o uso local descrito. O custo que permanece é o computador capaz de executar o modelo desejado. Conectar APIs pagas acrescenta outra conta, que não deve ser confundida com a gratuidade do aplicativo.
+
+Para quem já tem um PC compatível, o caminho mais prudente é começar com uma pasta de cópias e medir o comportamento antes de migrar trabalho importante. Nosso [guia sobre 16 GB ou 32 GB de RAM](https://www.thezero.com.br/noticia/ram-16-ou-32-gb-2026) ajuda a pensar na disputa de memória entre aplicações, mas não constitui uma tabela de desempenho do AI:GO.
+
+O ganho potencial é escolher onde processar dados e reunir ferramentas locais. O limite é que modelo, memória e permissões continuam exigindo decisões do usuário. Um programa gratuito não transforma um computador limitado em estação de IA nem dispensa conferir para onde cada tarefa envia informação.
+
+<Rule>Antes de entregar uma pasta à IA, confira o modelo ativo, a memória disponível e quais alterações foram autorizadas.</Rule>
+
+## Fontes
+
+- [Lablup: anúncio do AI:GO 2.0 em 27 de novembro](https://www.lablup.com/press/2026-11-lablup-launches-ai-go-v2).
+- [AI:GO: funções e download oficial](https://go.backend.ai/en/).
+- [AI:GO: FAQ sobre gratuidade, privacidade e modelos](https://go.backend.ai/en/manual/reference/faq/).
+- [AI:GO: instalação e requisitos por plataforma](https://go.backend.ai/en/manual/getting-started/installation/).
+- [Lablup no GitHub: versão estável 2.0.3 publicada em 25 de novembro](https://github.com/lablup/backend.ai-go-releases/releases/tag/v2.0.3).
+- [Microsoft: limites do MXC e requisitos do ProcessContainer](https://learn.microsoft.com/en-us/windows/apps/develop/mxc/quickstart).
+- [ZDNet Korea: cobertura do anúncio de 27 de novembro](https://zdnet.co.kr/view/?no=20261127153208).
