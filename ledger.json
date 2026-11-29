@@ -3392,6 +3392,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgUOjlOkZzn",
       "story": "https://www.instagram.com/stories/hello.the.zero/4040918909670183621",
       "reel": "https://www.instagram.com/reel/DgUQKlxPRPA/"
+    },
+    "jogos-29-novembro-orion-wolf-winx": {
+      "article_url": "https://www.thezero.com.br/noticia/jogos-29-novembro-orion-wolf-winx",
+      "pr": 705,
+      "commit": "ad6cb0f73a3ef62d626a7be1e3c8362e34dac137",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/jogos-29-novembro-orion-wolf-winx.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/jogos-29-novembro-orion-wolf-winx.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/jogos-29-novembro-orion-wolf-winx-story.jpg",
+      "ig": "https://www.instagram.com/p/DgUjlb1jYSt/",
+      "slug": "jogos-29-novembro-orion-wolf-winx",
+      "updated_at": "2026-11-29T09:55:13Z"
     }
   }
 }
