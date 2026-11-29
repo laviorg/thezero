@@ -3420,6 +3420,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgUuOycHGIs",
       "story": "https://www.instagram.com/stories/hello.the.zero/4041058222210900665",
       "reel": "https://www.instagram.com/reel/DgUv_78ICQj/"
+    },
+    "qwen-code-memoria-worktrees-provedores": {
+      "article_url": "https://www.thezero.com.br/noticia/qwen-code-memoria-worktrees-provedores",
+      "pr": 707,
+      "commit": "f55fe2379f9fb8c4159cd58eef2fa25a2da7554f",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/qwen-code-memoria-worktrees-provedores.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/qwen-code-memoria-worktrees-provedores.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/qwen-code-memoria-worktrees-provedores-story.jpg",
+      "ig": "https://www.instagram.com/p/DgU8TBEoAHu/",
+      "slug": "qwen-code-memoria-worktrees-provedores",
+      "updated_at": "2026-11-29T13:31:08Z"
     }
   }
 }
