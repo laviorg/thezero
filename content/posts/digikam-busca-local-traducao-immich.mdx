@@ -1,0 +1,81 @@
+---
+title: "digiKam 9.2 ganha busca com IA local, mas tradução opcional usa internet"
+seoTitle: "digiKam 9.2 tem busca local e tradução opcional online"
+seoDescription: "digiKam 9.2 transforma frases em filtros de fotos e integra Immich. Modelo roda no PC, mas a tradução opcional da consulta chama serviço online."
+excerpt: "Organizador transforma frases em filtros e integra Immich. A inferência roda no computador; a tradução opcional da consulta usa serviço online."
+category: aplicativos
+subcategory: criacao
+date: "2026-11-29T10:42:58-03:00"
+featured: false
+kicker: "Aplicativos · fotografia"
+author: "nicholas"
+cover: "/images/posts/digikam-busca-local-traducao-immich/cover.jpg"
+coverAlt: "Janela de busca avançada do digiKam com consulta em inglês no alto, opção de tradução marcada e filtros de data, avaliação por estrelas e etiquetas coloridas."
+coverCredit: "digiKam Team / CC BY-SA 4.0. Captura do manual, convertida para JPEG."
+---
+
+O **digiKam 9.2.0**, anunciado pela equipe neste domingo, 29 de novembro, passa a transformar pedidos escritos em filtros para procurar fotos e vídeos. A versão estável também ganha integração com servidores Immich e abandona o suporte a MySQL em favor de MariaDB. É uma atualização que facilita encontrar o acervo, mas pede atenção antes de migrar uma instalação antiga.
+
+Há uma ressalva importante para quem pretende pesquisar em português. O [anúncio oficial](https://www.digikam.org/news/2026-11-29-9.2.0_release_announcement/) descreve o modelo como local. Isso vale para a inferência, não para toda configuração possível: a tradução opcional da consulta para inglês usa um serviço online no código da versão. Para o leitor brasileiro, essa diferença vale mais que chamar tudo de busca privada.
+
+![Janela de busca avançada do digiKam com consulta em inglês no alto, opção de tradução marcada e filtros de data, avaliação por estrelas e etiquetas coloridas.](/images/posts/digikam-busca-local-traducao-immich/cover.jpg)
+*digiKam Team / CC BY-SA 4.0.*
+
+<Verdict overrated="Tratar qualquer busca com modelo local como totalmente offline, inclusive com tradução ligada" underrated="Transformar uma frase em filtros editáveis que o usuário pode conferir antes de aceitar" />
+
+## A IA monta os filtros, não substitui o catálogo
+
+A novidade foi desenvolvida por Srirupa Datta no Google Summer of Code. Em vez de selecionar manualmente campos e operadores, o usuário descreve o que procura. O programa converte a frase nas regras da busca avançada que já existia.
+
+Isso muda a leitura da função. Não é uma promessa de encontrar qualquer objeto escondido em qualquer imagem. O sistema trabalha com propriedades como etiquetas, pessoas, álbuns, estrelas, datas, legendas e características de vídeo. Um pedido por fotos bem avaliadas com determinada etiqueta depende dessas informações no catálogo.
+
+O [manual de busca](https://docs.digikam.org/en/left_sidebar/search_view.html) explica que o resultado continua sendo uma busca avançada normal. Os filtros podem ser revistos. Se a interpretação não corresponder ao pedido, há um caminho concreto para corrigir, em vez de aceitar uma resposta opaca.
+
+A inferência usa um modelo executado no próprio computador por meio de llama.cpp. O recurso é opcional na compilação, e o download do modelo só aparece quando há suporte. Instalar um pacote de uma distribuição não garante, sozinho, que todas as funções da versão estejam disponíveis.
+
+## Tradução ligada muda a conta de privacidade
+
+A equipe afirma que fotos e consultas permanecem na máquina durante o processamento local. Mas a interface também oferece uma caixa para traduzir o pedido para inglês antes de interpretá-lo. A captura oficial desta matéria mostra essa opção marcada; isso não significa que venha ativada por padrão.
+
+No [código da versão 9.2.0](https://invent.kde.org/graphics/digikam/-/blob/v9.2.0/core/utilities/searchwindow/view/searchwindow_nlsearch.cpp), a preferência de tradução é carregada com valor padrão falso. Quando está desligada, o texto segue diretamente para o mecanismo local. Quando está ligada, o programa chama o tradutor online do Google, com detecção automática do idioma de origem.
+
+A [dica da interface](https://invent.kde.org/graphics/digikam/-/blob/v9.2.0/core/utilities/searchwindow/view/searchwindow.cpp) informa que essa tradução requer internet. Portanto, não é correto prometer que toda consulta em português ficará offline: nessa opção, o texto é enviado para tradução. Esse fluxo não é evidência de envio das fotografias.
+
+Quem precisa manter a consulta local deve deixar a tradução desativada. Também não convém concluir que pedidos em português funcionarão com a mesma qualidade nesse modo. Não testamos a versão nem a qualidade de interpretação em PT-BR.
+
+## Integração com Immich não é backup automático
+
+O novo plugin permite importar e exportar itens entre digiKam e um servidor Immich autohospedado. É uma ponte útil para quem organiza o acervo no computador e usa um servidor próprio para acesso remoto.
+
+A integração aparece nas ferramentas de exportação, seguindo o fluxo dos outros serviços. O anúncio não a apresenta como sincronização contínua universal, nem como garantia de cópia de segurança. Importar, exportar, sincronizar e fazer backup são operações diferentes.
+
+Também seria errado estender a promessa de processamento local a essa transferência. Conectar um serviço para enviar fotos é outra decisão, com outro destino. O fato de o modelo de busca rodar no PC não impede que uma exportação autorizada leve arquivos ao servidor escolhido.
+
+## Banco de dados exige mais cuidado que a busca
+
+A versão deixa MySQL e recomenda migrar para MariaDB. Isso merece atenção principalmente em acervos que usam um servidor de banco de dados. Não significa que todo usuário deva instalar MariaDB: a equipe continua citando SQLite entre as opções existentes.
+
+Antes de atualizar um catálogo importante, preserve uma cópia recuperável do banco e dos arquivos. O próprio anúncio reúne correções de migração, reconhecimento de arquivos e atualização de álbuns. Uma lista longa de correções não substitui uma cópia que possa ser restaurada.
+
+PostgreSQL ainda é trabalho para a série seguinte, segundo o projeto. Não deve entrar na lista de recursos estáveis desta versão. A cobertura do [Phoronix](https://www.phoronix.com/news/digiKam-9.2-Released) destaca busca natural, Immich e melhorias de desempenho, mas não oferece um teste independente que comprove velocidade no computador do leitor.
+
+## O que isso significa no Brasil
+
+O **digiKam é gratuito**, com [downloads oficiais](https://www.digikam.org/download/) para Windows, macOS e Linux. Para organizar uma coleção local, não há assinatura obrigatória de armazenamento embutida nessa atualização. Servidor, discos e conexão para uma instalação Immich continuam sendo custos separados do programa.
+
+O ganho mais imediato é reduzir o trabalho de montar filtros em um acervo já organizado. Quem espera uma alternativa que adivinhe tudo sobre fotos sem metadados pode se frustrar. Quem já usa etiquetas, avaliações e datas tem uma base mais adequada para aproveitar a busca.
+
+Para fotografias de família ou de clientes, separe duas perguntas: onde os arquivos estão e para onde o texto da pesquisa vai. O [guia de nuvem grátis do The Zero](https://www.thezero.com.br/noticia/nuvem-gratis-drive-onedrive-icloud) ajuda a distinguir armazenamento de uma cópia de segurança. Aqui, a regra adicional é conferir a tradução opcional antes de pesquisar informações sensíveis.
+
+<Rule>Modelo local não torna tradução online local, e integração com servidor não substitui backup.</Rule>
+
+## Fontes
+
+- [digiKam — Anúncio da versão 9.2.0 e captura da busca](https://www.digikam.org/news/2026-11-29-9.2.0_release_announcement/)
+- [Manual digiKam — Busca avançada e natural](https://docs.digikam.org/en/left_sidebar/search_view.html)
+- [Código digiKam 9.2.0 — Tradução da consulta](https://invent.kde.org/graphics/digikam/-/blob/v9.2.0/core/utilities/searchwindow/view/searchwindow_nlsearch.cpp)
+- [Código digiKam 9.2.0 — Interface e aviso de internet](https://invent.kde.org/graphics/digikam/-/blob/v9.2.0/core/utilities/searchwindow/view/searchwindow.cpp)
+- [digiKam — Downloads oficiais](https://www.digikam.org/download/)
+- [Phoronix — Cobertura do lançamento](https://www.phoronix.com/news/digiKam-9.2-Released)
+- [Manual digiKam — Créditos e licença das capturas](https://docs.digikam.org/en/credits_license.html)
+- [Creative Commons — CC BY-SA 4.0, licença da capa convertida de WEBP para JPEG, sem recorte ou ampliação](https://creativecommons.org/licenses/by-sa/4.0/)
