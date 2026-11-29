@@ -3378,6 +3378,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgSYj4PFH7P",
       "story": "https://www.instagram.com/stories/hello.the.zero/4040400010009436589",
       "reel": "https://www.instagram.com/reel/DgSaqsghC8p/"
+    },
+    "silksong-sea-sorrow-data-expansao": {
+      "article_url": "https://www.thezero.com.br/noticia/silksong-sea-sorrow-data-expansao",
+      "pr": 704,
+      "commit": "a147fdd57b2f157403409c04145d11cf71312dee",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/silksong-sea-sorrow-data-expansao.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/silksong-sea-sorrow-data-expansao.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/silksong-sea-sorrow-data-expansao-story.jpg",
+      "ig": "https://www.instagram.com/p/DgUOiENF52L/",
+      "slug": "silksong-sea-sorrow-data-expansao",
+      "updated_at": "2026-11-29T06:51:16Z"
     }
   }
 }
