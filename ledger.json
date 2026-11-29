@@ -3434,6 +3434,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgU8UQmEYr5",
       "story": "https://www.instagram.com/stories/hello.the.zero/4041120161016437583",
       "reel": "https://www.instagram.com/reel/DgU-aZVhF0B/"
+    },
+    "digikam-busca-local-traducao-immich": {
+      "article_url": "https://www.thezero.com.br/noticia/digikam-busca-local-traducao-immich",
+      "pr": 708,
+      "commit": "e6af4598d73a31afdb04e410f45c0a8b2840ded8",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/digikam-busca-local-traducao-immich.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/digikam-busca-local-traducao-immich.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/digikam-busca-local-traducao-immich-story.jpg",
+      "ig": "https://www.instagram.com/p/DgVBM2okmYF/",
+      "slug": "digikam-busca-local-traducao-immich",
+      "updated_at": "2026-11-29T14:13:59Z"
     }
   }
 }
