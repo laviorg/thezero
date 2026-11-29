@@ -1,0 +1,83 @@
+---
+title: "DeepSeek Harness ganha voz e conectores MCP, mas segue experimental e sem auditoria"
+seoTitle: "DeepSeek Harness ganha voz e conectores MCP"
+excerpt: "Prévia alpha.3 adiciona transcrição em nuvem e plugins de Office e mensagens. Projeto avisa que não está pronto para produção."
+category: ia
+subcategory: agentes
+format: noticia
+date: "2026-11-29T07:52:00-03:00"
+featured: false
+kicker: "IA · agentes"
+author: "nicholas"
+cover: "/images/posts/deepseek-harness-voz-conectores-mcp/cover.jpg"
+coverAlt: "Tela de configurações do DeepSeek Harness com menu lateral, campo vazio de chave de API e modelos DeepSeek listados."
+coverCredit: "DeepSeek / MIT"
+coverSource: "https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/docs/user/guide/providers-models-page.png"
+cover_source: real
+---
+
+O DeepSeek Harness recebeu em 28 de novembro a prévia **dsh-v0.2.3-alpha.3**, que adiciona transcrição de voz na nuvem e uma aba para gerenciar conectores MCP. O pacote também inclui plugins experimentais para leitura de respostas em voz alta, prévia nativa de documentos Office e tarefas por mensagens em grupo ou conversas diretas.
+
+A expansão vem acompanhada de uma ressalva que muda a leitura do anúncio: o [aviso de segurança do projeto](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/SAFETY.md) afirma que o software é experimental, não passou por auditoria de segurança e não deve ser tratado como pronto para produção. Para equipes brasileiras, a questão não é apenas quantos serviços o agente conecta, mas quais arquivos e credenciais entram no alcance dessa instalação.
+
+![Tela de configurações do DeepSeek Harness com menu lateral, campo vazio de chave de API e modelos DeepSeek listados.](/images/posts/deepseek-harness-voz-conectores-mcp/cover.jpg)
+*DeepSeek / MIT*
+
+A captura acima vem da documentação oficial e mostra a configuração de modelos, não a nova aba de conectores. O The Zero não instalou nem testou esta versão.
+
+<Verdict overrated="Tratar uma prévia com mais integrações como um ambiente já aprovado para dados de trabalho" underrated="Separar o cliente aberto, o provedor do modelo e as permissões de cada conector" />
+
+## O que muda nesta prévia
+
+As [notas oficiais da alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3) descrevem cinco adições principais. A transcrição passa a usar a nuvem da DeepSeek. O plugin experimental de leitura usa síntese de voz da empresa para reproduzir respostas concluídas. São duas funções distintas: ditar uma solicitação e ouvir uma resposta.
+
+A aba Connectors fica na página de plugins. Ela permite gerenciar conectores oficiais, adicionar servidores MCP personalizados e testar a conexão. MCP é uma forma de disponibilizar ferramentas e informações a aplicações de agentes. Um cadastro mais simples não prova que o servidor conectado é confiável nem reduz, por si só, o alcance dos acessos concedidos.
+
+O plugin de Office permite visualizar documentos na barra lateral ou em uma janela flutuante, ampliar e selecionar conteúdo e apresentar slides em tela cheia. O de mensagens permite enviar tarefas e receber respostas em grupos e conversas diretas. Ambos são descritos como experimentais. As notas não autorizam concluir que qualquer documento preservará toda a formatação ou que qualquer serviço de mensagens esteja integrado.
+
+A [cobertura do vibecoding.inc](https://vibecoding.inc/articles/deepseek-harness-adds-mcp-connectors-tab-voice-input-and-agent-messaging) também destaca essas funções. É uma síntese do lançamento, não um teste independente de confiabilidade ou desempenho.
+
+| Recurso descrito | O que foi anunciado | Limite importante |
+| --- | --- | --- |
+| Entrada por voz | Transcrição na nuvem DeepSeek | Não é reconhecimento inteiramente local |
+| Leitura de respostas | Plugin experimental de síntese de voz | Não transforma a prévia em produto estável |
+| Connectors | Gestão e teste de servidores MCP | Conectar não equivale a auditar o servidor |
+| Office | Prévia de documentos e apresentação de slides | Não há promessa de fidelidade universal |
+| Mensagens | Tarefas e respostas em grupos e conversas diretas | O plugin ainda é experimental |
+
+A tabela organiza as notas oficiais, não resultados de testes.
+
+## Cliente aberto não significa processamento local
+
+O [repositório oficial](https://github.com/deepseek-ai/deepseek-harness) apresenta o Harness como uma aplicação de agentes baseada em plugins. Não é um novo modelo de linguagem nem o anúncio de novos pesos. Ele organiza a interação com modelos e ferramentas, com uma interface que pode rodar localmente.
+
+A documentação orienta configurar um provedor e escolher uma pasta de trabalho. São camadas diferentes: onde a interface abre e onde o conteúdo é processado. A nova transcrição é explicitamente em nuvem; o fato de uma janela estar no computador não transforma esse serviço em reconhecimento offline.
+
+Na leitura do The Zero, o primeiro teste de uma equipe deveria usar um projeto sem dados confidenciais e acessos reduzidos. Código-fonte de cliente, contratos, chaves e gravações de reuniões não devem entrar no experimento apenas porque a aplicação oferece um botão para conectá-los. É necessário conferir o destino dos dados e as condições do provedor escolhido.
+
+## O aviso de segurança faz parte do produto
+
+O documento oficial é direto sobre o alcance do programa: ele pode executar comandos e código produzidos pelo modelo, carregar plugins de terceiros e acessar rede, processos, arquivos e credenciais disponibilizados ao ambiente. Erros, entradas maliciosas ou configuração inadequada podem causar perda de arquivos e divulgação de dados.
+
+O projeto afirma que isolamento e pedidos de aprovação reduzem riscos, mas não oferecem garantia. Sua orientação inclui ambiente descartável ou dedicado, backups e privilégio mínimo. Isso não é demonstração de uma falha específica desta versão. É a delimitação de segurança feita pelos próprios mantenedores.
+
+A atualização também altera dependências e interfaces de plugins. As notas citam mudanças relacionadas ao React 19 e à forma de ampliar ferramentas. Para quem já mantém uma instalação adaptada, atualizar exige conferir compatibilidade, não apenas olhar a lista de novidades. O README avisa que a prévia está em rápida evolução e pode receber mudanças incompatíveis.
+
+## O que isso significa no Brasil
+
+O código e a documentação estão disponíveis sob [licença MIT](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/LICENSE), inclusive para uso e adaptação comercial nos termos da licença. Essa abertura permite examinar a aplicação, mas não paga serviços externos nem concede acesso gratuito ilimitado a modelos, voz ou infraestrutura.
+
+Não há um preço único em reais para essa combinação nas notas da alpha.3. O custo depende dos serviços e do ambiente escolhidos. Por isso, não faz sentido converter um valor isolado de API e apresentá-lo como mensalidade brasileira do Harness. Também não há, nesse anúncio, comprovação de qualidade de transcrição em português brasileiro.
+
+Nossa avaliação é que a atualização interessa a desenvolvedores que precisam experimentar interfaces e integrações, não a quem procura delegar trabalho sensível sem supervisão. O [guia do The Zero sobre permissões de agentes](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) ajuda a separar acesso a uma pasta de autorização para agir fora dela. Uma aba de conectores facilita a configuração; a responsabilidade por limitar esses acessos continua existindo.
+
+<Rule>Mais conexões ampliam as possibilidades do agente e também o alcance de um erro.</Rule>
+
+## Fontes
+
+- [DeepSeek — notas da prévia dsh-v0.2.3-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3)
+- [DeepSeek — repositório do Harness e status de prévia](https://github.com/deepseek-ai/deepseek-harness)
+- [DeepSeek — aviso de segurança da versão](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/SAFETY.md)
+- [DeepSeek — licença MIT](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/LICENSE)
+- [DeepSeek — documentação de provedores e imagem da interface](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.3/docs/user/guide/providers.md)
+- [vibecoding.inc — resumo das adições da alpha.3](https://vibecoding.inc/articles/deepseek-harness-adds-mcp-connectors-tab-voice-input-and-agent-messaging)
