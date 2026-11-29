@@ -3406,6 +3406,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgUjm5coFmo",
       "story": "https://www.instagram.com/stories/hello.the.zero/4041011468488739207",
       "reel": "https://www.instagram.com/reel/DgUljUTBiuj/"
+    },
+    "deepseek-harness-voz-conectores-mcp": {
+      "article_url": "https://www.thezero.com.br/noticia/deepseek-harness-voz-conectores-mcp",
+      "pr": 706,
+      "commit": "9060b05bd8091da26b37276dcc65e2a8866ab5b9",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/deepseek-harness-voz-conectores-mcp.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/deepseek-harness-voz-conectores-mcp.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/deepseek-harness-voz-conectores-mcp-story.jpg",
+      "ig": "https://www.instagram.com/p/DgUuNoqjUDs/",
+      "slug": "deepseek-harness-voz-conectores-mcp",
+      "updated_at": "2026-11-29T11:28:03Z"
     }
   }
 }
