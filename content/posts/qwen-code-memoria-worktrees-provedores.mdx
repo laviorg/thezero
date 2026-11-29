@@ -1,0 +1,80 @@
+---
+title: "Qwen Code 0.29 mantém memória nas cópias de trabalho, mas não unifica todos os projetos"
+seoTitle: "Qwen Code 0.29 preserva memória entre worktrees"
+excerpt: "Versão associa memória à origem da sessão e permite migrar notas antigas com confirmação. Busca de modelos também muda; serviços seguem separados."
+category: ia
+subcategory: agentes
+format: noticia
+date: "2026-11-29T09:50:00-03:00"
+featured: false
+kicker: "IA · agentes"
+author: "nicholas"
+cover: "/images/posts/qwen-code-memoria-worktrees-provedores/cover.jpg"
+coverAlt: "Interface escura do Qwen Code com menu lateral, mensagem de boas-vindas, campo de texto vazio e uma branch selecionada na parte inferior."
+coverCredit: "Qwen Code / Apache 2.0"
+coverSource: "https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/design/assets/git-mode-branch-selected.png"
+cover_source: real
+---
+
+O Qwen Code lançou em 28 de novembro a versão **0.29.0**, com uma mudança para quem divide tarefas de programação entre cópias de trabalho do mesmo repositório: a memória privada do projeto passa a acompanhar os worktrees criados a partir de uma sessão. A atualização também permite buscar modelos ao configurar determinados provedores personalizados e acrescenta controles para verificar código recebido por pull request.
+
+O ganho não equivale a uma memória única para qualquer pasta ou equipe. A [documentação da versão](https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/users/features/memory.md) mantém uma distinção importante: a referência é o diretório onde a sessão começou ou o espaço registrado no serviço. Abrir outra sessão diretamente em um checkout separado pode selecionar outra biblioteca. Para desenvolvedores brasileiros, isso afeta tanto a continuidade do trabalho quanto a separação de informações de clientes diferentes.
+
+![Interface escura do Qwen Code com menu lateral, mensagem de boas-vindas, campo de texto vazio e uma branch selecionada na parte inferior.](/images/posts/qwen-code-memoria-worktrees-provedores/cover.jpg)
+*Qwen Code / Apache 2.0*
+
+A captura pertence à documentação do projeto e mostra a interface com seleção de branch, não uma demonstração da nova migração. O arquivo foi convertido de PNG para JPEG. O The Zero não instalou nem testou esta versão.
+
+<Verdict overrated="Tratar memória entre worktrees como sincronização de todos os projetos e colaboradores" underrated="Definir de qual espaço vêm as notas antes de reaproveitá-las em outra tarefa" />
+
+## O problema que a atualização tenta corrigir
+
+Um worktree é outra árvore de arquivos ligada ao mesmo repositório Git. Ele permite manter uma tarefa em uma branch sem trocar os arquivos da tarefa que já está aberta. A [documentação do Qwen Code](https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/users/features/worktree.md) descreve seu uso para alterações experimentais e tarefas isoladas de programação.
+
+Essa separação cria uma pergunta para o assistente: qual memória consultar quando a tarefa sai da pasta original? A [mudança incorporada à versão](https://github.com/QwenLM/qwen-code/pull/18230) explica que o checkout temporário podia deixar de receber conhecimento aprendido no espaço que o criou. Uma preferência salva durante a tarefa também deveria continuar disponível quando a pessoa voltasse àquele espaço.
+
+Na nova regra, um worktree de tarefa usa a memória privada do projeto de origem. Já uma sessão iniciada diretamente em outro checkout usa o caminho daquele checkout para selecionar sua biblioteca. São situações diferentes, embora ambas envolvam o mesmo repositório.
+
+Nossa leitura é que a distinção evita uma promessa enganosa de continuidade universal. O recurso reduz a necessidade de repetir contexto no fluxo previsto pelo programa. Não demonstra que toda conversa anterior será lembrada, nem que projetos com a mesma base de código passam a compartilhar suas notas.
+
+## Migrar notas exige revisar a proposta
+
+O comando `/memory migrate-worktree` permite selecionar uma biblioteca antiga para trazer conhecimento útil ao espaço atual. Segundo a documentação, o programa apresenta origem, destino, alterações propostas e conflitos antes de pedir confirmação. A biblioteca original continua disponível.
+
+Isso é diferente de mover silenciosamente todos os arquivos. O pedido de mudança registra uma migração baseada em proposta, com confirmação antes de aplicar o plano mostrado. Para quem trabalha com vários contratos, o ponto é conferir o conteúdo e o destino, não aceitar a migração apenas porque o caminho parece familiar.
+
+A memória automática privada também não deve ser confundida com a memória de equipe. O projeto documenta esta última como uma opção separada, compartilhada pelo Git quando ativada. Notas que entram nessa camada podem acompanhar commits e chegar a colaboradores. Logo, melhorar a continuidade entre tarefas não é autorização para transformar informações pessoais ou de clientes em material do repositório.
+
+Na avaliação do The Zero, vale separar três decisões: reutilizar o código, reutilizar as convenções do projeto e reutilizar informações de uma conversa. Uma branch nova resolve a primeira parte do isolamento do trabalho, mas não decide sozinha as outras duas.
+
+## Configurar provedores fica menos manual
+
+As [notas da versão 0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0) também anunciam descoberta de modelos em conexões personalizadas compatíveis com OpenAI ou Anthropic. O usuário pode pesquisar candidatos, selecionar modelos ou informar seus identificadores manualmente.
+
+A [documentação de autenticação](https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/users/configuration/auth.md) esclarece que a consulta acontece depois de informar endereço e chave de API, antes de salvar a configuração. Se o servidor não listar modelos, a entrada manual continua disponível. A descoberta não infere capacidades dos modelos, e conexões Gemini mantêm o preenchimento manual.
+
+Essa ressalva importa: aparecer em uma lista não prova suporte a imagem, limite de contexto ou qualidade para programação. Também não estabelece confiança no endereço que recebeu a chave. Na leitura editorial, reduzir digitação é uma melhoria de configuração, não uma avaliação independente do provedor escolhido.
+
+A cobertura do [blog jls42](https://www.jls42.org/pt/news/ia-actualites-28-nov-2026) destaca memória e provedores. É um resumo do lançamento, não um teste de produtividade.
+
+## O que isso significa no Brasil
+
+O cliente e sua documentação estão disponíveis sob [licença Apache 2.0](https://github.com/QwenLM/qwen-code/blob/v0.29.0/LICENSE), que permite uso e distribuição nos termos definidos pelo projeto. Isso dá acesso ao programa, mas não inclui automaticamente o serviço que executa o modelo.
+
+A documentação distingue assinatura de conta Qwen, planos de provedores, APIs cobradas por uso e conexões personalizadas. Não há uma mensalidade única em reais que represente todas essas combinações. Converter um plano isolado e chamá-lo de preço brasileiro do Qwen Code apagaria essa diferença.
+
+Para uma equipe brasileira, a comparação útil começa pelo destino do código e das notas, pelo provedor configurado e pelo tipo de cobrança. O [guia do The Zero sobre permissões de agentes](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) ajuda a separar acesso a arquivos de autorização para executar ações. A versão também reforça verificações de pull requests, mas isso não elimina revisão humana nem transforma código externo em confiável.
+
+A atualização interessa a quem divide trabalho entre branches e tarefas. Memória mais persistente pode poupar repetição; guardar a informação no lugar errado cria outro problema.
+
+<Rule>Compartilhar a origem de uma tarefa não significa compartilhar toda a memória de uma equipe.</Rule>
+
+## Fontes
+
+- [Qwen Code — notas da versão 0.29.0](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)
+- [Qwen Code — memória e migração na documentação da versão](https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/users/features/memory.md)
+- [Qwen Code — mudança de memória entre worktrees](https://github.com/QwenLM/qwen-code/pull/18230)
+- [Qwen Code — documentação de worktrees](https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/users/features/worktree.md)
+- [Qwen Code — autenticação e provedores](https://github.com/QwenLM/qwen-code/blob/v0.29.0/docs/users/configuration/auth.md)
+- [Qwen Code — licença Apache 2.0](https://github.com/QwenLM/qwen-code/blob/v0.29.0/LICENSE)
+- [jls42 — resumo das novidades de 28 de novembro](https://www.jls42.org/pt/news/ia-actualites-28-nov-2026)
