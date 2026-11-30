@@ -1,7 +1,7 @@
 ---
-title: "Capcom anuncia Projeto REX na RE Engine para acelerar criação de jogos com IA sem gerar artes finais"
-seoTitle: "Capcom detalha IA e Projeto REX na engine de Resident Evil"
-excerpt: "A Capcom anunciou o Projeto REX para integrar IA na RE Engine, acelerando testes e linhas de código sem substituir artistas humanos nos jogos."
+title: "Projeto REX prepara a RE Engine para IA, mas não promete jogos prontos por comando"
+seoTitle: "Capcom REX prepara a RE Engine para trabalhar com IA"
+excerpt: "A reforma troca ferramentas aos poucos e abre o RE:Dox, não a engine inteira. A Capcom separa IA de apoio de materiais gerados para os jogos."
 category: jogos
 subcategory: industria
 date: "2026-10-03T18:08:00-03:00"
@@ -9,56 +9,68 @@ featured: false
 kicker: "Jogos · indústria"
 author: "nicholas"
 cover: "/images/posts/capcom-re-engine-projeto-rex-ia/cover.jpg"
-coverAlt: "Fachada externa de um prédio corporativo de concreto cinza com o logotipo em relevo amarelo e azul da Capcom sobre janelas espelhadas"
-coverCredit: "Engadget / Divulgação"
+coverAlt: "Prédio com fachada de vidro em ângulo, com outro bloco à esquerda que exibe o logotipo amarelo da Capcom"
+coverCredit: "Tokumeigakarinoaoshima / Wikimedia Commons, CC BY-SA 4.0. Arquivo, recortada."
+cover_source: real
 ---
 
-A Capcom revelou uma reestruturação profunda do seu motor gráfico proprietário com o Projeto REX, iniciativa voltada a transformar a RE Engine em uma plataforma preparada para a era da inteligência artificial. Anunciado pelo programador Satoshi Ishida durante a conferência técnica [Capcom Open Conference RE: 2026](https://www.eurogamer.net/capcom-re-engine-ai-generation-game-engine-rex-project), o plano prevê o uso de ferramentas automatizadas para acelerar rotinas de programação, encontrar falhas e reduzir gargalos de produção em franquias pesadas como Resident Evil e Monster Hunter.
+**O Projeto REX é uma reforma gradual da RE Engine, o motor de jogos da Capcom, para lidar com projetos maiores e permitir que ferramentas de inteligência artificial entendam, operem e testem partes do ambiente de desenvolvimento.** Não é o anúncio de uma máquina que gera um Resident Evil por comando, nem a liberação da engine completa como software aberto.
 
-Embora o setor de games encare a tecnologia com desconfiança quanto à substituição de mão de obra artística, a publisher japonesa manteve a postura pública adotada perante acionistas: o objetivo com a inteligência artificial é encurtar o tempo de engenharia e suporte, sem gerar texturas, modelos visuais ou atalhos criativos para os jogos finais, conforme apurado pelo [Engadget](https://www.engadget.com/2276597/capcom-plans-to-use-ai-to-speed-up-the-game-development-process/) e pelo [The Verge](https://www.theverge.com/games/1004418/capcom-ai-game-development).
+A distinção ficou mais clara com a publicação dos [slides de Satoshi Ishida](https://www.docswell.com/s/CAPCOM_RandD/56N2QW-RE2026-WEST-1), da divisão técnica da Capcom. A apresentação integra a [Open Conference RE:2026](https://www.capcom-games.com/coc2026/ja-jp/professional/), realizada em 2 de outubro. Esta matéria foi revista em 30 de novembro com o material técnico e os documentos para investidores, preservando a data original de publicação.
 
-![Fachada externa de um prédio corporativo de concreto cinza com o logotipo em relevo amarelo e azul da Capcom sobre janelas espelhadas](/images/posts/capcom-re-engine-projeto-rex-ia/cover.jpg)
+<Verdict overrated="confundir ferramentas preparadas para agentes de IA com uma fábrica automática de jogos" underrated="padronizar dados, interfaces e registros para conseguir testar e corrigir projetos grandes" />
 
-*Engadget / Divulgação. Sede corporativa da Capcom, que anunciou a reestruturação da RE Engine com inteligência artificial.*
+## Por que reformar uma engine que já funciona
 
-<Verdict overrated="tratar automação em motores gráficos como substituição automática do trabalho criativo humano" underrated="abrir parte do código de suporte para treinar modelos focados em caçar bugs e tarefas repetitivas" />
+Segundo a apresentação, a RE Engine começou a ser desenvolvida em abril de 2014 e estreou em Resident Evil 7 em 2017. Desde então, foi usada em mais de 27 títulos. O crescimento trouxe uma conta menos vistosa que os gráficos: mais arquivos, mais código e mais tempo esperando ferramentas responderem.
 
-## Os três gargalos da RE Engine e o papel do Projeto REX
+Ishida aponta três frentes. A escala dos projetos diminuiu a velocidade de carregar materiais, operar editores e compilar scripts. O número de usuários ativos da engine passou de dois mil, incluindo profissionais que não falam japonês e pessoas acostumadas a outras ferramentas. E o avanço da IA criou demanda por um ambiente que possa conversar com agentes sem depender de adaptações isoladas.
 
-Criada originalmente em 2014, a RE Engine estreou com Resident Evil 7 em 2017 e hoje serve de fundação para quase 30 títulos do catálogo da publicadora. Contudo, o aumento exponencial na escala das produções modernas sobrecarregou o ecossistema. Segundo Ishida relatou ao veículo japonês GameBiz via [IGN](https://www.ign.com/articles/capcom-announces-plans-to-transform-the-re-engine-into-an-ai-generation-game-engine-our-goal-is-a-future-where-we-create-games-together-with-ai), a reformulação gradual do motor sob o guarda-chuva do Projeto REX responde a três entraves práticos:
+REX significa RE neXt ENGINE. A proposta não é descartar tudo e começar do zero. É substituir partes antigas por componentes novos, aos poucos. Essa diferença importa: uma reorganização desse tamanho pode atravessar vários projetos e não equivale a uma mudança que chega de uma vez a todo jogo já lançado.
 
-1. **Escala e volume de dados**: os pacotes de dados cresceram tanto que etapas triviais de compilação e iteração diária passaram a consumir horas excessivas das equipes;
-2. **Equipe massiva e descentralizada**: mais de 2.000 profissionais usam a tecnologia internamente, incluindo funcionários estrangeiros que precisam de suporte multilíngue e interfaces acessíveis;
-3. **Integração nativa de inteligência artificial**: em vez de plugar scripts externos de forma improvisada, a arquitetura exige ferramentas que conversem diretamente com modelos de aprendizado.
+## O que cada componente faz
 
-Para viabilizar a transição, a Capcom unificou o ambiente sob padrões comuns da indústria e confirmou que tornou abertas partes do código do projeto para facilitar o treinamento de modelos internos.
+Os slides apresentam cinco componentes principais. Eles trabalham na infraestrutura usada pelos desenvolvedores, não são cinco recursos que o jogador liga num menu.
 
-| Componente | Função no Projeto REX |
+| Componente | Função descrita pela Capcom |
 | --- | --- |
-| RE:Dox | Padronização do processamento de dados entre formatos diferentes |
-| RE:UI | Interface de ferramentas acelerada ao separar visual de estado funcional |
-| RE:Log | Sistema de diagnóstico estruturado por identificadores em vez de texto bruto |
-| RE:Flows | Scripting visual que traduz comandos diretamente para código padrão |
-| RE:Runtime | Núcleo de execução com processamento em lote para dezenas de personagens |
-| RE:C++ | Camada de execução otimizada para máximo desempenho |
+| RE:Dox | Representar e converter dados de formatos diferentes por uma base comum |
+| RE:UI | Organizar interfaces das ferramentas com uma estrutura virtualizada |
+| RE:Log | Unificar registros, telemetria e comunicação entre processos |
+| RE:Flows | Representar scripts visuais usando C# |
+| RE:Runtime | Renovar a organização de objetos e a execução do jogo |
 
-## Automação de testes e barreira contra artes sintéticas
+O RE:Dox, por exemplo, busca reduzir a mistura de bibliotecas que tratam JSON, XML, CSV e outros formatos com regras diferentes. O RE:Log usa identificadores para separar o registro de um evento do texto que será exibido, o que ajuda a apresentar a mesma informação em idiomas diferentes.
 
-Na visão da liderança técnica da empresa, a meta de longo prazo consiste em permitir que equipes construam jogos em cooperação com sistemas inteligentes. Isso engloba bots capazes de executar sessões de teste contínuas (playtests automatizados) para localizar falhas de colisão e travamentos de física antes das fases manuais de garantia de qualidade (QA).
+Já o RE:Flows permite trabalhar com representação visual sem abandonar o ecossistema de C#. Isso facilita usar ferramentas de programação existentes. Nenhuma dessas funções, isoladamente, demonstra redução de bugs ou de custo num jogo comercial. São meios para melhorar o trabalho; o resultado precisa ser medido em cada projeto.
 
-Apesar da guinada tecnológica, o limite ético delineado pela diretoria em reuniões recentes com investidores permanece intacto. A Capcom já havia declarado formalmente que não pretende colocar conteúdos gerados por inteligência artificial em suas obras comerciais, assegurando que o núcleo expressivo de design e arte continua reservado aos desenvolvedores humanos.
+## Onde entra a inteligência artificial
+
+A visão final da apresentação reúne integração com C#, ferramentas que agentes possam operar e observar, e componentes abertos que possam ser consultados por sistemas de IA. Padronizar o ambiente torna menos difícil escrever, testar e inspecionar código de forma consistente.
+
+Isso também explica por que chamar REX de engine que gera jogos por IA seria um salto. A [Eurogamer corrigiu sua própria reportagem em 7 de outubro](https://www.eurogamer.net/capcom-re-engine-ai-generation-game-engine-rex-project): a expressão se referia à geração ou era da IA, não a uma engine de geração automática. A correção evita atribuir à Capcom uma promessa maior que a apresentada.
+
+A política sobre materiais dos jogos aparece em outra fonte. Num [documento de perguntas e respostas de fevereiro de 2026](https://www.capcom.co.jp/ir/data/pdf/explanation/2026/full/explanation_2026_full_08.pdf), a empresa afirma que não incorporará materiais gerados por IA ao conteúdo dos jogos, mas que avalia usos em gráficos, som e programação para melhorar processos. Em [respostas a acionistas](https://www.capcom.co.jp/ir/english/assets/pdf/stock/2026capcom_d.pdf), descreve IA como apoio às tarefas rotineiras e diz que o núcleo criativo deve vir do trabalho humano.
+
+São declarações de política, não uma auditoria independente de cada arquivo de cada jogo. Também não demonstram que toda ferramenta citada já esteja implantada em todas as equipes.
 
 ## O que isso significa no Brasil
 
-A reestruturação interna da RE Engine não envolve venda direta de software nem altera os preços cobrados pelos jogos da Capcom nas lojas digitais brasileiras. O impacto direto para o consumidor local se reflete na cadência técnica dos lançamentos.
+Para quem desenvolve no Brasil, a parte concretamente disponível é o [RE:Dox no GitHub da Capcom](https://github.com/CAPCOM-TD-OSS/REDox), publicado sob licença Apache 2.0. É uma biblioteca de dados para .NET, não um editor completo para produzir jogos como os da empresa. A licença dessa biblioteca não concede acesso ao restante da RE Engine, aos personagens ou aos materiais de Resident Evil.
 
-Com dezenas de estúdios enfrentando ciclos de desenvolvimento que ultrapassam cinco anos, o avanço do Projeto REX pode encurtar o tempo de espera entre sequências de franquias populares no Brasil, além de entregar jogos mais estáveis no primeiro dia sem que a empresa recorra a artes sintéticas desprovidas de autoria humana.
+Para quem joga, REX não deve virar motivo isolado para comprar um lançamento ou esperar um patch. Os documentos citados não oferecem desconto em reais, data de lançamento brasileira ou garantia de desempenho vinculada à reforma. Prometer menos travamentos ou sequências mais rápidas a partir desses slides seria transformar objetivo de engenharia em resultado comprovado.
 
-<Rule>Acelerar a compilação de código e a busca por bugs com IA é ganho de engenharia; usar máquina para cortar artista é atalho de qualidade.</Rule>
+A avaliação útil continua no jogo concreto: plataforma, versão, requisitos, correções e comportamento depois da atualização. Nosso [guia de leitura de notas de patch](https://www.thezero.com.br/noticia/como-ler-um-patch-day) mostra como separar uma correção anunciada de uma melhoria medida. Vale a mesma disciplina aqui: ferramenta nova pode ajudar o desenvolvimento, mas não substitui evidência do produto entregue.
+
+<Rule>REX muda a oficina. Qualidade, desempenho e preço continuam sendo julgados no jogo que chega ao público.</Rule>
 
 ## Fontes
 
-- [eurogamer.net — Capcom wants its RE Engine to become an "AI-generation game engine"](https://www.eurogamer.net/capcom-re-engine-ai-generation-game-engine-rex-project)
-- [engadget.com — Capcom plans to use AI to speed up the game development process - Engadget](https://www.engadget.com/2276597/capcom-plans-to-use-ai-to-speed-up-the-game-development-process/)
-- [theverge.com — Capcom is preparing for a ‘future where we create games together with AI’](https://www.theverge.com/games/1004418/capcom-ai-game-development)
-- [ign.com — ‘A Future Where We Create Games Together With AI’ —  Capcom Announces Plans to Transform the RE Engine Into an AI-Generation Game Engine](https://www.ign.com/articles/capcom-announces-plans-to-transform-the-re-engine-into-an-ai-generation-game-engine-our-goal-is-a-future-where-we-create-games-together-with-ai)
+- [Capcom: programação da Open Conference RE:2026](https://www.capcom-games.com/coc2026/ja-jp/professional/)
+- [Capcom, Satoshi Ishida: apresentação do Projeto REX](https://www.docswell.com/s/CAPCOM_RandD/56N2QW-RE2026-WEST-1)
+- [Capcom: RE:Dox e licença Apache 2.0](https://github.com/CAPCOM-TD-OSS/REDox)
+- [Capcom: perguntas e respostas para investidores, fevereiro de 2026](https://www.capcom.co.jp/ir/data/pdf/explanation/2026/full/explanation_2026_full_08.pdf)
+- [Capcom: respostas a acionistas em 2026](https://www.capcom.co.jp/ir/english/assets/pdf/stock/2026capcom_d.pdf)
+- [Eurogamer: reportagem com correção da tradução](https://www.eurogamer.net/capcom-re-engine-ai-generation-game-engine-rex-project)
+- [Foto: Tokumeigakarinoaoshima, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:CAPCOM_CO.,_LTD._headquarters.jpg)
+- [Licença da foto: CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
