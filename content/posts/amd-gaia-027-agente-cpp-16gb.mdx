@@ -1,0 +1,103 @@
+---
+title: "AMD lança GAIA 0.27 com agente leve em C++ e ajustes para PCs de 16 GB"
+seoTitle: "AMD GAIA 0.27 traz agente C++ e ajustes para 16 GB"
+excerpt: "Versão oferece gaiacpp em beta, escolhe modelos menores e admite falhas no perfil de NPU. Executável pequeno não elimina o download dos modelos de IA."
+category: ia
+subcategory: ferramentas
+format: noticia
+date: "2026-11-30T08:20:00-03:00"
+featured: false
+kicker: "IA local · AMD"
+author: "nicholas"
+cover: "/images/posts/amd-gaia-027-agente-cpp-16gb/cover.jpg"
+coverAlt: "Interface do GAIA mostra conversa sobre previsão do tempo e tarefas, com lista de chats à esquerda e painel de pastas e permissões à direita"
+coverCredit: "AMD / MIT; captura da documentação do GAIA"
+cover_source: real
+---
+
+**A AMD publicou o GAIA 0.27 em 29 de novembro com uma opção de agente em C++ e uma mudança prática para computadores com pouca memória: máquinas com 16 GB de RAM ou menos passam a receber um modelo menor na configuração padrão.** O programa também ganha suporte a várias contas de Google ou Microsoft e um navegador ao lado da conversa na versão de desktop. Para quem quer experimentar IA local no Brasil, a novidade merece atenção, mas não transforma qualquer notebook antigo em um computador preparado para esses recursos.
+
+O [GAIA](https://github.com/amd/gaia) é um projeto aberto da AMD para criar e executar agentes de IA. A proposta vai além de responder perguntas: o aplicativo pode consultar documentos, trabalhar com arquivos e usar ferramentas. O processamento de linguagem pode acontecer no próprio computador, com modelos baixados para a máquina, em vez de depender de uma API paga a cada uso.
+
+Isso não significa que toda atividade seja offline. Pesquisa na internet, contas de email e provedores opcionais de modelos na nuvem continuam envolvendo serviços externos. A distinção importa antes de entregar documentos pessoais ou de trabalho ao programa.
+
+<Verdict overrated="Confundir executável pequeno com IA completa em poucos megabytes" underrated="Conferir memória, perfil de execução e permissões antes de conectar arquivos" />
+
+## O que muda com o agente em C++
+
+A principal adição das [notas da versão](https://github.com/amd/gaia/releases/tag/v0.27.0) é o gaiacpp, apresentado na interface como "Fast and light". É uma alternativa nativa em C++ para executar o agente, disponível como opção na configuração e nos ajustes do aplicativo de desktop ou da interface de terminal. O recurso chega em beta.
+
+Há uma diferença importante entre essa opção e uma substituição completa do que já existia. A documentação atual mantém o gaiapy, feito em Python, como padrão e como implementação com todos os recursos. O gaiacpp usa menos memória e inicia rapidamente, segundo o projeto, mas ainda oferece menos funções. Não há nesta reportagem um teste independente que quantifique a diferença de velocidade.
+
+O tamanho dos arquivos também exige contexto. Na lista de downloads da versão, o binário gaiacpp para Linux x64 tem 17,7 MB; o pacote compactado correspondente tem 6,8 MB. Esses números descrevem o programa, não os pesos do modelo de linguagem, nem toda a instalação. O instalador completo e os componentes adicionais são arquivos separados.
+
+O modelo escolhido continua sendo uma parte decisiva do consumo de RAM e armazenamento.
+
+## PCs de 16 GB recebem um modelo menor
+
+A versão passa a escolher o Qwen3.5-2B em computadores com 16 GB de RAM ou menos. Para uma GPU com 8 GB de memória, a escolha indicada nas notas é o Qwen3.5-4B. Uma máquina que já usa um modelo Gemma mantém essa configuração se ele couber nos recursos disponíveis.
+
+Essa seleção busca deixar memória para os outros aplicativos. Em um notebook usado para estudar ou trabalhar, o assistente disputa RAM com navegador, editor de texto e videoconferência. Reduzir o modelo padrão pode ajudar a acomodar essa disputa, mas não garante respostas equivalentes às de modelos maiores.
+
+Essa seleção não dá uma garantia universal de compatibilidade. Há uma divergência nas próprias fontes: o README ainda lista 16 GB e Ryzen AI série 300 como mínimos, enquanto o [guia de instalação](https://amd-gaia.ai/docs/guides/install) informa 8 GB de RAM ou mais para rodar um modelo no PC. Por isso, não dá para concluir apenas pela quantidade de RAM que um notebook antigo servirá. O guia indica Windows 10/11, macOS 14 ou superior em Apple Silicon e Linux com glibc 2.38 ou mais recente; é preciso conferir o equipamento e o servidor de modelos antes de instalar.
+
+## Email, navegador e limites de privacidade
+
+O GAIA 0.27 permite conectar mais de uma conta Google ou Microsoft e gerenciar cada uma separadamente. O agente exclusivo de email foi removido: as tarefas de correio passam a ser feitas pelo agente principal. Quem atualiza uma instalação antiga deve ler essa parte das notas, porque emails agendados pelo componente removido não serão enviados.
+
+O processamento local não torna inofensivo um agente com permissão para alterar arquivos. As notas dizem que o modo de acesso total pode executar qualquer comando. Para começar, faz mais sentido usar uma pasta de teste com cópias dos documentos do que liberar o acervo inteiro.
+
+Há ainda uma diferença entre rodar um modelo local e escolher um provedor remoto. O README avisa que, no segundo caso, o histórico da conversa é enviado ao provedor selecionado. O projeto oferece uma política para recusar modelos de nuvem, mas serviços e conectores externos merecem avaliação própria.
+
+## O que isso significa no Brasil
+
+O código do GAIA está disponível sob licença MIT, sem uma compra obrigatória do projeto. Para o leitor brasileiro com hardware compatível, isso permite avaliar IA local sem converter uma mensalidade estrangeira em requisito de entrada. Provedores opcionais de nuvem têm cobrança própria; processamento local não elimina o custo do computador.
+
+| Escolha | Situação nesta versão |
+| --- | --- |
+| gaiapy em Python | Padrão, com todos os recursos documentados |
+| gaiacpp em C++ | Alternativa em beta, com menos funções |
+| Perfil de NPU | Problema conhecido; projeto orienta GPU/CPU |
+
+Antes de conectar contas, consulte o [guia de permissões de agentes de IA](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar). A distinção entre permitir leitura e autorizar mudanças continua necessária quando o modelo roda no próprio PC.
+
+## A NPU ainda tem uma ressalva importante
+
+Apesar da associação do projeto aos PCs Ryzen AI, a própria AMD lista um problema conhecido: conversas no perfil de NPU podem retornar uma resposta vazia. A orientação nesta versão é usar o perfil de GPU/CPU por enquanto. Portanto, seria errado apresentar o lançamento como prova de que a NPU finalmente resolve todo o trabalho sem ressalvas.
+
+<Rule>Agente menor não substitui modelo, memória suficiente ou limites claros de acesso.</Rule>
+
+## Fontes
+
+- [AMD: GAIA 0.27, notas e arquivos](https://github.com/amd/gaia/releases/tag/v0.27.0)
+- [AMD: documentação geral e requisitos](https://github.com/amd/gaia)
+- [AMD: instalação e privacidade](https://amd-gaia.ai/docs/guides/install)
+- [AMD: licença MIT](https://github.com/amd/gaia/blob/main/LICENSE.md)
+- [AMD: captura da documentação usada na capa](https://github.com/amd/gaia/blob/main/docs/images/agent-ui/answer.png)
+
+
+<details>
+<summary>Licença da captura de tela</summary>
+
+MIT License
+
+Copyright (C) 2024-2025 ADVANCED MICRO DEVICES
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</details>
