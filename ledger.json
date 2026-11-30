@@ -3462,6 +3462,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgXHbQ0G9qQ",
       "story": "https://www.instagram.com/stories/hello.the.zero/4041731959537408418",
       "reel": "https://www.instagram.com/reel/DgXK03EuJLZ/"
+    },
+    "amd-gaia-027-agente-cpp-16gb": {
+      "article_url": "https://www.thezero.com.br/noticia/amd-gaia-027-agente-cpp-16gb",
+      "pr": 716,
+      "commit": "09f7be5cf57bae1fd280ba6a640f48bfea2e1279",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/amd-gaia-027-agente-cpp-16gb.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/amd-gaia-027-agente-cpp-16gb.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/amd-gaia-027-agente-cpp-16gb-story.jpg",
+      "ig": "https://www.instagram.com/p/DgXT6mGCXGD/",
+      "slug": "amd-gaia-027-agente-cpp-16gb",
+      "updated_at": "2026-11-30T11:36:01Z"
     }
   }
 }
