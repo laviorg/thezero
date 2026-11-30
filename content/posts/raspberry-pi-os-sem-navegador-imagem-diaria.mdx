@@ -1,0 +1,65 @@
+---
+title: "Raspberry Pi OS deixa de vir com navegador e passa a ter imagem nova todo dia"
+seoTitle: "Raspberry Pi OS sem navegador e com download diário"
+excerpt: "A Raspberry Pi diz que a maioria das falhas hoje está em navegadores e que imagens antigas são risco. Chromium e Firefox saem do download, que agora é diário."
+category: aplicativos
+subcategory: sistemas-operacionais
+format: noticia
+date: "2026-11-30T15:30:00-03:00"
+featured: false
+kicker: "Linux · Raspberry Pi"
+author: "nicholas"
+cover: "/images/posts/raspberry-pi-os-sem-navegador-imagem-diaria/cover.jpg"
+coverAlt: "Placa Raspberry Pi 5 vista de cima sobre fundo branco, com chip Broadcom, portas HDMI, USB e Ethernet à mostra"
+coverCredit: "SimonWaldherr / Wikimedia Commons, CC BY 4.0. Foto de arquivo da placa Raspberry Pi 5, recortada. Não mostra a nova versão do sistema"
+cover_source: real
+---
+
+**A Raspberry Pi mudou em 30 de novembro a forma de distribuir o Raspberry Pi OS: as imagens para download passam a ser atualizadas todos os dias e não trazem mais o Chromium nem o Firefox instalados.** Quem quiser navegador escolhe e instala um deles no assistente do primeiro uso, ou na primeira vez que clicar no atalho.
+
+A explicação está no [anúncio oficial](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/), assinado por Simon Long. Segundo ele, ferramentas de inteligência artificial deixaram mais fácil para pessoas sem experiência encontrar e explorar falhas de software, e a maioria das vulnerabilidades que aparecem agora está em navegadores. O risco que a fundação quer evitar é específico: quem baixa uma imagem de alguns meses atrás e usa o sistema sem atualizar.
+
+<Verdict overrated="achar que o Raspberry Pi OS ficou sem internet ou que o navegador foi proibido" underrated="baixar uma imagem nova e atualizar logo no primeiro uso, o que agora é o caminho esperado" />
+
+## O que muda na prática
+
+Antes, o assistente de primeiro uso perguntava qual navegador deixar como padrão entre dois já instalados. Agora a página oferece instalar um deles. Quem pular essa etapa, ou preparar a imagem com o Raspberry Pi Imager, encontra outro caminho: um utilitário abre quando se tenta acessar uma URL ou clicar no atalho do navegador, oferece instalar um e depois abre o endereço nele.
+
+Para quem não usa navegador, como em equipamentos de automação ou servidores domésticos, não haverá navegador no sistema. A fundação afirma que, nesse caso, falhas de navegador não chegam a afetar a máquina.
+
+Respondendo a comentários no post, Simon Long esclareceu dois pontos. A escolha no assistente não remove um navegador para instalar o outro, porque nenhum está instalado nesse momento. E quem usa outro navegador, como um AppImage do Vivaldi, não vê a caixa de seleção se ele estiver definido como padrão no sistema de alternativas do Linux.
+
+## Imagem diária e versão do sistema
+
+Até agora as imagens mudavam quando havia alterações relevantes, em geral a cada poucos meses. Com a nova regra, a página de downloads e o Raspberry Pi Imager passam a oferecer uma imagem atualizada todos os dias, com correções publicadas nos últimos dias. A fundação recomenda continuar atualizando o sistema com regularidade, e diz que uma vez por dia "é mais ou menos o certo". Isso pode ser feito pelo ícone de atualização na área de trabalho ou com `apt update` e `apt full-upgrade`.
+
+Como a versão da imagem muda todo dia, a tela de abertura deixou de mostrar o número. No lugar, o Control Center ganhou uma página "About", com dados da placa, a versão do Raspberry Pi OS, a data em que a imagem foi baixada e a da última atualização.
+
+## Outras mudanças do lançamento
+
+O [9to5Linux](https://9to5linux.com/new-raspberry-pi-os-release-brings-quality-of-life-improvements-and-fixes) e o [Linuxiac](https://linuxiac.com/raspberry-pi-os-november-update-revamps-browser-installation/) descrevem outros itens do lançamento. O sistema continua baseado no Debian 13 "Trixie" e no kernel Linux 6.18 LTS. Entre as mudanças:
+
+- atalhos para controle de brilho do monitor no Control Center;
+- regras do PolicyKit mais rígidas para sincronização de horário e descoberta de impressoras, para impedir a execução de código não autorizado;
+- senha exigida para instalar ou remover pacotes pelo Recommended Software;
+- correções de falhas na bandeja do sistema, no gerenciador de arquivos e no dark theme do Mousepad.
+
+## O que fazer se você usa no Brasil
+
+A nota da fundação não cita país nenhum, então o efeito aqui é o mesmo de qualquer lugar, e vale conferir quatro situações:
+
+1. **Imagem guardada.** Quem mantém um cartão SD ou imagem baixada meses atrás para clonar em vários equipamentos, como em laboratório ou oficina, deve baixar a versão atual e rodar `apt full-upgrade` antes de colocar o sistema em rede.
+2. **Instalação sem internet.** O anúncio diz que o assistente oferece instalar o navegador, o que em geral pressupõe acesso à rede, embora o texto não detalhe a origem do pacote. Numa máquina que ficará offline, a escolha mais simples é não instalar navegador.
+3. **Máquinas já em uso.** A mudança é na imagem de download. A fundação diz que Chromium e Firefox continuam recebendo atualizações semanais, que chegam pela atualização normal do sistema, e o anúncio não fala em remover o navegador de quem já o tem.
+4. **Preparar cartões com o Imager.** A configuração prévia continua possível, e o utilitário de escolha de navegador cobre o caso de a imagem sair sem nenhum.
+
+A mudança troca conveniência por segurança, algo que a própria fundação reconhece ao dizer que espera que o novo arranjo seja "um compromisso aceitável para a maioria". O custo para o usuário comum é um passo a mais e a necessidade de rede na primeira instalação. O ganho vem de a imagem baixada já nascer atualizada.
+
+<Rule>Baixe a imagem do dia, rode a atualização no primeiro uso e só instale navegador se a máquina for precisar dele.</Rule>
+
+## Fontes
+
+- [Raspberry Pi: A new approach to Raspberry Pi OS releases](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/)
+- [9to5Linux: New Raspberry Pi OS Release Brings Quality-of-Life Improvements and Fixes](https://9to5linux.com/new-raspberry-pi-os-release-brings-quality-of-life-improvements-and-fixes)
+- [Linuxiac: Raspberry Pi OS November Update Revamps Browser Installation](https://linuxiac.com/raspberry-pi-os-november-update-revamps-browser-installation/)
+- [Wikimedia Commons: Raspberry Pi 5.jpg (CC BY 4.0)](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_5.jpg)
