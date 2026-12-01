@@ -3574,6 +3574,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgZ1AaaFgmi",
       "story": "https://www.instagram.com/stories/hello.the.zero/4042495379899273080",
       "reel": "https://www.instagram.com/reel/DgZ3dAvh6kd/"
+    },
+    "chatgpt-4-anos-instabilidade": {
+      "article_url": "https://www.thezero.com.br/noticia/chatgpt-4-anos-instabilidade",
+      "pr": 737,
+      "commit": "262f361f2fe28b0da2e980ecf07fe010c2dc73c8",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-4-anos-instabilidade.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-4-anos-instabilidade.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-4-anos-instabilidade-story.jpg",
+      "ig": "https://www.instagram.com/p/DgZ6iO5kr6M/",
+      "slug": "chatgpt-4-anos-instabilidade",
+      "updated_at": "2026-12-01T11:52:01Z"
     }
   }
 }
