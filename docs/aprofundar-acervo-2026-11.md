@@ -96,7 +96,7 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 | 34 | `ipad-mini-a20-pro-oled-85-polegadas` | noticia | 692 | 0 | sim | 0 | 2026-10-26 | 692 palavras (faltam 108+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 35 | `meta-oferta-us-35-bilhoes-expansao-ia` | noticia | 648 | 0 | sim | 0 | 2026-10-26 | 648 palavras (faltam 152+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 36 | `mistral-voxtral-3-agentes-de-voz` | noticia | 602 | 0 | sim | 0 | 2026-10-26 | 602 palavras (faltam 198+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 37 | `micron-g11-nand-400-camadas-densidade-dobro` | noticia | 664 | 0 | sim | 0 | 2026-10-25 | 664 palavras (faltam 136+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
+| 37 | `micron-g11-nand-400-camadas-densidade-dobro` | noticia | 664 | 0 | sim | 0 | 2026-10-25 | 664 palavras (faltam 136+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | retido (capa: sem foto licenciada do produto específico, G11 não lançada); PR #746 Draft |
 | 38 | `samsung-galaxy-f70-5g-india` | noticia | 617 | 1 | sim | 0 | 2026-10-19 | 617 palavras (faltam 183+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 39 | `meta-anuncia-modelos-muse-wonder-full` | noticia | 779 | 3 | não | 0 | 2026-10-12 | 779 palavras (faltam 21+); sem link para guia | pendente |
 | 40 | `next-time-ill-work-from-home-estreia-steam` | noticia | 722 | 2 | não | 0 | 2026-10-11 | 722 palavras (faltam 78+); sem link para guia | pendente |
