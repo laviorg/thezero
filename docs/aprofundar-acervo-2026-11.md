@@ -324,7 +324,7 @@ O corpo já cumpre o padrão (800+ palavras, 2+ fontes, ângulo BR). Falta um li
 | 22 | `no-mans-sky-iphone-ipad-lancamento-outubro` | noticia | 900 | 8 | não | 1 | 2026-10-12 | sem link para guia | pendente |
 | 23 | `rtx-spark-superchip-laptops-desktops` | noticia | 1129 | 6 | não | 1 | 2026-10-02 | sem link para guia | pendente |
 | 24 | `strands-decider-2b-aws` | noticia | 925 | 6 | não | 1 | 2026-10-02 | sem link para guia | pendente |
-| 25 | `keep-driving-ps5-xbox-hoje` | noticia | 934 | 7 | não | 1 | 2026-09-28 | sem link para guia | pendente |
+| 25 | `keep-driving-ps5-xbox-hoje` | noticia | 934 | 7 | não | 1 | 2026-09-28 | sem link para guia | em PR #752 (CI/merge/deploy pendentes) |
 | 26 | `gemini-flipkart-botao-comprar-india` | noticia | 895 | 6 | não | 1 | 2026-09-27 | sem link para guia | pendente |
 | 27 | `nomori-stick-it-to-the-stickman-hoje` | noticia | 1035 | 14 | não | 1 | 2026-09-23 | sem link para guia | pendente |
 | 28 | `openai-anthropic-brasil-fora-mythos-daybreak` | noticia | 1519 | 11 | não | 1 | 2026-09-23 | sem link para guia | pendente |
