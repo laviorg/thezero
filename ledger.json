@@ -3546,6 +3546,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgZnCyYm0fO",
       "story": "https://www.instagram.com/stories/hello.the.zero/4042433966329997137",
       "reel": "https://www.instagram.com/reel/DgZrlIaq7uV/"
+    },
+    "google-historico-busca-treino-ia": {
+      "article_url": "https://www.thezero.com.br/noticia/google-historico-busca-treino-ia",
+      "pr": 734,
+      "commit": "dc84e67914f8e183908184ea3bcc24ebf280de34",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-historico-busca-treino-ia.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-historico-busca-treino-ia.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-historico-busca-treino-ia-story.jpg",
+      "ig": "https://www.instagram.com/p/DgZsEXdEULH/",
+      "slug": "google-historico-busca-treino-ia",
+      "updated_at": "2026-12-01T09:45:36Z"
     }
   }
 }
