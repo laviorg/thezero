@@ -94,7 +94,7 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 | 32 | `anthropic-s1-ipo-nasdaq-ant-receita-prejuizo` | noticia | 647 | 0 | sim | 0 | 2026-10-27 | 647 palavras (faltam 153+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #741  |
 | 33 | `nvidia-amd-investem-us-4-bilhoes-meta-muse` | noticia | 752 | 0 | sim | 0 | 2026-10-27 | 752 palavras (faltam 48+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #742  |
 | 34 | `ipad-mini-a20-pro-oled-85-polegadas` | noticia | 692 | 0 | sim | 0 | 2026-10-26 | 692 palavras (faltam 108+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 35 | `meta-oferta-us-35-bilhoes-expansao-ia` | noticia | 648 | 0 | sim | 0 | 2026-10-26 | 648 palavras (faltam 152+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
+| 35 | `meta-oferta-us-35-bilhoes-expansao-ia` | noticia | 648 | 0 | sim | 0 | 2026-10-26 | 648 palavras (faltam 152+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #744  |
 | 36 | `mistral-voxtral-3-agentes-de-voz` | noticia | 602 | 0 | sim | 0 | 2026-10-26 | 602 palavras (faltam 198+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 37 | `micron-g11-nand-400-camadas-densidade-dobro` | noticia | 664 | 0 | sim | 0 | 2026-10-25 | 664 palavras (faltam 136+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 38 | `samsung-galaxy-f70-5g-india` | noticia | 617 | 1 | sim | 0 | 2026-10-19 | 617 palavras (faltam 183+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
