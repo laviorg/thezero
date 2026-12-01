@@ -92,7 +92,7 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 |---|---|---|---|---|---|---|---|---|---|
 | 31 | `governo-pede-anpd-companheiros-ia` | noticia | 646 | 4 | não | 1 | 2026-09-21 | 646 palavras (faltam 154+); sem link para guia | pendente |
 | 32 | `anthropic-s1-ipo-nasdaq-ant-receita-prejuizo` | noticia | 647 | 0 | sim | 0 | 2026-10-27 | 647 palavras (faltam 153+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 33 | `nvidia-amd-investem-us-4-bilhoes-meta-muse` | noticia | 752 | 0 | sim | 0 | 2026-10-27 | 752 palavras (faltam 48+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
+| 33 | `nvidia-amd-investem-us-4-bilhoes-meta-muse` | noticia | 752 | 0 | sim | 0 | 2026-10-27 | 752 palavras (faltam 48+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | em PR #742 (CI/merge/deploy pendentes) |
 | 34 | `ipad-mini-a20-pro-oled-85-polegadas` | noticia | 692 | 0 | sim | 0 | 2026-10-26 | 692 palavras (faltam 108+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 35 | `meta-oferta-us-35-bilhoes-expansao-ia` | noticia | 648 | 0 | sim | 0 | 2026-10-26 | 648 palavras (faltam 152+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 36 | `mistral-voxtral-3-agentes-de-voz` | noticia | 602 | 0 | sim | 0 | 2026-10-26 | 602 palavras (faltam 198+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
