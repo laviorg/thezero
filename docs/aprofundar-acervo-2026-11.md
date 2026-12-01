@@ -42,56 +42,56 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `sidetrack-tiny-trains-desktop-steam` | noticia | 671 | 1 | não | 0 | 2026-10-22 | 671 palavras (faltam 129+); 1 fonte(s) externa(s) linkada(s) (precisa 2); sem link para guia | pendente |
-| 2 | `zeenix-lite-portatil-barato` | review | 686 | 0 | sim | 4 | 2026-09-21 | 686 palavras (faltam 114+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 3 | `switch-2-vs-steam-deck-oled-preco-brasil` | comparativo | 676 | 0 | sim | 2 | 2026-09-23 | 676 palavras (faltam 124+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 4 | `galaxy-a55-vs-edge-50-fusion` | comparativo | 660 | 0 | sim | 1 | 2026-09-20 | 660 palavras (faltam 140+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 5 | `trocar-bateria-iphone-brasil-preco-risco` | guia | 712 | 0 | sim | 1 | 2026-09-11 | 712 palavras (faltam 88+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 6 | `galaxy-a16-ou-a26-entrada-samsung` | guia | 659 | 0 | sim | 1 | 2026-08-04 | 659 palavras (faltam 141+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 7 | `ps5-vs-series-x-exclusivo-game-pass-preco` | comparativo | 676 | 0 | sim | 0 | 2026-09-24 | 676 palavras (faltam 124+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 8 | `fire-tv-stick-vs-chromecast-na-tv` | guia | 674 | 0 | sim | 0 | 2026-09-21 | 674 palavras (faltam 126+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 9 | `airpods-vs-galaxy-buds-ecossistema-misto` | comparativo | 637 | 0 | sim | 0 | 2026-09-20 | 637 palavras (faltam 163+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 10 | `fone-tws-ate-300-audio-e-microfone` | guia | 665 | 0 | sim | 0 | 2026-09-19 | 665 palavras (faltam 135+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
+| 1 | `sidetrack-tiny-trains-desktop-steam` | noticia | 671 | 1 | não | 0 | 2026-10-22 | 671 palavras (faltam 129+); 1 fonte(s) externa(s) linkada(s) (precisa 2); sem link para guia | feito; PR #694  |
+| 2 | `zeenix-lite-portatil-barato` | review | 686 | 0 | sim | 4 | 2026-09-21 | 686 palavras (faltam 114+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #695  |
+| 3 | `switch-2-vs-steam-deck-oled-preco-brasil` | comparativo | 676 | 0 | sim | 2 | 2026-09-23 | 676 palavras (faltam 124+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #696  |
+| 4 | `galaxy-a55-vs-edge-50-fusion` | comparativo | 660 | 0 | sim | 1 | 2026-09-20 | 660 palavras (faltam 140+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #697  |
+| 5 | `trocar-bateria-iphone-brasil-preco-risco` | guia | 712 | 0 | sim | 1 | 2026-09-11 | 712 palavras (faltam 88+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #698  |
+| 6 | `galaxy-a16-ou-a26-entrada-samsung` | guia | 659 | 0 | sim | 1 | 2026-08-04 | 659 palavras (faltam 141+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #699  |
+| 7 | `ps5-vs-series-x-exclusivo-game-pass-preco` | comparativo | 676 | 0 | sim | 0 | 2026-09-24 | 676 palavras (faltam 124+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #700  |
+| 8 | `fire-tv-stick-vs-chromecast-na-tv` | guia | 674 | 0 | sim | 0 | 2026-09-21 | 674 palavras (faltam 126+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #701  |
+| 9 | `airpods-vs-galaxy-buds-ecossistema-misto` | comparativo | 637 | 0 | sim | 0 | 2026-09-20 | 637 palavras (faltam 163+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #702  |
+| 10 | `fone-tws-ate-300-audio-e-microfone` | guia | 665 | 0 | sim | 0 | 2026-09-19 | 665 palavras (faltam 135+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #703  |
 
 
 ### Lote 2 — 29/11/2026
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 11 | `undervolt-de-gpu` | guia | 616 | 0 | sim | 0 | 2026-09-17 | 616 palavras (faltam 184+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 12 | `ipad-10-vs-tablet-android-gap-de-apps` | comparativo | 606 | 0 | sim | 0 | 2026-09-16 | 606 palavras (faltam 194+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 13 | `tablet-ate-1500-estudar-e-netflix` | guia | 709 | 0 | sim | 0 | 2026-09-16 | 709 palavras (faltam 91+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 14 | `celular-ate-2-mil-brasil-2026` | guia | 605 | 0 | sim | 0 | 2026-09-15 | 605 palavras (faltam 195+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 15 | `5g-celular-intermediario-o-que-muda` | guia | 605 | 0 | sim | 0 | 2026-09-10 | 605 palavras (faltam 195+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 16 | `carregador-usb-c-rapido-sem-fritar-bateria` | guia | 716 | 0 | sim | 0 | 2026-09-08 | 716 palavras (faltam 84+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 17 | `monitor-144hz-full-hd-vs-1440p` | comparativo | 609 | 0 | sim | 0 | 2026-09-05 | 609 palavras (faltam 191+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 18 | `minecraft-the-sift-quarta-dimensao-2027` | noticia | 750 | 2 | não | 11 | 2026-09-26 | 750 palavras (faltam 50+); sem link para guia | pendente |
-| 19 | `apple-homepod-mini-2-chip-s10-siri-ai` | noticia | 763 | 2 | não | 10 | 2026-10-11 | 763 palavras (faltam 37+); sem link para guia | pendente |
-| 20 | `whatsapp-chamadas-video-sem-conta` | noticia | 769 | 2 | não | 7 | 2026-10-14 | 769 palavras (faltam 31+); sem link para guia | pendente |
+| 11 | `undervolt-de-gpu` | guia | 616 | 0 | sim | 0 | 2026-09-17 | 616 palavras (faltam 184+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #709  |
+| 12 | `ipad-10-vs-tablet-android-gap-de-apps` | comparativo | 606 | 0 | sim | 0 | 2026-09-16 | 606 palavras (faltam 194+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #710  |
+| 13 | `tablet-ate-1500-estudar-e-netflix` | guia | 709 | 0 | sim | 0 | 2026-09-16 | 709 palavras (faltam 91+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #726  |
+| 14 | `celular-ate-2-mil-brasil-2026` | guia | 605 | 0 | sim | 0 | 2026-09-15 | 605 palavras (faltam 195+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #711  |
+| 15 | `5g-celular-intermediario-o-que-muda` | guia | 605 | 0 | sim | 0 | 2026-09-10 | 605 palavras (faltam 195+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #712  |
+| 16 | `carregador-usb-c-rapido-sem-fritar-bateria` | guia | 716 | 0 | sim | 0 | 2026-09-08 | 716 palavras (faltam 84+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #713  |
+| 17 | `monitor-144hz-full-hd-vs-1440p` | comparativo | 609 | 0 | sim | 0 | 2026-09-05 | 609 palavras (faltam 191+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #714  |
+| 18 | `minecraft-the-sift-quarta-dimensao-2027` | noticia | 750 | 2 | não | 11 | 2026-09-26 | 750 palavras (faltam 50+); sem link para guia | reescrito; PR #719 (falta só link de guia; sem alvo natural, não forçado)  |
+| 19 | `apple-homepod-mini-2-chip-s10-siri-ai` | noticia | 763 | 2 | não | 10 | 2026-10-11 | 763 palavras (faltam 37+); sem link para guia | feito; PR #718  |
+| 20 | `whatsapp-chamadas-video-sem-conta` | noticia | 769 | 2 | não | 7 | 2026-10-14 | 769 palavras (faltam 31+); sem link para guia | retido (capa: Divulgação sem licença verificada); PR #725 Draft  |
 
 
 ### Lote 3 — 30/11/2026
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 21 | `mac-mini-m6-ssd-soldado` | noticia | 672 | 5 | não | 6 | 2026-09-22 | 672 palavras (faltam 128+); sem link para guia | pendente |
-| 22 | `spotify-audiolivros-brasil-12-horas-premium` | noticia | 620 | 2 | não | 4 | 2026-10-07 | 620 palavras (faltam 180+); sem link para guia | pendente |
-| 23 | `google-gemini-limite-modelos-gratis-ai-plus` | noticia | 741 | 5 | não | 4 | 2026-10-04 | 741 palavras (faltam 59+); sem link para guia | pendente |
-| 24 | `capcom-re-engine-projeto-rex-ia` | noticia | 715 | 4 | não | 3 | 2026-10-03 | 715 palavras (faltam 85+); sem link para guia | pendente |
+| 21 | `mac-mini-m6-ssd-soldado` | noticia | 672 | 5 | não | 6 | 2026-09-22 | 672 palavras (faltam 128+); sem link para guia | retido (capa: ZIP editorial Apple sem licença verificada)  |
+| 22 | `spotify-audiolivros-brasil-12-horas-premium` | noticia | 620 | 2 | não | 4 | 2026-10-07 | 620 palavras (faltam 180+); sem link para guia | feito; PR #724  |
+| 23 | `google-gemini-limite-modelos-gratis-ai-plus` | noticia | 741 | 5 | não | 4 | 2026-10-04 | 741 palavras (faltam 59+); sem link para guia | feito; PR #727 (+ ajuste #728)  |
+| 24 | `capcom-re-engine-projeto-rex-ia` | noticia | 715 | 4 | não | 3 | 2026-10-03 | 715 palavras (faltam 85+); sem link para guia | feito; PR #723  |
 | 25 | `the-doll-shop-lancamento-steam-atelier-sento` | noticia | 786 | 2 | não | 2 | 2026-10-12 | 786 palavras (faltam 14+); sem link para guia | pendente |
-| 26 | `google-beam-uso-20-locais-familias-militares` | noticia | 638 | 0 | sim | 1 | 2026-10-26 | 638 palavras (faltam 162+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
+| 26 | `google-beam-uso-20-locais-familias-militares` | noticia | 638 | 0 | sim | 1 | 2026-10-26 | 638 palavras (faltam 162+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #729 (+ crédito #735)  |
 | 27 | `valor-mortis-lancamento-steam-one-more-level` | noticia | 780 | 5 | não | 1 | 2026-10-13 | 780 palavras (faltam 20+); sem link para guia | pendente |
 | 28 | `squadron-42-steam-lancamento-2027` | noticia | 753 | 3 | não | 1 | 2026-10-11 | 753 palavras (faltam 47+); sem link para guia | pendente |
 | 29 | `microsoft-testa-xbox-pc-garrison-mais-rapido` | noticia | 787 | 2 | não | 1 | 2026-10-10 | 787 palavras (faltam 13+); sem link para guia | pendente |
-| 30 | `gigabyte-ai-top-100-b850-desktop` | noticia | 655 | 2 | não | 1 | 2026-10-04 | 655 palavras (faltam 145+); sem link para guia | pendente |
+| 30 | `gigabyte-ai-top-100-b850-desktop` | noticia | 655 | 2 | não | 1 | 2026-10-04 | 655 palavras (faltam 145+); sem link para guia | retido (capa: Divulgação Gigabyte sem licença verificada); PR #739 Draft  |
 
 
 ### Lote 4 — 01/12/2026
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 31 | `governo-pede-anpd-companheiros-ia` | noticia | 646 | 4 | não | 1 | 2026-09-21 | 646 palavras (faltam 154+); sem link para guia | pendente |
-| 32 | `anthropic-s1-ipo-nasdaq-ant-receita-prejuizo` | noticia | 647 | 0 | sim | 0 | 2026-10-27 | 647 palavras (faltam 153+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
+| 31 | `governo-pede-anpd-companheiros-ia` | noticia | 646 | 4 | não | 1 | 2026-09-21 | 646 palavras (faltam 154+); sem link para guia | em PR #740 (CI/merge/deploy pendentes)  |
+| 32 | `anthropic-s1-ipo-nasdaq-ant-receita-prejuizo` | noticia | 647 | 0 | sim | 0 | 2026-10-27 | 647 palavras (faltam 153+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | em PR #741 (CI/merge/deploy pendentes)  |
 | 33 | `nvidia-amd-investem-us-4-bilhoes-meta-muse` | noticia | 752 | 0 | sim | 0 | 2026-10-27 | 752 palavras (faltam 48+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 34 | `ipad-mini-a20-pro-oled-85-polegadas` | noticia | 692 | 0 | sim | 0 | 2026-10-26 | 692 palavras (faltam 108+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 35 | `meta-oferta-us-35-bilhoes-expansao-ia` | noticia | 648 | 0 | sim | 0 | 2026-10-26 | 648 palavras (faltam 152+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
