@@ -3644,6 +3644,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgcCGOKkeAb",
       "story": "https://www.instagram.com/stories/hello.the.zero/4043115907563561706",
       "reel": "https://www.instagram.com/reel/DgcbVEghWzF/"
+    },
+    "aws-claude-on-premise-petrobras": {
+      "article_url": "https://www.thezero.com.br/noticia/aws-claude-on-premise-petrobras",
+      "pr": 816,
+      "commit": "393cefd1b7207aa85dfbe2e200066efc6c3a7b68",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/aws-claude-on-premise-petrobras.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/aws-claude-on-premise-petrobras.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/aws-claude-on-premise-petrobras-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgc1-RyG_uW/",
+      "slug": "aws-claude-on-premise-petrobras",
+      "updated_at": "2026-12-02T15:09:48Z"
     }
   }
 }
