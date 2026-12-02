@@ -1,0 +1,58 @@
+---
+title: "Amazon lança Ergo, seu primeiro modelo de pesos abertos, com foco em programação e agentes"
+seoTitle: "Amazon Ergo: modelo aberto estreia no Bedrock a US$ 1 por milhão de tokens"
+seoDescription: "Amazon apresenta o Ergo, modelo de pesos abertos para programação e agentes, disponível no Bedrock a US$ 1 por milhão de tokens de entrada."
+excerpt: "Criado pelo novo laboratório Amazon Frontier Model Research, o Ergo promete tarefas de engenharia de software 50% mais rápidas que o Kimi K3.1 Pro e chega ao Bedrock com pesos abertos."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2026-12-02T08:00:00-03:00"
+updated: "2026-12-02T08:00:00-03:00"
+featured: false
+kicker: "IA · modelos"
+author: "nicholas"
+cover: "/images/posts/amazon-ergo-modelo-aberto/cover.jpg"
+coverAlt: "Andy Jassy, CEO da Amazon, em retrato ao ar livre"
+coverCredit: "Lisi Mezistrano Wolf / Wikimedia Commons (CC BY-SA 4.0). Foto ilustrativa, recortada"
+coverSource: "https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg"
+cover_source: real
+---
+
+A Amazon apresentou na segunda-feira (1º) o **Ergo**, seu primeiro modelo de fundação de pesos abertos, voltado a engenharia de software e fluxos de trabalho com agentes de IA. O anúncio marca a entrada oficial da empresa na disputa dos modelos abertos de código, território dominado até agora por chinesas como Moonshot AI, Zhipu e DeepSeek, além da francesa Mistral.
+
+O modelo foi criado pelo **Amazon Frontier Model Research (FMR)**, laboratório de pesquisa montado neste ano e liderado por cientistas recrutados de centros de ponta. Segundo a Amazon, o Ergo é o primeiro de uma série de modelos do grupo.
+
+## Números são da própria Amazon
+
+A Amazon divulgou 13 benchmarks e afirma que o Ergo lidera entre os modelos americanos de pesos abertos em sete deles. Os principais resultados informados pela empresa:
+
+- **DeepSWE** (agentes de engenharia de software): 74,2% — segundo lugar geral, atrás apenas do [Kimi K3.1 Pro](/noticia/kimi-k3-1-pro-pesos-abertos-1-milhao-tokens) (77,9%) e à frente de Opus 5.5 e GPT-5.5;
+- **AutomationBench-AA** (automação de trabalho real): 70,0%, atrás só do GPT-6 Astra (71,8%);
+- **Terminal-Bench Science** (pesquisa científica autônoma): 21,3%, em quarto lugar;
+- **FMR-Bench**: teste interno inédito da própria Amazon, no qual o Ergo marcou 65,4% — melhor que GPT-5.5 (55,3%) e Opus 4.8 (40,8%), mas distante de Opus 5.5 (85,3%) e GPT-6 Astra (80,8%).
+
+O destaque da apresentação não foi qualidade bruta, e sim eficiência. Na comparação direta com o Kimi K3.1 Pro em tarefas reais de engenharia de software, a Amazon diz que o Ergo concluiu cada tarefa em **14,3 minutos, contra 21,7 minutos do rival** — cerca de 50% mais rápido — a um custo médio de **US$ 1,41 por tarefa, contra US$ 1,58**, algo como 10% mais barato.
+
+Os números vêm todos de material da própria Amazon e ainda não foram reproduzidos por avaliações independentes. A comparação em benchmark interno inédito, que coloca o Ergo atrás dos modelos fechados de fronteira, sugere que a promessa central é custo e velocidade, não a liderança absoluta de desempenho.
+
+## O que ele faz na prática
+
+O Ergo foi desenhado para tarefas longas, de várias etapas, executadas com autonomia: o modelo explora o problema, verifica o próprio trabalho e para quando considera a missão cumprida. Nas demonstrações da Amazon, a partir de um único comando e sem intervenção humana, o modelo escreveu um jogo de xadrez completo com adversário de computador, renderizou a luz de estrelas se curvando em torno de um buraco negro e fez a triagem de uma caixa de e-mails de suporte acumulada no fim de semana. Os casos de uso sugeridos vão de engenheiros que entregam um documento de design e recebem uma funcionalidade pronta a equipes jurídicas e de análise conferindo documentos contra políticas internas.
+
+## Quanto custa no Bedrock
+
+O Ergo já está disponível no **Amazon Bedrock**, a plataforma de IA gerenciada da AWS, com cobrança por tokens: **US$ 1,00 por milhão de tokens de entrada e US$ 3,00 por milhão de saída** no modo de inferência global. Na conversão direta pela cotação atual, algo em torno de R$ 5,60 e R$ 16,70, respectivamente — sem contar impostos e a margem de revendedores locais.
+
+Para empresas brasileiras, há duas ressalvas práticas. A primeira é geográfica: o modelo é servido por inferência entre regiões dos Estados Unidos ou de alcance global (que pode rotear requisições para União Europeia e Ásia-Pacífico), e não está disponível na China. A AWS não anunciou processamento na região de São Paulo, o que significa latência maior e tráfego de dados para fora do país na modalidade gerenciada. A segunda é contratual: no Bedrock, a AWS promete retenção zero de dados e indenização de propriedade intelectual sobre as saídas do modelo.
+
+## Pesos abertos mudam a conta
+
+O ponto que diferencia o Ergo de um GPT ou Claude é a licença. Os pesos podem ser baixados, modificados, redistribuídos e executados em infraestrutura própria — inclusive em servidores no Brasil, o que resolve de vez a questão de soberania dos dados e facilita adequação à LGPD. Dá também para ajustar o modelo com dados próprios no SageMaker AI, com receitas prontas da AWS.
+
+A licença é própria, não uma Apache 2.0. Ela é permissiva para uso comercial, mas impõe condições: quem opera um negócio de "modelo como serviço" com receita acima de **US$ 20 milhões** em 12 meses precisa de um acordo separado com a Amazon para revender o Ergo. Uso interno, pesquisa e incorporação do modelo em produtos próprios estão liberados. Há ainda uma política de uso aceitável que proíbe, entre outras coisas, tentar reconstruir os dados de treinamento.
+
+## O que isso muda
+
+Para quem avalia modelos para agentes de programação, o Ergo entra na conta pelo custo por tarefa concluída — métrica que importa mais do que o preço por token quando um agente gasta dezenas de chamadas em uma única missão. Nosso [guia de preços dos principais modelos de IA](/guias/modelos-ia-precos) ajuda a comparar o Ergo com as alternativas fechadas e abertas já disponíveis no Brasil.
+
+A corrida dos modelos abertos, que parecia coisa de laboratórios chineses e da Mistral, ganha agora uma das maiores empresas de tecnologia do mundo — com o argumento de que, em agentes, velocidade e custo valem mais do que o primeiro lugar no placar.
