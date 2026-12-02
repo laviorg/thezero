@@ -3588,6 +3588,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgZ6kIqG7ue",
       "story": "https://www.instagram.com/stories/hello.the.zero/4042519812852841189",
       "reel": "https://www.instagram.com/reel/DgaAyxxJdqy/"
+    },
+    "amazon-ergo-modelo-aberto": {
+      "article_url": "https://www.thezero.com.br/noticia/amazon-ergo-modelo-aberto",
+      "pr": 759,
+      "commit": "62aff35e596a72189a11d115aa27534633ef1871",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/amazon-ergo-modelo-aberto.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/amazon-ergo-modelo-aberto.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/amazon-ergo-modelo-aberto-story.jpg",
+      "ig": "https://www.instagram.com/p/DgbyOxXndJN/",
+      "slug": "amazon-ergo-modelo-aberto",
+      "updated_at": "2026-12-02T05:17:51Z"
     }
   }
 }
