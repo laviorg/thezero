@@ -367,3 +367,11 @@ Notícia com mais de 45 dias, 0 impressões no Google em 28 dias e corpo curto o
 | 6 | `kartboard-dash-gratis-na-steam-hoje` | noticia | 652 | 8 | não | 0 | 2026-09-26 | 652 palavras (faltam 148+); sem link para guia | pendente |
 | 7 | `graveyard-keeper-2-well-dweller-hoje` | noticia | 637 | 9 | não | 0 | 2026-09-22 | 637 palavras (faltam 163+); sem link para guia | pendente |
 | 8 | `motorola-signature-27-hoje` | noticia | 640 | 6 | sim | 0 | 2026-09-22 | 640 palavras (faltam 160+) | pendente |
+
+## Matérias novas retidas por capa (02/12/2026)
+
+Matérias novas (fora da fila de reescrita) abertas sem foto real específica que cumpra a regra de capa. Ficam em Draft até aparecer foto nítida, clara e específica do assunto, com direitos verificados.
+
+| slug | PR | motivo | status |
+|---|---|---|---|
+| `aws-quick-docs-sheets-slides` | #762 | sem foto real específica do AWS Quick com direitos verificados (logo sozinho e placa Audible reprovados; foto de AWS Summit escura e fora do assunto) | retido; PR #762 Draft |
