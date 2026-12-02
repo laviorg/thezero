@@ -22,6 +22,10 @@ O Google DeepMind apresentou nesta segunda-feira (1º) o **CellGemma**, um model
 
 E não é só promessa. Em colaboração com parceiros acadêmicos, as previsões do CellGemma foram testadas em laboratório e ajudaram a identificar drogas que **sensibilizam células tumorais resistentes à imunoterapia CAR-T** — um resultado verificado em células vivas, segundo a equipe.
 
+## O problema que ele ataca
+
+Um remédio raramente faz uma coisa só dentro da célula. Acertar um único alvo dispara uma reação em cadeia por várias vias conectadas, e a resposta ainda depende do contexto — o tipo específico de célula muda o resultado. Por causa dessa complexidade, hoje não existe um jeito confiável de escolher quais drogas testar ou quais alvos genéticos priorizar. O pesquisador acaba guiado pela intuição, testando na bancada compostos que agem sobre genes que ele já conhece bem. Esse processo físico de tentativa e erro é lento e caro, e só uma fração minúscula das estratégias de tratamento possíveis chega a ser testada. É esse gargalo que o modelo tenta alargar.
+
 ## Como o modelo funciona
 
 O CellGemma foi construído sobre a arquitetura **Gemma 4 E4B** e treinado com mais de **564 milhões de estados celulares**. Ele prevê a reação de células a quatro tipos de intervenção: medicamentos químicos de moléculas pequenas, proteínas de sinalização imune (citocinas), perturbações genéticas via CRISPR e tratamentos reais extraídos de conjuntos de dados de tumores de pacientes. Também modela combinações de alterações genéticas simultâneas, o que ajuda a entender como o câncer encontra "rotas de fuga" para sobreviver ao tratamento.
