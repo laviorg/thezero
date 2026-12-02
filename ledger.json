@@ -3627,6 +3627,17 @@
       "updated_at": "2026-12-02T06:52:13Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgb8-vnERnT",
       "story": "https://www.instagram.com/stories/hello.the.zero/4043093387381529388"
+    },
+    "google-cellgemma-modelo-aberto-celulas": {
+      "article_url": "https://www.thezero.com.br/noticia/google-cellgemma-modelo-aberto-celulas",
+      "pr": 764,
+      "commit": "6d45cc7f44c8cc48d08baf3890b37d9df92372de",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-cellgemma-modelo-aberto-celulas.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-cellgemma-modelo-aberto-celulas.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-cellgemma-modelo-aberto-celulas-story.jpg",
+      "ig": "https://www.instagram.com/p/DgcCDhjDn1m/",
+      "slug": "google-cellgemma-modelo-aberto-celulas",
+      "updated_at": "2026-12-02T07:36:20Z"
     }
   }
 }
