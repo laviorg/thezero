@@ -1,0 +1,43 @@
+---
+title: "Google DeepMind lança CellGemma, modelo aberto que prevê como células reagem a remédios"
+seoTitle: "CellGemma: modelo aberto do Google prevê reação de células a remédios"
+seoDescription: "Google DeepMind lança o CellGemma, modelo aberto que prevê como células reagem a remédios e já apontou drogas que sensibilizam tumores à imunoterapia."
+excerpt: "Modelo aberto do Google DeepMind simula a reação de células a remédios e, em teste de laboratório, apontou drogas que tornaram tumores resistentes vulneráveis à imunoterapia CAR-T."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2026-12-02T12:00:00-03:00"
+updated: "2026-12-02T12:00:00-03:00"
+featured: false
+kicker: "IA · modelos"
+author: "nicholas"
+cover: "/images/posts/google-cellgemma-modelo-aberto-celulas/cover.jpg"
+coverAlt: "Entrada da sede do Google DeepMind em Londres, com o logotipo do Google iluminado na fachada de vidro"
+coverCredit: "Gciriani / Wikimedia Commons (CC BY-SA 4.0). Foto ilustrativa, recortada"
+coverSource: "https://commons.wikimedia.org/wiki/File:Google-Deep_Mind_headquarters_in_London,_6_Pancras_Square.jpg"
+cover_source: real
+---
+
+O Google DeepMind apresentou nesta segunda-feira (1º) o **CellGemma**, um modelo aberto que prevê como células humanas reagem a remédios candidatos. A proposta é trocar parte do tentativa e erro de bancada por simulação: pesquisadores podem triar virtualmente milhares de drogas e alvos genéticos e levar ao laboratório só as apostas mais promissoras.
+
+E não é só promessa. Em colaboração com parceiros acadêmicos, as previsões do CellGemma foram testadas em laboratório e ajudaram a identificar drogas que **sensibilizam células tumorais resistentes à imunoterapia CAR-T** — um resultado verificado em células vivas, segundo a equipe.
+
+## Como o modelo funciona
+
+O CellGemma foi construído sobre a arquitetura **Gemma 4 E4B** e treinado com mais de **564 milhões de estados celulares**. Ele prevê a reação de células a quatro tipos de intervenção: medicamentos químicos de moléculas pequenas, proteínas de sinalização imune (citocinas), perturbações genéticas via CRISPR e tratamentos reais extraídos de conjuntos de dados de tumores de pacientes. Também modela combinações de alterações genéticas simultâneas, o que ajuda a entender como o câncer encontra "rotas de fuga" para sobreviver ao tratamento.
+
+Três escolhas de projeto sustentam o resultado, segundo o DeepMind. Em vez de quebrar nomes de genes em pedaços, o modelo recebeu quase **20 mil tokens dedicados, um por gene humano**, tratando cada célula como uma "frase" de genes ativos. A cada previsão, ele combina essa frase com contexto biológico profundo — a estrutura molecular do remédio ou as redes de proteínas do alvo. E, para não desperdiçar capacidade, o modelo gera apenas a lista compacta de genes que sobem ou descem em relação à resposta média esperada.
+
+Com um sexto do tamanho do modelo de 27 bilhões de parâmetros do ano passado, o CellGemma captura quase **50% mais sinal biológico verdadeiro** que a média estatística simples e foi o único modelo do estudo a superar essa média em todas as **32 avaliações de benchmark** medidas pela equipe. O tamanho reduzido tem função prática: roda em uma única GPU de estação de trabalho, sem depender de clusters de nuvem — o que barateia e protege dados sensíveis de pesquisa.
+
+## Da simulação para a bancada
+
+No teste que ancora o anúncio, o desafio era oncológico: a terapia CAR-T — que reprograma células imunes do paciente para atacar o câncer — funciona bem em cânceres do sangue, mas falha quando as células tumorais expressam pouco antígeno na superfície. A equipe usou o CellGemma para rodar **mais de um milhão de simulações**, varrendo quase 20 mil genes humanos e uma biblioteca de **15 mil drogas**, em busca de candidatos que aumentassem a expressão do antígeno GPNMB em células tumorais.
+
+As drogas priorizadas pelo modelo foram testadas em linhagens de câncer de tireoide com GPNMB baixo ou indetectável. Várias delas aumentaram a expressão da proteína na superfície das células — e, pré-tratadas com essas drogas, as células tumorais foram eliminadas pelas células CAR-T humanas, que sozinhas não conseguiam destruí-las. É uma prova de conceito de laboratório, não um tratamento: o caminho entre esse resultado e qualquer uso clínico é longo e passa por anos de testes.
+
+## Aberto, com licença Apache 2.0
+
+O CellGemma está disponível sob **licença Apache 2.0**, com pesos publicados no [Hugging Face](https://huggingface.co/google/cellgemma-e4b) e acesso pelo Google Colab e pelo AI Studio. O DeepMind também abriu um formulário para equipes de pesquisa interessadas em colaboração. O preprint científico, "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma", detalha a metodologia.
+
+Para o Brasil, o ponto prático é a mesma lógica dos modelos abertos de linguagem: pesquisa biomédica de ponta que antes exigia infraestrutura de big tech agora roda numa estação de trabalho com GPU — realidade possível para laboratórios de universidades públicas e farmacêuticas nacionais, que trabalham com orçamentos apertados e dados que não podem sair do país. O lançamento engrossa a leva de modelos científicos abertos do Google, na mesma família de propósito do AlphaFold, e chega na mesma semana em que a [NVIDIA apresentou seus próprios modelos abertos](/noticia/nvidia-nemotron-4-modelos-abertos) para saúde e indústria.
