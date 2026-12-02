@@ -3614,6 +3614,17 @@
       "updated_at": "2026-12-02T05:57:31Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgb2vN-ERGz",
       "story": "https://www.instagram.com/stories/hello.the.zero/4043065959753606095"
+    },
+    "nvidia-nemotron-4-modelos-abertos": {
+      "article_url": "https://www.thezero.com.br/noticia/nvidia-nemotron-4-modelos-abertos",
+      "pr": 761,
+      "commit": "5e8b86a96683c6604f63921145aa1dbb4d78a1d6",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/nvidia-nemotron-4-modelos-abertos.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/nvidia-nemotron-4-modelos-abertos.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/nvidia-nemotron-4-modelos-abertos-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgb89KhmzWl/",
+      "slug": "nvidia-nemotron-4-modelos-abertos",
+      "updated_at": "2026-12-02T06:51:37Z"
     }
   }
 }
