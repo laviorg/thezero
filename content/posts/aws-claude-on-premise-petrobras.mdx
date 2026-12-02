@@ -1,0 +1,62 @@
+---
+title: "Claude vai rodar dentro do data center do cliente pela 1ª vez. Petrobras está na lista"
+seoTitle: "AWS e Anthropic: Claude on-premises; Petrobras entre as interessadas"
+seoDescription: "AWS e Anthropic anunciam Claude rodando on-premises via AI Factories. Petrobras, Akbank e Forlex estão entre as organizações interessadas."
+excerpt: "Anunciado no re:Invent, o arranjo leva o Claude da Anthropic para dentro de data centers próprios de empresas reguladas, com isolamento que impede até a AWS de ver os dados. Petrobras aparece entre as primeiras interessadas."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2026-12-02T11:30:00-03:00"
+updated: "2026-12-02T11:30:00-03:00"
+featured: false
+kicker: "IA · modelos"
+author: "nicholas"
+cover: "/images/posts/aws-claude-on-premise-petrobras/cover.jpg"
+coverAlt: "Fachada da sede da Petrobras no Centro do Rio de Janeiro, com o nome da empresa visível na entrada"
+coverCredit: "Edmund Nigel Gall / Wikimedia Commons (CC BY-SA 2.0). Foto ilustrativa, recortada"
+coverSource: "https://commons.wikimedia.org/wiki/File:Petrobras_Headquarters,_Rio_de_Janeiro.jpg"
+cover_source: real
+---
+
+A AWS e a Anthropic anunciaram nesta terça-feira (1º), durante a conferência re:Invent em Las Vegas, que o **Claude** vai rodar pela primeira vez dentro do data center do próprio cliente, sem passar pela nuvem pública. O modelo fica disponível no serviço **AWS AI Factories** por meio do Amazon Bedrock, e a **Petrobras** aparece na lista de organizações que já sinalizaram interesse no arranjo, ao lado do banco turco Akbank e da empresa de tecnologia jurídica Forlex.
+
+A informação consta no comunicado oficial da Amazon e foi reportada de forma independente pelo TechCrunch. É a primeira vez que a Anthropic permite que um modelo Claude de fronteira saia dos servidores administrados por ela e pela nuvem pública.
+
+## O que é o AI Factories
+
+O AI Factories é o que a AWS antes chamava de nuvem privada: um pacote completo de infraestrutura de IA instalado dentro do data center do cliente. Entram no bolo os chips próprios Trainium ou GPUs da Nvidia, rede de alta velocidade, armazenamento, bancos de dados e os demais serviços da AWS. O cliente fornece o espaço físico e a energia; a Amazon instala, opera e mantém tudo, com os mesmos padrões de segurança de uma região normal da AWS.
+
+Cada AI Factory tem capacidade de computação dedicada a um único cliente ou a um grupo restrito de organizações confiáveis entre si, como órgãos de um programa nacional de IA soberana ou instituições de um mesmo setor regulado.
+
+## Por que a Anthropic topou agora
+
+A trava técnica que destravou o acordo tem nome: **Nitro v7**, a nova versão do sistema de isolamento de hardware da Amazon. Com o que a AWS chama de Zero Operator Access, nem os operadores da AWS nem a própria Anthropic conseguem acessar prompts, respostas ou arquivos enviados pelo cliente durante o processamento. Os dados também não são usados para treinar modelos.
+
+Esse isolamento é a resposta para a objeção clássica de setores regulados: bancos, governos e empresas de energia não podem mandar dados sensíveis para um servidor fora do próprio perímetro, por melhor que seja o contrato de confidencialidade. Com o Claude rodando fisicamente dentro do data center do cliente e blindado até do fornecedor, a objeção cai.
+
+Há também um motivo comercial. Empresas grandes vêm adotando modelos de pesos abertos justamente porque podem rodá-los no próprio hardware, sem precisar confiar em um laboratório fechado. Ao entrar no AI Factories, a Anthropic leva um modelo fechado para um território que antes era inacessível para ela: os data centers das organizações mais reguladas do mundo.
+
+## Agentes gerenciados entram junto
+
+O segundo anúncio do dia é o **Claude Managed Agents for Amazon Bedrock**, já disponível em prévia. É o harness de agentes construído pela Anthropic, mas operado como serviço gerenciado pela AWS: o desenvolvedor define o agente e o Claude planeja, escreve e executa código, chama ferramentas e conduz tarefas longas, com memória que persiste de uma sessão para outra.
+
+Os dados do agente ficam dentro da conta AWS do cliente, o código e as ferramentas idem, e o acesso é controlado pelo IAM, o sistema de permissões que as empresas já usam na nuvem da Amazon. Na prática, é a resposta da dupla AWS-Anthropic à corrida dos agentes corporativos, em que OpenAI, Google e Microsoft disputam a mesma mesa de operações.
+
+## Onde a Petrobras entra
+
+A citação da Petrobras no comunicado oficial coloca a estatal entre as primeiras organizações do mundo a avaliar a instalação do Claude on-premises. O interesse faz sentido no perfil da empresa: setor de energia é infraestrutura crítica, com dados de exploração, produção e logística que não podem sair do controle da companhia, e a Petrobras opera há anos uma das maiores infraestruturas de computação de alto desempenho da América Latina, usada para processamento sísmico.
+
+Para o Brasil, o movimento sinaliza uma mudança de patamar no debate sobre **soberania de dados**. Até aqui, a escolha para órgãos públicos e empresas reguladas era entre usar IA de ponta na nuvem, com os dados saindo do perímetro, ou rodar modelos abertos menos capazes em infraestrutura própria. O AI Factories tenta apagar essa fronteira: o modelo de fronteira passa a morar dentro do data center nacional, sem operador externo com acesso ao conteúdo.
+
+O anúncio não informa valores de contrato, prazos de implantação nem se a Petrobras já fechou acordo. A Amazon diz apenas que a estatal está entre as organizações que "buscam levar o Claude para on-premises". Nem a capacidade de atendimento da AWS no Brasil para esse tipo de projeto foi detalhada.
+
+## O que ainda não se sabe
+
+Os números de desempenho e as condições comerciais do AI Factories com Claude não foram divulgados. Também não há data para o fim da prévia do Managed Agents nem lista de regiões onde a oferta completa estará disponível. Como todo anúncio de conferência, os compromissos de segurança descritos, incluindo o Zero Operator Access do Nitro v7, são os declarados pelas empresas, sem auditoria independente publicada até agora.
+
+Para quem acompanha o custo dessas plataformas, vale lembrar que o preço por token é só uma parte da conta quando o assunto é agente corporativo. Nosso [guia de preços dos modelos de IA](/guias/modelos-ia-precos) compara o que os principais modelos cobram hoje nas modalidades já abertas ao público.
+
+## Fontes
+
+- [Amazon — AWS and Anthropic bring Claude on-premises via AI Factories](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
+- [TechCrunch — AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
