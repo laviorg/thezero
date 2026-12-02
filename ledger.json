@@ -3601,6 +3601,17 @@
       "updated_at": "2026-12-02T05:18:14Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgbyP9EFrtM",
       "story": "https://www.instagram.com/stories/hello.the.zero/4043046205697458326"
+    },
+    "google-modo-ia-carrefour-localiza-reservas": {
+      "article_url": "https://www.thezero.com.br/noticia/google-modo-ia-carrefour-localiza-reservas",
+      "pr": 760,
+      "commit": "33a5244f06da9b51aa1be122d60898e0df62e1ed",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-modo-ia-carrefour-localiza-reservas.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-modo-ia-carrefour-localiza-reservas.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-modo-ia-carrefour-localiza-reservas-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgb2uAvDXqC/",
+      "slug": "google-modo-ia-carrefour-localiza-reservas",
+      "updated_at": "2026-12-02T05:57:04Z"
     }
   }
 }
