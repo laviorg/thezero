@@ -7,40 +7,46 @@ category: ia
 subcategory: modelos
 format: noticia
 date: "2026-10-26T10:07:47-03:00"
+updated: "2026-12-01T17:40:00-03:00"
 featured: false
 kicker: "IA · voz"
 author: "nicholas"
 cover: "/images/posts/mistral-voxtral-3-agentes-de-voz/cover.jpg"
-coverAlt: "Arte abstrata em blocos azuis, azul-claro e um quadrado vermelho sobre fundo escuro, usada pela Mistral na divulgação do Voxtral 3. Imagem ilustrativa"
-coverCredit: "Divulgação/Mistral AI"
+coverAlt: "Arthur Mensch, cofundador e CEO da Mistral AI, à direita, em reunião com o primeiro-ministro britânico, Keir Starmer, em Londres, em janeiro de 2025. Foto ilustrativa"
+coverCredit: "Simon Dawson / No 10 Downing Street, via Wikimedia Commons (OGL 3.0). Foto ilustrativa, recortada"
 ---
 
-A francesa **Mistral** lançou o **Voxtral 3**, nova família de modelos de transcrição e geração de voz, junto com um **SDK para agentes de voz**. A ideia é juntar em um só fluxo em tempo real o que um atendente automático precisa fazer: ouvir, raciocinar, chamar sistemas e responder falando. Segundo a empresa, o conjunto está disponível pela API hospedada na Europa ou para instalação em infraestrutura própria.
+A francesa **Mistral** lançou o **[Voxtral 3](https://mistral.ai/news/voxtral-3/)**, nova família de modelos de transcrição e geração de voz, junto com um **SDK para agentes de voz**. A ideia é juntar em um só fluxo em tempo real o que um atendente automático precisa fazer: ouvir, raciocinar, chamar sistemas e responder falando. Os casos de uso citados são centrais de atendimento, service desks, assistentes virtuais e copilotos operados sem as mãos. Segundo a empresa, o conjunto está disponível pela API da Mistral, com endpoints na Europa, nos Estados Unidos e globais, ou para instalação em infraestrutura própria, opção voltada a quem precisa de soberania de dados.
 
 ## Cinco modelos, três para ouvir e dois para falar
 
-Para transcrição são três modelos: **Voxtral Mini Transcribe 3** (áudio gravado), **Voxtral Small Transcribe 3** (mais preciso) e **Voxtral Mini Transcribe Realtime 3**, pensado para legendas ao vivo e agentes. Para fala, entram o **Voxtral TTS 3**, que converte texto pronto, e o **Voxtral TTS Realtime 3**, que gera voz durante a conversa.
+Para transcrição são três modelos: **Voxtral Mini Transcribe 3** (áudio gravado, com 4 bilhões de parâmetros), **Voxtral Small Transcribe 3** (mais preciso) e **Voxtral Mini Transcribe Realtime 3**, pensado para legendas ao vivo e agentes, com latência abaixo de 500 milissegundos. Para fala, o **Voxtral Mini TTS 3** roda em duas versões: em lote, para converter texto pronto, e em tempo real, para gerar voz durante a conversa.
 
-A cobertura de idiomas cresceu bastante. Os modelos de transcrição de áudio gravado passam de 13 para 50 idiomas, e a versão em tempo real cobre 45 línguas e dialetos. Na geração de voz, o salto é de nove para 35 idiomas e mais de 50 dialetos. As vozes prontas estão disponíveis em 18 idiomas, e o **português do Brasil** está na lista.
+A cobertura de idiomas cresceu bastante. Os modelos de transcrição de áudio gravado passam a cobrir 50 idiomas, incluindo as 24 línguas oficiais da União Europeia, e a versão em tempo real entende mais de 35 idiomas. Na geração de voz, são mais de 35 idiomas e mais de 50 dialetos, com atenção a diferenças de pronúncia, registro formal ou informal e convenções locais de data, moeda e endereço. As vozes prontas estão disponíveis em 18 idiomas, e o **português do Brasil** está na lista.
 
-A Mistral afirma que a versão Small supera Whisper, Scribe v2 e Gemini 3.5 Transcribe em testes próprios de transcrição multilíngue e identificação de quem fala. São avaliações da própria empresa, ainda sem reprodução independente.
+A Mistral afirma que a versão Small supera Whisper, Scribe v2 e Gemini 3.5 Transcribe em testes próprios de transcrição multilíngue e identificação de quem fala. São avaliações da própria empresa, com média de erro (WER) calculada sobre a interseção de 45 idiomas do benchmark FLEURS, ainda sem reprodução independente.
 
 ## Mais controle sobre a voz
 
-Na fala, o desenvolvedor pode usar etiquetas para 34 emoções e duas velocidades, além de definir como nomes e termos técnicos devem ser pronunciados. O modelo também usa o áudio de trocas anteriores para ajustar o tom da resposta. Instruções de estilo em linguagem comum não existem no lançamento.
+Na fala, o desenvolvedor pode usar as variáveis de emoção, ritmo e ênfase, além de definir em uma biblioteca de vocabulário como nomes e termos técnicos devem ser pronunciados. O modelo também usa o áudio de trocas anteriores para ajustar o tom da resposta, o que a Mistral chama de TTS contextual.
 
 Há ainda o **Pro Voice**, que reproduz o estilo e a gama emocional de uma pessoa em vários idiomas a partir de cerca de 30 minutos de áudio.
 
-Na transcrição ao vivo, o modelo ganha identificação de quem está falando e detecção de fim de fala, útil para o agente decidir quando responder. Os dois recursos não rodam na mesma sessão. E há uma perda: os modelos novos não entregam mais carimbo de tempo por palavra, só por segmento, o que obriga quem faz legenda a usar outra ferramenta de alinhamento.
+Na transcrição ao vivo, o modelo ganha identificação de quem está falando (diarização) e detecção de fim de fala, útil para o agente decidir quando responder. Os modelos de transcrição aceitam ainda o envio de termos-chave e nomes próprios como contexto, para melhorar o reconhecimento de vocabulário técnico sem precisar de fine-tuning.
 
 ## O SDK de agentes de voz
 
-O **Voice Agents SDK** foi construído sobre o LiveKit e liga transcrição, modelo de linguagem, chamada de ferramentas e voz em um único pipeline. O agente pode consultar informações, checar uma conta ou marcar um horário em sistemas da empresa, e o usuário pode interrompê-lo enquanto ele fala. Cada etapa usa um modelo separado, então dá para trocar o modelo de linguagem ou a voz sem reescrever o agente. O SDK roda em aplicações de navegador; integração com telefonia, no lançamento, é só para clientes corporativos.
+O **Voice Agents SDK** foi construído sobre o LiveKit e liga transcrição, modelo de linguagem, chamada de ferramentas e voz em um único pipeline. O agente pode consultar informações, checar uma conta ou marcar um horário em sistemas da empresa, e o usuário pode interrompê-lo enquanto ele fala. Segundo a Mistral, nenhuma etapa espera a anterior terminar, e cada turno da conversa fecha em menos de um segundo. Cada etapa usa um modelo separado, então dá para trocar o modelo de linguagem ou a voz sem reescrever o agente. Há SDKs em Python e Node.js para aplicações locais ou de servidor, e um SDK de navegador em TypeScript. A integração com telefonia, no lançamento, é só para clientes corporativos, via equipe da Mistral. Um [levantamento da Invide Labs](https://blog.invidelabs.com/voxtral-3-voice-agent-sdk/) sobre a documentação aponta limites práticos no lançamento: por telefone, o agente só recebe ligações, não faz, e não consegue transferir a chamada para uma pessoa; ferramentas customizadas que rodam no navegador do usuário também não funcionam em chamadas, que dependem de integrações no servidor.
 
 ## Quanto custa
 
-A transcrição em lote do Mini custa US$ 0,0035 por minuto, e a versão em tempo real, US$ 0,008 por minuto. A geração de voz sai por US$ 13 por milhão de caracteres, valor que a Mistral compara com OpenAI TTS-1, Deepgram, ElevenLabs Flash e Gemini Flash.
+A transcrição em lote do Mini custa US$ 0,0035 por minuto, a do Small sai por US$ 0,004 e a versão em tempo real, por US$ 0,008. A geração de voz custa US$ 13 por milhão de caracteres, valor que a Mistral compara com OpenAI TTS-1, Deepgram, ElevenLabs Flash e Gemini Flash. O uso do agente de voz completo pela API começa em US$ 0,04 por minuto com o Mistral Small como modelo de raciocínio, ou US$ 0,08 por minuto com outro modelo, conforme a tabela de preços levantada pela Invide Labs.
 
 ## O que isso significa no Brasil
 
-Para empresas e desenvolvedores brasileiros, o ponto central é ter voz pronta em português do Brasil num pacote que pode rodar em infraestrutura própria, o que ajuda em exigências de dados como a LGPD. Preços em dólar pesam no custo final de quem opera em reais. E, como todo agente que age em nome de alguém, ele precisa de limites: vale ler antes o nosso guia [Agente de IA no PC: permissões que você não deve marcar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar).
+Para empresas e desenvolvedores brasileiros, o ponto central é ter voz pronta em português do Brasil num pacote que pode rodar em infraestrutura própria, com controle sobre onde o áudio é processado e se as conversas são retidas, o que ajuda em exigências de dados como a LGPD. Preços em dólar pesam no custo final de quem opera em reais. E, como todo agente que age em nome de alguém, ele precisa de limites: vale ler antes o nosso guia [Agente de IA no PC: permissões que você não deve marcar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar).
+
+## Fontes
+
+- [Voxtral 3: Speech-to-Text, TTS & Voice Agents — Mistral AI](https://mistral.ai/news/voxtral-3/)
+- [Voxtral 3 voice-agent SDK pricing and migration changes — Invide Labs](https://blog.invidelabs.com/voxtral-3-voice-agent-sdk/)
