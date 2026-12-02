@@ -78,11 +78,11 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 | 22 | `spotify-audiolivros-brasil-12-horas-premium` | noticia | 620 | 2 | não | 4 | 2026-10-07 | 620 palavras (faltam 180+); sem link para guia | feito; PR #724  |
 | 23 | `google-gemini-limite-modelos-gratis-ai-plus` | noticia | 741 | 5 | não | 4 | 2026-10-04 | 741 palavras (faltam 59+); sem link para guia | feito; PR #727 (+ ajuste #728)  |
 | 24 | `capcom-re-engine-projeto-rex-ia` | noticia | 715 | 4 | não | 3 | 2026-10-03 | 715 palavras (faltam 85+); sem link para guia | feito; PR #723  |
-| 25 | `the-doll-shop-lancamento-steam-atelier-sento` | noticia | 786 | 2 | não | 2 | 2026-10-12 | 786 palavras (faltam 14+); sem link para guia | pendente |
+| 25 | `the-doll-shop-lancamento-steam-atelier-sento` | noticia | 786 | 2 | não | 2 | 2026-10-12 | 786 palavras (faltam 14+); sem link para guia | feito; PR #765 |
 | 26 | `google-beam-uso-20-locais-familias-militares` | noticia | 638 | 0 | sim | 1 | 2026-10-26 | 638 palavras (faltam 162+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | feito; PR #729 (+ crédito #735)  |
-| 27 | `valor-mortis-lancamento-steam-one-more-level` | noticia | 780 | 5 | não | 1 | 2026-10-13 | 780 palavras (faltam 20+); sem link para guia | pendente |
-| 28 | `squadron-42-steam-lancamento-2027` | noticia | 753 | 3 | não | 1 | 2026-10-11 | 753 palavras (faltam 47+); sem link para guia | pendente |
-| 29 | `microsoft-testa-xbox-pc-garrison-mais-rapido` | noticia | 787 | 2 | não | 1 | 2026-10-10 | 787 palavras (faltam 13+); sem link para guia | pendente |
+| 27 | `valor-mortis-lancamento-steam-one-more-level` | noticia | 780 | 5 | não | 1 | 2026-10-13 | 780 palavras (faltam 20+); sem link para guia | feito; PR #766 |
+| 28 | `squadron-42-steam-lancamento-2027` | noticia | 753 | 3 | não | 1 | 2026-10-11 | 753 palavras (faltam 47+); sem link para guia | feito; PR #767 |
+| 29 | `microsoft-testa-xbox-pc-garrison-mais-rapido` | noticia | 787 | 2 | não | 1 | 2026-10-10 | 787 palavras (faltam 13+); sem link para guia | feito; PR #768 |
 | 30 | `gigabyte-ai-top-100-b850-desktop` | noticia | 655 | 2 | não | 1 | 2026-10-04 | 655 palavras (faltam 145+); sem link para guia | retido (capa: Divulgação Gigabyte sem licença verificada); PR #739 Draft  |
 
 
