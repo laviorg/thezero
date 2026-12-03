@@ -3697,6 +3697,17 @@
       "updated_at": "2026-12-03T16:28:57Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgfjyteIHEZ",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044108533552995500"
+    },
+    "logitech-g-pro-x3-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/logitech-g-pro-x3-brasil",
+      "pr": 828,
+      "commit": "df51955fd6324e9324810e7d7a1ba0e782717ff4",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/logitech-g-pro-x3-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/logitech-g-pro-x3-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/logitech-g-pro-x3-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DgfothPnJVH/",
+      "slug": "logitech-g-pro-x3-brasil",
+      "updated_at": "2026-12-03T17:11:37Z"
     }
   }
 }
