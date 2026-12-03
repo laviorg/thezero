@@ -3710,6 +3710,17 @@
       "updated_at": "2026-12-03T17:12:06Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgfouo7ILM5",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044130276372067428"
+    },
+    "tap-to-share-android-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/tap-to-share-android-brasil",
+      "pr": 829,
+      "commit": "1eb66152bd06fbfb7a79faebaa5e08a867f0debd",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/tap-to-share-android-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/tap-to-share-android-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/tap-to-share-android-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DgfxhmrI4ba/",
+      "slug": "tap-to-share-android-brasil",
+      "updated_at": "2026-12-03T18:28:45Z"
     }
   }
 }
