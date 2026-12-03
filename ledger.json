@@ -3658,6 +3658,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgc2APtm214",
       "story": "https://www.instagram.com/stories/hello.the.zero/4043344195947229395",
       "reel": "https://www.instagram.com/reel/Dgc2JYwzGzm/"
+    },
+    "meta-muse-chega-ao-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/meta-muse-chega-ao-brasil",
+      "pr": 825,
+      "commit": "6bcfbfe8f4f7186c2f9b7601dbee866dd74a12bc",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/meta-muse-chega-ao-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/meta-muse-chega-ao-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/meta-muse-chega-ao-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DgfT8IeoBym/",
+      "slug": "meta-muse-chega-ao-brasil",
+      "updated_at": "2026-12-03T14:10:08Z"
     }
   }
 }
