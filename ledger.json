@@ -3671,6 +3671,17 @@
       "updated_at": "2026-12-03T14:10:32Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgfT9ZFoKe2",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044038888721466790"
+    },
+    "ipad-mini-oled-preco-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/ipad-mini-oled-preco-brasil",
+      "pr": 826,
+      "commit": "ef9c87f87e63b319289ca40aeb72045d71cfff09",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ipad-mini-oled-preco-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ipad-mini-oled-preco-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ipad-mini-oled-preco-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DgfdYUIDV2X/",
+      "slug": "ipad-mini-oled-preco-brasil",
+      "updated_at": "2026-12-03T15:32:36Z"
     }
   }
 }
