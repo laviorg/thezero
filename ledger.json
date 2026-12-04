@@ -3736,6 +3736,17 @@
       "updated_at": "2026-12-04T04:06:36Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DggzpBTFZoi",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044459693812124811"
+    },
+    "dragon-quest-monsters-withered-world-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/dragon-quest-monsters-withered-world-brasil",
+      "pr": 831,
+      "commit": "896272cf59bb2f6c8f8504b9a81f384cacf7031c",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/dragon-quest-monsters-withered-world-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/dragon-quest-monsters-withered-world-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/dragon-quest-monsters-withered-world-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgg5ircIdrh/",
+      "slug": "dragon-quest-monsters-withered-world-brasil",
+      "updated_at": "2026-12-04T04:58:01Z"
     }
   }
 }
