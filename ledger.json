@@ -3775,6 +3775,17 @@
       "updated_at": "2026-12-04T06:33:22Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DghEb5Lm4Sl",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044533572174993132"
+    },
+    "professor-layton-new-world-of-steam-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/professor-layton-new-world-of-steam-brasil",
+      "pr": 834,
+      "commit": "1858de14d19411f8ed36e40539839b151b43b9cf",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/professor-layton-new-world-of-steam-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/professor-layton-new-world-of-steam-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/professor-layton-new-world-of-steam-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DghKKkvGB4x/",
+      "slug": "professor-layton-new-world-of-steam-brasil",
+      "updated_at": "2026-12-04T07:23:16Z"
     }
   }
 }
