@@ -3749,6 +3749,17 @@
       "updated_at": "2026-12-04T04:58:24Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgg5kfYFso5",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044485771864903987"
+    },
+    "xenoblade-chronicles-3-switch-2-edition-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/xenoblade-chronicles-3-switch-2-edition-brasil",
+      "pr": 832,
+      "commit": "f52869b9b4468df03477e3b21b1adde35799f1e1",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/xenoblade-chronicles-3-switch-2-edition-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/xenoblade-chronicles-3-switch-2-edition-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/xenoblade-chronicles-3-switch-2-edition-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgg-6ucIMv5/",
+      "slug": "xenoblade-chronicles-3-switch-2-edition-brasil",
+      "updated_at": "2026-12-04T05:44:55Z"
     }
   }
 }
