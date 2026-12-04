@@ -3723,6 +3723,17 @@
       "updated_at": "2026-12-03T18:29:16Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgfxjqFGLfB",
       "story": "https://www.instagram.com/stories/hello.the.zero/4044169080840877558"
+    },
+    "rayman-legends-retold-lancamento-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/rayman-legends-retold-lancamento-brasil",
+      "pr": 830,
+      "commit": "0944327b6c861d504828354fa5e1fad7ba1f64b6",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/rayman-legends-retold-lancamento-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/rayman-legends-retold-lancamento-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/rayman-legends-retold-lancamento-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DggznzWjpwJ/",
+      "slug": "rayman-legends-retold-lancamento-brasil",
+      "updated_at": "2026-12-04T04:06:13Z"
     }
   }
 }
