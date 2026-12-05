@@ -3801,6 +3801,17 @@
       "updated_at": "2026-12-05T04:25:35Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgjamwjDHq3",
       "story": "https://www.instagram.com/stories/hello.the.zero/4045194020209220302"
+    },
+    "gemini-4-live-voz-brasileira-traducao": {
+      "article_url": "https://www.thezero.com.br/noticia/gemini-4-live-voz-brasileira-traducao",
+      "pr": 837,
+      "commit": "9daaffac94c52cc72d2be5abcf0d268641c4130f",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-4-live-voz-brasileira-traducao.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-4-live-voz-brasileira-traducao.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-4-live-voz-brasileira-traducao-story.jpg",
+      "ig": "https://www.instagram.com/p/DgjfatHmLVI/",
+      "slug": "gemini-4-live-voz-brasileira-traducao",
+      "updated_at": "2026-12-05T05:07:27Z"
     }
   }
 }
