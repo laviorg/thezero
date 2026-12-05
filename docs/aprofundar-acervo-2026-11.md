@@ -300,58 +300,58 @@ O corpo já cumpre o padrão (800+ palavras, 2+ fontes, ângulo BR). Falta um li
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `on-hold-call-center-simulator-lancamento-steam` | noticia | 822 | 2 | não | 45 | 2026-10-10 | sem link para guia | pendente |
-| 2 | `netflix-aumenta-precos-brasil-setenta-reais` | noticia | 1060 | 3 | não | 24 | 2026-10-15 | sem link para guia | pendente |
-| 3 | `analogue-super-nt-mega-sg-plus-fpga-retro` | noticia | 1080 | 6 | não | 15 | 2026-10-17 | sem link para guia | pendente |
-| 4 | `apple-iphone-duo-pre-venda-brasil-outubro` | noticia | 1159 | 6 | não | 13 | 2026-10-16 | sem link para guia | pendente |
-| 5 | `droiddeck-steam-windows-android` | noticia | 1112 | 3 | não | 12 | 2026-10-14 | sem link para guia | pendente |
-| 6 | `florida-pede-travar-modelo-novo-openai` | noticia | 1191 | 6 | não | 12 | 2026-09-28 | sem link para guia | pendente |
-| 7 | `gta-6-trailer-lancamento-rockstar` | noticia | 805 | 8 | não | 7 | 2026-10-15 | sem link para guia | pendente |
-| 8 | `epic-games-launcher-ia-linux` | noticia | 809 | 2 | não | 7 | 2026-10-14 | sem link para guia | pendente |
-| 9 | `pinball-fx-vr-chega-steam` | noticia | 812 | 4 | não | 7 | 2026-10-14 | sem link para guia | pendente |
-| 10 | `amazon-kindle-2026-tela-plana-aluminio` | noticia | 1038 | 5 | não | 5 | 2026-10-01 | sem link para guia | pendente |
-| 11 | `asus-googlebook-14-analise-hardware-software` | noticia | 1355 | 6 | não | 4 | 2026-10-15 | sem link para guia | pendente |
-| 12 | `qualcomm-vence-arm-processo-usd-2-indenizacao` | noticia | 817 | 3 | não | 3 | 2026-10-14 | sem link para guia | pendente |
-| 13 | `ace-combat-8-hoje` | noticia | 819 | 8 | não | 3 | 2026-10-02 | sem link para guia | pendente |
-| 14 | `reddit-encerra-rss-bloqueia-old-reddit` | noticia | 849 | 5 | não | 3 | 2026-09-30 | sem link para guia | pendente |
-| 15 | `openai-dots-pro-sem-custo-extra` | noticia | 921 | 5 | não | 3 | 2026-09-29 | sem link para guia | pendente |
-| 16 | `apple-taction-57-bi-taptic-iphone-watch` | noticia | 1057 | 6 | não | 3 | 2026-09-26 | sem link para guia | pendente |
-| 17 | `google-play-cria-apps-ia-studio-android-sem-conta-dev` | noticia | 830 | 5 | não | 2 | 2026-10-13 | sem link para guia | pendente |
-| 18 | `adobe-photoshop-lightroom-gemini-so-ingles` | noticia | 938 | 4 | não | 2 | 2026-09-25 | sem link para guia | pendente |
-| 19 | `copilot-home-code-autopilot-previa` | noticia | 832 | 3 | não | 2 | 2026-09-25 | sem link para guia | pendente |
-| 20 | `firecrawl-75-mi-alexandria-brasil-2027` | noticia | 954 | 6 | não | 2 | 2026-09-22 | sem link para guia | pendente |
-| 21 | `discord-tira-apps-bloqueio-video-anpd` | noticia | 966 | 6 | não | 2 | 2026-09-21 | sem link para guia | pendente |
-| 22 | `no-mans-sky-iphone-ipad-lancamento-outubro` | noticia | 900 | 8 | não | 1 | 2026-10-12 | sem link para guia | pendente |
-| 23 | `rtx-spark-superchip-laptops-desktops` | noticia | 1129 | 6 | não | 1 | 2026-10-02 | sem link para guia | pendente |
-| 24 | `strands-decider-2b-aws` | noticia | 925 | 6 | não | 1 | 2026-10-02 | sem link para guia | pendente |
+| 1 | `on-hold-call-center-simulator-lancamento-steam` | noticia | 822 | 2 | não | 45 | 2026-10-10 | sem link para guia | feito; PR #769 |
+| 2 | `netflix-aumenta-precos-brasil-setenta-reais` | noticia | 1060 | 3 | não | 24 | 2026-10-15 | sem link para guia | feito; PR #770 |
+| 3 | `analogue-super-nt-mega-sg-plus-fpga-retro` | noticia | 1080 | 6 | não | 15 | 2026-10-17 | sem link para guia | feito; PR #771 |
+| 4 | `apple-iphone-duo-pre-venda-brasil-outubro` | noticia | 1159 | 6 | não | 13 | 2026-10-16 | sem link para guia | feito; PR #772 |
+| 5 | `droiddeck-steam-windows-android` | noticia | 1112 | 3 | não | 12 | 2026-10-14 | sem link para guia | feito; PR #774 |
+| 6 | `florida-pede-travar-modelo-novo-openai` | noticia | 1191 | 6 | não | 12 | 2026-09-28 | sem link para guia | feito; PR #775 |
+| 7 | `gta-6-trailer-lancamento-rockstar` | noticia | 805 | 8 | não | 7 | 2026-10-15 | sem link para guia | feito; PR #776 |
+| 8 | `epic-games-launcher-ia-linux` | noticia | 809 | 2 | não | 7 | 2026-10-14 | sem link para guia | feito; PR #777 |
+| 9 | `pinball-fx-vr-chega-steam` | noticia | 812 | 4 | não | 7 | 2026-10-14 | sem link para guia | feito; PR #778 |
+| 10 | `amazon-kindle-2026-tela-plana-aluminio` | noticia | 1038 | 5 | não | 5 | 2026-10-01 | sem link para guia | feito; PR #779 |
+| 11 | `asus-googlebook-14-analise-hardware-software` | noticia | 1355 | 6 | não | 4 | 2026-10-15 | sem link para guia | feito; PR #780 |
+| 12 | `qualcomm-vence-arm-processo-usd-2-indenizacao` | noticia | 817 | 3 | não | 3 | 2026-10-14 | sem link para guia | feito; PR #781 |
+| 13 | `ace-combat-8-hoje` | noticia | 819 | 8 | não | 3 | 2026-10-02 | sem link para guia | feito; PR #782 |
+| 14 | `reddit-encerra-rss-bloqueia-old-reddit` | noticia | 849 | 5 | não | 3 | 2026-09-30 | sem link para guia | retido (sem guia do mesmo assunto no acervo) |
+| 15 | `openai-dots-pro-sem-custo-extra` | noticia | 921 | 5 | não | 3 | 2026-09-29 | sem link para guia | retido; PR #783 Draft |
+| 16 | `apple-taction-57-bi-taptic-iphone-watch` | noticia | 1057 | 6 | não | 3 | 2026-09-26 | sem link para guia | feito; PR #784 |
+| 17 | `google-play-cria-apps-ia-studio-android-sem-conta-dev` | noticia | 830 | 5 | não | 2 | 2026-10-13 | sem link para guia | feito; PR #785 |
+| 18 | `adobe-photoshop-lightroom-gemini-so-ingles` | noticia | 938 | 4 | não | 2 | 2026-09-25 | sem link para guia | feito; PR #786 |
+| 19 | `copilot-home-code-autopilot-previa` | noticia | 832 | 3 | não | 2 | 2026-09-25 | sem link para guia | feito; PR #787 |
+| 20 | `firecrawl-75-mi-alexandria-brasil-2027` | noticia | 954 | 6 | não | 2 | 2026-09-22 | sem link para guia | feito; PR #788 |
+| 21 | `discord-tira-apps-bloqueio-video-anpd` | noticia | 966 | 6 | não | 2 | 2026-09-21 | sem link para guia | feito; PR #789 |
+| 22 | `no-mans-sky-iphone-ipad-lancamento-outubro` | noticia | 900 | 8 | não | 1 | 2026-10-12 | sem link para guia | feito; PR #790 |
+| 23 | `rtx-spark-superchip-laptops-desktops` | noticia | 1129 | 6 | não | 1 | 2026-10-02 | sem link para guia | feito; PR #791 |
+| 24 | `strands-decider-2b-aws` | noticia | 925 | 6 | não | 1 | 2026-10-02 | sem link para guia | feito; PR #792 |
 | 25 | `keep-driving-ps5-xbox-hoje` | noticia | 934 | 7 | não | 1 | 2026-09-28 | sem link para guia | feito; PR #752 |
-| 26 | `gemini-flipkart-botao-comprar-india` | noticia | 895 | 6 | não | 1 | 2026-09-27 | sem link para guia | pendente |
+| 26 | `gemini-flipkart-botao-comprar-india` | noticia | 895 | 6 | não | 1 | 2026-09-27 | sem link para guia | feito; PR #793 |
 | 27 | `nomori-stick-it-to-the-stickman-hoje` | noticia | 1035 | 14 | não | 1 | 2026-09-23 | sem link para guia | feito; PR #753 |
 | 28 | `openai-anthropic-brasil-fora-mythos-daybreak` | noticia | 1519 | 11 | não | 1 | 2026-09-23 | sem link para guia | feito; PR #754 |
-| 29 | `googlebook-pre-venda-899-sem-brasil` | noticia | 1408 | 7 | não | 1 | 2026-09-21 | sem link para guia | pendente |
-| 30 | `adobe-google-acrobat-gmail-drive-anuncio` | noticia | 969 | 8 | não | 0 | 2026-11-11 | sem link para guia | pendente |
-| 31 | `gired-leilao-190-localidades-limites` | noticia | 998 | 8 | não | 0 | 2026-11-11 | sem link para guia | pendente |
-| 32 | `novo-app-caixa-previa-caixa-tem` | noticia | 1084 | 8 | não | 0 | 2026-11-11 | sem link para guia | pendente |
-| 33 | `call-of-duty-modern-warfare-4-acesso-antecipado` | noticia | 862 | 5 | não | 0 | 2026-10-17 | sem link para guia | pendente |
-| 34 | `tales-of-eternia-remastered-lancamento-steam` | noticia | 1076 | 5 | não | 0 | 2026-10-16 | sem link para guia | pendente |
-| 35 | `tse-aprova-regras-whatsapp-campanhas` | noticia | 958 | 3 | não | 0 | 2026-10-16 | sem link para guia | pendente |
-| 36 | `amazon-lanca-gravadores-ia-bee` | noticia | 944 | 6 | não | 0 | 2026-10-15 | sem link para guia | pendente |
-| 37 | `funcionario-openai-preso-escuta-sala-reuniao` | noticia | 901 | 4 | não | 0 | 2026-10-13 | sem link para guia | pendente |
-| 38 | `apple-homeview-hub-casa-inteligente-a18` | noticia | 826 | 2 | não | 0 | 2026-10-11 | sem link para guia | pendente |
-| 39 | `satya-nadella-microsoft-modelos-ia-comprometidos-freio-emergencia` | noticia | 836 | 3 | não | 0 | 2026-10-11 | sem link para guia | pendente |
-| 40 | `dynasty-warriors-3-remastered-hoje` | noticia | 927 | 9 | não | 0 | 2026-09-30 | sem link para guia | pendente |
-| 41 | `ftc-investiga-openai-anthropic-seguranca` | noticia | 859 | 7 | não | 0 | 2026-09-30 | sem link para guia | pendente |
-| 42 | `minecraft-dungeons-ii-hoje` | noticia | 1644 | 21 | não | 0 | 2026-09-29 | sem link para guia | pendente |
-| 43 | `amd-world-labs-82-bi-acoes` | noticia | 1296 | 7 | não | 0 | 2026-09-28 | sem link para guia | pendente |
-| 44 | `meta-enterprise-platform-desai-mongodb` | noticia | 1053 | 5 | não | 0 | 2026-09-28 | sem link para guia | pendente |
-| 45 | `bill-gates-acordo-ia-nuclear-kill-switch` | noticia | 1368 | 5 | não | 0 | 2026-09-27 | sem link para guia | pendente |
-| 46 | `china-rtx-pro-5500-alibaba-bytedance` | noticia | 974 | 4 | não | 0 | 2026-09-27 | sem link para guia | pendente |
-| 47 | `muse-charm-5g-sem-preco-v0` | noticia | 1306 | 6 | não | 0 | 2026-09-24 | sem link para guia | pendente |
-| 48 | `ray-ban-meta-audio-sem-camera-us-349` | noticia | 929 | 5 | não | 0 | 2026-09-24 | sem link para guia | pendente |
-| 49 | `tiktok-tira-79-mi-videos-eca-digital` | noticia | 1354 | 8 | não | 0 | 2026-09-23 | sem link para guia | pendente |
-| 50 | `microsoft-desmonta-eviltokens` | noticia | 1142 | 6 | não | 0 | 2026-09-22 | sem link para guia | pendente |
-| 51 | `google-multa-403-milhoes-localizacao` | noticia | 1035 | 5 | não | 0 | 2026-09-21 | sem link para guia | pendente |
-| 52 | `morgan-stanley-brasil-hub-data-center` | noticia | 1085 | 6 | não | 0 | 2026-09-21 | sem link para guia | pendente |
+| 29 | `googlebook-pre-venda-899-sem-brasil` | noticia | 1408 | 7 | não | 1 | 2026-09-21 | sem link para guia | feito; PR #794 |
+| 30 | `adobe-google-acrobat-gmail-drive-anuncio` | noticia | 969 | 8 | não | 0 | 2026-11-11 | sem link para guia | feito; PR #795 |
+| 31 | `gired-leilao-190-localidades-limites` | noticia | 998 | 8 | não | 0 | 2026-11-11 | sem link para guia | feito; PR #796 |
+| 32 | `novo-app-caixa-previa-caixa-tem` | noticia | 1084 | 8 | não | 0 | 2026-11-11 | sem link para guia | feito; PR #797 |
+| 33 | `call-of-duty-modern-warfare-4-acesso-antecipado` | noticia | 862 | 5 | não | 0 | 2026-10-17 | sem link para guia | feito; PR #798 |
+| 34 | `tales-of-eternia-remastered-lancamento-steam` | noticia | 1076 | 5 | não | 0 | 2026-10-16 | sem link para guia | feito; PR #799 |
+| 35 | `tse-aprova-regras-whatsapp-campanhas` | noticia | 958 | 3 | não | 0 | 2026-10-16 | sem link para guia | feito; PR #800 |
+| 36 | `amazon-lanca-gravadores-ia-bee` | noticia | 944 | 6 | não | 0 | 2026-10-15 | sem link para guia | feito; PR #801 |
+| 37 | `funcionario-openai-preso-escuta-sala-reuniao` | noticia | 901 | 4 | não | 0 | 2026-10-13 | sem link para guia | feito; PR #802 |
+| 38 | `apple-homeview-hub-casa-inteligente-a18` | noticia | 826 | 2 | não | 0 | 2026-10-11 | sem link para guia | feito; PR #803 |
+| 39 | `satya-nadella-microsoft-modelos-ia-comprometidos-freio-emergencia` | noticia | 836 | 3 | não | 0 | 2026-10-11 | sem link para guia | feito; PR #804 |
+| 40 | `dynasty-warriors-3-remastered-hoje` | noticia | 927 | 9 | não | 0 | 2026-09-30 | sem link para guia | feito; PR #805 |
+| 41 | `ftc-investiga-openai-anthropic-seguranca` | noticia | 859 | 7 | não | 0 | 2026-09-30 | sem link para guia | feito; PR #806 |
+| 42 | `minecraft-dungeons-ii-hoje` | noticia | 1644 | 21 | não | 0 | 2026-09-29 | sem link para guia | feito; PR #807 |
+| 43 | `amd-world-labs-82-bi-acoes` | noticia | 1296 | 7 | não | 0 | 2026-09-28 | sem link para guia | feito; PR #808 |
+| 44 | `meta-enterprise-platform-desai-mongodb` | noticia | 1053 | 5 | não | 0 | 2026-09-28 | sem link para guia | feito; PR #809 |
+| 45 | `bill-gates-acordo-ia-nuclear-kill-switch` | noticia | 1368 | 5 | não | 0 | 2026-09-27 | sem link para guia | feito; PR #810 |
+| 46 | `china-rtx-pro-5500-alibaba-bytedance` | noticia | 974 | 4 | não | 0 | 2026-09-27 | sem link para guia | feito; PR #811 |
+| 47 | `muse-charm-5g-sem-preco-v0` | noticia | 1306 | 6 | não | 0 | 2026-09-24 | sem link para guia | feito; PR #812 |
+| 48 | `ray-ban-meta-audio-sem-camera-us-349` | noticia | 929 | 5 | não | 0 | 2026-09-24 | sem link para guia | feito; PR #813 |
+| 49 | `tiktok-tira-79-mi-videos-eca-digital` | noticia | 1354 | 8 | não | 0 | 2026-09-23 | sem link para guia | retido (sem guia do mesmo assunto no acervo) |
+| 50 | `microsoft-desmonta-eviltokens` | noticia | 1142 | 6 | não | 0 | 2026-09-22 | sem link para guia | feito; PR #814 |
+| 51 | `google-multa-403-milhoes-localizacao` | noticia | 1035 | 5 | não | 0 | 2026-09-21 | sem link para guia | feito; PR #815 |
+| 52 | `morgan-stanley-brasil-hub-data-center` | noticia | 1085 | 6 | não | 0 | 2026-09-21 | sem link para guia | retido (sem guia do mesmo assunto no acervo) |
 
 ## Parte C — triagem (8)
 
@@ -359,14 +359,14 @@ Notícia com mais de 45 dias, 0 impressões no Google em 28 dias e corpo curto o
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `kaist-microsoft-ia-ondas-cerebrais-nva` | noticia | 662 | 1 | não | 0 | 2026-10-04 | 662 palavras (faltam 138+); 1 fonte(s) externa(s) linkada(s) (precisa 2); sem link para guia | pendente |
-| 2 | `google-docs-drive-suporte-nativo-markdown` | noticia | 654 | 3 | não | 0 | 2026-10-06 | 654 palavras (faltam 146+); sem link para guia | pendente |
-| 3 | `google-gemini-calling-ligacoes-recados` | noticia | 648 | 2 | não | 0 | 2026-10-06 | 648 palavras (faltam 152+); sem link para guia | pendente |
-| 4 | `agentes-ia-mensagens-texto-imessage-whatsapp` | noticia | 689 | 1 | sim | 0 | 2026-10-03 | 689 palavras (faltam 111+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
-| 5 | `wpg-ravelin-hoje-steam` | noticia | 698 | 7 | não | 0 | 2026-09-27 | 698 palavras (faltam 102+); sem link para guia | pendente |
-| 6 | `kartboard-dash-gratis-na-steam-hoje` | noticia | 652 | 8 | não | 0 | 2026-09-26 | 652 palavras (faltam 148+); sem link para guia | pendente |
-| 7 | `graveyard-keeper-2-well-dweller-hoje` | noticia | 637 | 9 | não | 0 | 2026-09-22 | 637 palavras (faltam 163+); sem link para guia | pendente |
-| 8 | `motorola-signature-27-hoje` | noticia | 640 | 6 | sim | 0 | 2026-09-22 | 640 palavras (faltam 160+) | pendente |
+| 1 | `kaist-microsoft-ia-ondas-cerebrais-nva` | noticia | 662 | 1 | não | 0 | 2026-10-04 | 662 palavras (faltam 138+); 1 fonte(s) externa(s) linkada(s) (precisa 2); sem link para guia | noindex; PR #843 |
+| 2 | `google-docs-drive-suporte-nativo-markdown` | noticia | 654 | 3 | não | 0 | 2026-10-06 | 654 palavras (faltam 146+); sem link para guia | noindex; PR #843 |
+| 3 | `google-gemini-calling-ligacoes-recados` | noticia | 648 | 2 | não | 0 | 2026-10-06 | 648 palavras (faltam 152+); sem link para guia | noindex; PR #843 |
+| 4 | `agentes-ia-mensagens-texto-imessage-whatsapp` | noticia | 689 | 1 | sim | 0 | 2026-10-03 | 689 palavras (faltam 111+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | noindex; PR #843 |
+| 5 | `wpg-ravelin-hoje-steam` | noticia | 698 | 7 | não | 0 | 2026-09-27 | 698 palavras (faltam 102+); sem link para guia | noindex; PR #843 |
+| 6 | `kartboard-dash-gratis-na-steam-hoje` | noticia | 652 | 8 | não | 0 | 2026-09-26 | 652 palavras (faltam 148+); sem link para guia | noindex; PR #843 |
+| 7 | `graveyard-keeper-2-well-dweller-hoje` | noticia | 637 | 9 | não | 0 | 2026-09-22 | 637 palavras (faltam 163+); sem link para guia | noindex; PR #843 |
+| 8 | `motorola-signature-27-hoje` | noticia | 640 | 6 | sim | 0 | 2026-09-22 | 640 palavras (faltam 160+) | feito; PR #844 |
 
 ## Matérias novas retidas por capa (02/12/2026)
 
@@ -375,3 +375,13 @@ Matérias novas (fora da fila de reescrita) abertas sem foto real específica qu
 | slug | PR | motivo | status |
 |---|---|---|---|
 | `aws-quick-docs-sheets-slides` | #762 | sem foto real específica do AWS Quick com direitos verificados (logo sozinho e placa Audible reprovados; foto de AWS Summit escura e fora do assunto) | retido; PR #762 Draft |
+
+## Capas trocadas depois da fila (05/12/2026)
+
+Matérias já publicadas cuja capa foi trocada por imagem oficial sem texto gravado ou com enquadramento melhor.
+
+| slug | PR | o que mudou | status |
+|---|---|---|---|
+| `ace-combat-8-hoje` | #841 | arte-título com logo sobreposto trocada por arte oficial da Bandai Namco sem texto (quatro caças em formação) | feito; PR #841 |
+| `rtx-spark-superchip-laptops-desktops` | #842 | quadro recortado de vídeo trocado pela foto oficial do evento publicada pela Nvidia | feito; PR #842 |
+| `adobe-photoshop-lightroom-gemini-so-ingles` | | a arte da Adobe é a única imagem oficial do anúncio e traz o título gravado; não há versão sem texto no blog da Adobe | mantida |
