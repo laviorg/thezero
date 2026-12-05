@@ -359,13 +359,13 @@ Notícia com mais de 45 dias, 0 impressões no Google em 28 dias e corpo curto o
 
 | # | slug | formato | palavras | fontes ext. | guia | impr. 28d | data | o que falta | status |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `kaist-microsoft-ia-ondas-cerebrais-nva` | noticia | 662 | 1 | não | 0 | 2026-10-04 | 662 palavras (faltam 138+); 1 fonte(s) externa(s) linkada(s) (precisa 2); sem link para guia | noindex; PR #843 |
-| 2 | `google-docs-drive-suporte-nativo-markdown` | noticia | 654 | 3 | não | 0 | 2026-10-06 | 654 palavras (faltam 146+); sem link para guia | noindex; PR #843 |
-| 3 | `google-gemini-calling-ligacoes-recados` | noticia | 648 | 2 | não | 0 | 2026-10-06 | 648 palavras (faltam 152+); sem link para guia | noindex; PR #843 |
-| 4 | `agentes-ia-mensagens-texto-imessage-whatsapp` | noticia | 689 | 1 | sim | 0 | 2026-10-03 | 689 palavras (faltam 111+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | noindex; PR #843 |
-| 5 | `wpg-ravelin-hoje-steam` | noticia | 698 | 7 | não | 0 | 2026-09-27 | 698 palavras (faltam 102+); sem link para guia | noindex; PR #843 |
-| 6 | `kartboard-dash-gratis-na-steam-hoje` | noticia | 652 | 8 | não | 0 | 2026-09-26 | 652 palavras (faltam 148+); sem link para guia | noindex; PR #843 |
-| 7 | `graveyard-keeper-2-well-dweller-hoje` | noticia | 637 | 9 | não | 0 | 2026-09-22 | 637 palavras (faltam 163+); sem link para guia | noindex; PR #843 |
+| 1 | `kaist-microsoft-ia-ondas-cerebrais-nva` | noticia | 662 | 1 | não | 0 | 2026-10-04 | 662 palavras (faltam 138+); 1 fonte(s) externa(s) linkada(s) (precisa 2); sem link para guia | pendente; PR #843 Draft (noindex aguardando decisão) |
+| 2 | `google-docs-drive-suporte-nativo-markdown` | noticia | 654 | 3 | não | 0 | 2026-10-06 | 654 palavras (faltam 146+); sem link para guia | pendente; PR #843 Draft (noindex aguardando decisão) |
+| 3 | `google-gemini-calling-ligacoes-recados` | noticia | 648 | 2 | não | 0 | 2026-10-06 | 648 palavras (faltam 152+); sem link para guia | pendente; PR #843 Draft (noindex aguardando decisão) |
+| 4 | `agentes-ia-mensagens-texto-imessage-whatsapp` | noticia | 689 | 1 | sim | 0 | 2026-10-03 | 689 palavras (faltam 111+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | pendente; PR #843 Draft (noindex aguardando decisão) |
+| 5 | `wpg-ravelin-hoje-steam` | noticia | 698 | 7 | não | 0 | 2026-09-27 | 698 palavras (faltam 102+); sem link para guia | pendente; PR #843 Draft (noindex aguardando decisão) |
+| 6 | `kartboard-dash-gratis-na-steam-hoje` | noticia | 652 | 8 | não | 0 | 2026-09-26 | 652 palavras (faltam 148+); sem link para guia | pendente; PR #843 Draft (noindex aguardando decisão) |
+| 7 | `graveyard-keeper-2-well-dweller-hoje` | noticia | 637 | 9 | não | 0 | 2026-09-22 | 637 palavras (faltam 163+); sem link para guia | pendente; PR #843 Draft (noindex aguardando decisão) |
 | 8 | `motorola-signature-27-hoje` | noticia | 640 | 6 | sim | 0 | 2026-09-22 | 640 palavras (faltam 160+) | feito; PR #844 |
 
 ## Matérias novas retidas por capa (02/12/2026)
