@@ -3879,6 +3879,17 @@
       "updated_at": "2026-12-06T04:53:09Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgmCkNKjTm2",
       "story": "https://www.instagram.com/stories/hello.the.zero/4045932679446462274"
+    },
+    "dots-chatgpt-plus-brasil-liberacao-gradual": {
+      "article_url": "https://www.thezero.com.br/noticia/dots-chatgpt-plus-brasil-liberacao-gradual",
+      "pr": 848,
+      "commit": "9f759e639939f888ddb541f86444fbbfbc9973e6",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/dots-chatgpt-plus-brasil-liberacao-gradual.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/dots-chatgpt-plus-brasil-liberacao-gradual.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/dots-chatgpt-plus-brasil-liberacao-gradual-story.jpg",
+      "ig": "https://www.instagram.com/p/DgmIOdojvi1/",
+      "slug": "dots-chatgpt-plus-brasil-liberacao-gradual",
+      "updated_at": "2026-12-06T05:42:29Z"
     }
   }
 }
