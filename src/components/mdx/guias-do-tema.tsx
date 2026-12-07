@@ -1,8 +1,8 @@
-import { getAllPosts } from "@/lib/posts";
+import { getIndexablePosts } from "@/lib/posts";
 import Link from "next/link";
 
 export function GuiasDoTema({ slugs }: { slugs: string[] }) {
-  const posts = getAllPosts();
+  const posts = getIndexablePosts();
   const items = slugs
     .map((slug) => posts.find((post) => post.slug === slug))
     .filter((post): post is NonNullable<typeof post> => Boolean(post));

@@ -18,6 +18,7 @@ export type ToolMeta = {
 };
 
 export const TOOLS = [
+  { href: "/ferramentas/reparar-ou-trocar", label: "Consertar ou trocar?", text: "Compare dois orçamentos por mês de uso e veja o que muda se o prazo for menor." },
   { href: "/ferramentas/meu-pc-roda", label: "Meu PC roda?", text: "Compara seu processador, placa e RAM com os requisitos oficiais de 11 jogos." },
   { href: "/ferramentas/calculadora-de-fonte", label: "Calculadora de fonte", text: "Quantos watts sua fonte precisa, com o consumo oficial de cada peça." },
   { href: "/ferramentas/montar-pc", label: "Montar PC por orçamento", text: "Três configurações conferidas na KaBuM, de entrada a avançada." },
