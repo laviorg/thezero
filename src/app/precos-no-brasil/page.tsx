@@ -110,14 +110,16 @@ export default function BrazilPricesPage() {
 
         <h2>O que chama atenção nesta semana</h2>
         <p>
-          Na loja da Samsung, os Galaxy S26, S26 Ultra e S25 estavam com promoção forte sobre o preço de tabela na
-          checagem, e o S26 Ultra de 256 GB ficou mais barato que o de 512 GB. Compare as páginas antes de escolher a
-          memória, porque as promoções mudam de uma semana para a outra.
+          Na loja da Samsung, o Galaxy S26 Ultra de 512 GB aparece com promoção forte sobre o preço de tabela
+          (R$ 8.999 contra R$ 13.599), e o de 256 GB está sem desconto, a R$ 11.999. Por isso, hoje o modelo de 512 GB
+          custa menos que o de 256 GB. O Galaxy S26 de 512 GB também está em promoção (R$ 5.899), mais barato que o de
+          256 GB, a R$ 7.799.
         </p>
         <p>
-          Nos consoles, o PlayStation 5 Pro voltou a R$ 7.999 e o Switch 2 caiu para R$ 4.199 na KaBuM. Entre os PCs
-          portáteis, o Legion Go S com SteamOS ficou abaixo de R$ 5.000, enquanto o ROG Xbox Ally X continua vindo da
-          Loja Asus dentro da KaBuM, e não da própria KaBuM.
+          Na KaBuM, o PlayStation 5 Pro, o PlayStation 5 com leitor de discos e três placas de vídeo da semana passada
+          estavam sem estoque na checagem e saíram da tabela até voltarem. O Switch 2 segue em R$ 4.199 e o Legion Go S
+          com SteamOS em R$ 4.995,74. O ROG Xbox Ally X continua vindo da Loja Asus dentro da KaBuM, e não da própria
+          KaBuM.
         </p>
 
         <h2>Para ir além</h2>
