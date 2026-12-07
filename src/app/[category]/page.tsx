@@ -1,5 +1,6 @@
 import { ArticleCard } from "@/components/news/article-card";
 import { Breadcrumbs } from "@/components/news/breadcrumbs";
+import { GamingLaptopGuide } from "@/components/news/gaming-laptop-guide";
 import { HubIntro } from "@/components/news/hub-intro";
 import {
   BreadcrumbJsonLd,
@@ -38,12 +39,19 @@ export async function generateMetadata({
   const category = getCategory(slug);
   if (!category) return {};
 
-  const title = categoryPageTitle(category);
-  const description = `${category.label} no The Zero. ${category.description}`;
+  const seoTitle =
+    category.slug === "computadores"
+      ? "Computadores: notebooks gamer, PCs e peças"
+      : category.seoTitle;
+  const title = categoryPageTitle({ seoTitle });
+  const description =
+    category.slug === "computadores"
+      ? "Guias para escolher notebooks gamer, PCs e peças no Brasil. Compare orçamento, placa de vídeo e upgrades e acompanhe as notícias da editoria."
+      : `${category.label} no The Zero. ${category.description}`;
   const postCount = getPostsByCategory(category.slug).length;
 
   return buildPageMetadata({
-    title: category.seoTitle,
+    title: seoTitle,
     description,
     path: category.href,
     brand: "always",
@@ -144,6 +152,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
               : `${posts.length} matérias`}
         </p>
       </header>
+      {category.slug === "computadores" ? <GamingLaptopGuide /> : null}
       <HubIntro path={category.href} />
 
       {posts.length === 0 ? (

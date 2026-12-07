@@ -30,7 +30,7 @@ export const HUB_INTROS: Record<string, HubIntro> = {
       "Nas comparações, usamos o preço publicado pela loja oficial ou por varejistas brasileiros, com a data da consulta, porque o valor muda rápido.",
       "Se você está escolhendo um aparelho agora, os guias abaixo comparam faixas de preço e marcas com foco no uso real no Brasil.",
     ],
-    guides: ["celular-ate-2-mil-brasil-2026", "motorola-vs-samsung-intermediario", "celular-melhor-camera-ate-3-mil", "iphone-eua-vs-loja-br-conta-total"],
+    guides: ["celular-ate-2-mil-brasil-2026", "motorola-vs-samsung-intermediario", "celular-melhor-camera-ate-3-mil", "iphone-eua-vs-loja-br-conta-total", "celular-barato-whatsapp-e-banco", "troca-de-tela-original-vs-paralela", "modo-escuro-oled-cansaco-de-tela"],
   },
   "/computadores/componentes": {
     paragraphs: [
@@ -39,7 +39,7 @@ export const HUB_INTROS: Record<string, HubIntro> = {
       "Também cobrimos o lado prático do upgrade: compatibilidade entre placa-mãe e processador, quantos watts a fonte precisa, refrigeração e o que checar antes de comprar uma peça usada. São detalhes que evitam gastar duas vezes, num mercado em que devolver um componente importado raramente é simples.",
       "Os guias abaixo são o ponto de partida para quem vai montar, trocar a placa de vídeo ou decidir quanta memória comprar em 2026.",
     ],
-    guides: ["pc-gamer-ate-4-mil-2026", "rtx-4060-vs-5060-brasil", "ram-16-ou-32-gb-2026", "placa-de-video-usada-brasil-checklist"],
+    guides: ["pc-gamer-ate-4-mil-2026", "rtx-4060-vs-5060-brasil", "ram-16-ou-32-gb-2026", "placa-de-video-usada-brasil-checklist", "fonte-rtx-4060-e-4070-quantos-watts", "placa-mae-b650-barata-upgrade-ryzen", "rtx-4070-super-usada-vs-5070-nova", "gabinete-fluxo-de-ar-ate-400"],
   },
   "/jogos/consoles": {
     paragraphs: [
@@ -166,5 +166,36 @@ export const HUB_INTROS: Record<string, HubIntro> = {
       "Os guias abaixo ajudam a decidir entre assinaturas e organizar seus serviços.",
     ],
     guides: ["nuvem-gratis-drive-onedrive-icloud", "game-pass-ultimate-vs-comprar-jogo", "whatsapp-business-vs-app-pessoal"],
+  },
+  "/computadores/notebooks-e-pcs": {
+    paragraphs: [
+      "O melhor formato depende de onde você vai usar o computador. Para carregar todo dia, olhe peso, autonomia e teclado; numa mesa pequena, considere o espaço que a tela, a base e os cabos ocupam.",
+      "Se for comprar usado, confira o estado da bateria, a garantia e se ainda há bloqueios da empresa anterior antes de pagar.",
+    ],
+    guides: ["notebook-usado-empresarial-checklist", "ultrabook-faculdade-bateria-tela-teclado", "notebook-2-em-1-vale-a-pena", "all-in-one-escritorio-pequeno"],
+  },
+  "/computadores/perifericos": {
+    paragraphs: [
+      "Comece pelo incômodo que você quer resolver. Para videochamadas, teste a iluminação e o ângulo antes de trocar a webcam. Se passa muito tempo na mesa, compare os ajustes da cadeira com a altura e a profundidade do seu espaço de trabalho.",
+    ],
+    guides: ["webcam-full-hd-para-call", "cadeira-gamer-vs-escritorio-ate-1500"],
+  },
+  "/computadores/espaco-de-trabalho": {
+    paragraphs: [
+      "Meça a mesa antes de trocar móveis ou acessórios. Um braço de monitor precisa combinar com o peso da tela e a espessura do tampo; uma cadeira precisa deixar você ajustar a altura sem brigar com a mesa.",
+    ],
+    guides: ["braco-articulado-mesa-sem-dor", "cadeira-gamer-vs-escritorio-ate-1500"],
+  },
+  "/dispositivos/tablets": {
+    paragraphs: [
+      "Antes de comparar fichas, confira se os apps que você precisa estão disponíveis no tablet e quais acessórios são compatíveis. Caneta e teclado mudam tanto o uso quanto o custo final.",
+    ],
+    guides: ["ipad-10-vs-tablet-android-gap-de-apps", "usb-c-cabo-errado-2026"],
+  },
+  "/aplicativos/criacao": {
+    paragraphs: [
+      "Para editar no celular, escolha pelo vídeo que precisa entregar. Confira como o app exporta, o que exige assinatura e se dá para continuar um projeto em outro aparelho.",
+    ],
+    guides: ["capcut-vs-premiere-rush-reels-shorts"],
   },
 };

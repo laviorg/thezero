@@ -11,6 +11,21 @@ export const PATH_REDIRECTS: { source: string; destination: string; status?: 301
   // `call-of-duty-modern-warfare` also prefixes the noindex announcement;
   // the indexable canonical is the early-access story.
   {
+    source: "/noticia/professor-layton-new-world-of-steam-b",
+    destination: "/noticia/professor-layton-new-world-of-steam-brasil",
+    status: 301,
+  },
+  {
+    source: "/noticia/palworld-sid",
+    destination: "/noticia/palworld-side-by-side-chefes-torre-brasil",
+    status: 301,
+  },
+  {
+    source: "/noticia/google-hfe-confia",
+    destination: "/noticia/google-hfe-confiabilidade-ia-brasil",
+    status: 301,
+  },
+  {
     source: "/noticia/node-js-corrige-falha-brotli-exe",
     destination: "/noticia/node-js-corrige-falha-brotli-execucao-remota",
     status: 301,
