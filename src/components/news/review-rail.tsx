@@ -19,7 +19,7 @@ export function ReviewRail({ posts }: { posts: Post[] }) {
       <SectionHeading
         id="secao-reviews"
         title="Reviews"
-        subtitle="Testado no uso real, com veredito: Comprar, Esperar ou Pular"
+        subtitle="Guias, comparativos e reviews. Cada texto explica como a avaliação foi feita."
         href="/reviews"
         actionLabel="Ver reviews"
       />

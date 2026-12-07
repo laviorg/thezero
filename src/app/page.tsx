@@ -1,6 +1,7 @@
 import { ArticleCard } from "@/components/news/article-card";
 import { CategoryRail } from "@/components/news/category-rail";
 import { HomePageJsonLd, ItemListJsonLd } from "@/components/news/json-ld";
+import { ReaderGuides } from "@/components/news/reader-guides";
 import { ReviewRail } from "@/components/news/review-rail";
 import { SectionHeading } from "@/components/news/section-heading";
 import { PageShell } from "@/components/layout/page-shell";
@@ -8,8 +9,7 @@ import { categoryList } from "@/lib/categories";
 import { buildPageMetadata } from "@/lib/metadata";
 import {
   getFeaturedPost,
-  getNewsPosts,
-  getPostsByCategory,
+  getIndexablePosts,
   getReviewPosts,
   isNewsFormat,
 } from "@/lib/posts";
@@ -50,9 +50,10 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  const posts = getNewsPosts();
+  const indexablePosts = getIndexablePosts();
+  const posts = indexablePosts.filter(isNewsFormat);
   const featured = getFeaturedPost(posts);
-  const reviews = getReviewPosts(6);
+  const reviews = getReviewPosts().filter((post) => !post.noindex).slice(0, 6);
   const rest = featured
     ? posts.filter((post) => post.slug !== featured.slug)
     : posts;
@@ -67,7 +68,7 @@ export default function HomePage() {
   const categoryRails = categoryList
     .map((category) => ({
       category,
-      posts: getPostsByCategory(category.slug).filter(isNewsFormat),
+      posts: posts.filter((post) => post.category === category.slug),
     }))
     .filter(({ posts: categoryPosts }) => categoryPosts.length > 0);
 
@@ -132,17 +133,7 @@ export default function HomePage() {
         </section>
       )}
 
-      <section aria-label="Ofertas" className="border-b border-border py-5">
-        <p className="text-[0.65rem] tracking-[0.2em] text-muted uppercase">Ofertas</p>
-        <div className="mt-2 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-          <Link href="/precos-no-brasil" className="font-medium hover:text-accent">
-            Preços no Brasil: consoles, celulares e placas de vídeo, conferidos toda semana →
-          </Link>
-          <Link href="/black-friday" className="font-medium hover:text-accent">
-            Black Friday 2026: o que vale comprar →
-          </Link>
-        </div>
-      </section>
+      <ReaderGuides />
 
       {latest.length > 0 ? (
         <section className="border-b border-border py-7">

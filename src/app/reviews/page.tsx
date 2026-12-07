@@ -15,7 +15,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const DESCRIPTION =
-  "PC, celular e console medidos no uso, com o preço em real. A editoria guarda o assunto; aqui fica a compra que ainda vale depois do lançamento.";
+  "Reviews, comparativos e guias para escolher PC, celular e console no Brasil. Cada texto informa quando a avaliação é documental ou quando houve teste próprio.";
 
 /** Cards per product line on the hub. The rest live on `/reviews/<linha>`. */
 const LINE_PREVIEW = 6;
@@ -67,7 +67,7 @@ export default function ReviewsPage() {
           { href: "/", label: HOME_CRUMB_LABEL },
           { label: "Reviews" },
         ]}
-        eyebrow="Testado no uso real · Comprar, Esperar ou Pular"
+        eyebrow="Guia de decisão · Comprar, Esperar ou Pular"
         title="Reviews"
         lede={DESCRIPTION}
         count={posts.length}
@@ -75,7 +75,11 @@ export default function ReviewsPage() {
       />
 
       <p className="mt-6 max-w-2xl text-sm leading-6 text-muted">
-        A decisão de compra, com veredito curto, está em{" "}
+        Veja{" "}
+        <Link href="/como-testamos" className="text-accent">
+          como avaliamos e o que não medimos
+        </Link>
+        . A decisão de compra, com veredito curto, está em{" "}
         <Link href="/vale-a-pena" className="text-accent">
           Vale a pena?
         </Link>
