@@ -3944,6 +3944,17 @@
       "updated_at": "2026-12-07T05:11:33Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgopb_EERep",
       "story": "https://www.instagram.com/stories/hello.the.zero/4046666682990511356"
+    },
+    "windows-11-nova-busca-copilot-opcional": {
+      "article_url": "https://www.thezero.com.br/noticia/windows-11-nova-busca-copilot-opcional",
+      "pr": 854,
+      "commit": "a7fc14b0b08b289e33a83960d345b1c892ea06aa",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/windows-11-nova-busca-copilot-opcional.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/windows-11-nova-busca-copilot-opcional.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/windows-11-nova-busca-copilot-opcional-story.jpg",
+      "ig": "https://www.instagram.com/p/DgowJ9yl0QZ/",
+      "slug": "windows-11-nova-busca-copilot-opcional",
+      "updated_at": "2026-12-07T06:09:51Z"
     }
   }
 }
