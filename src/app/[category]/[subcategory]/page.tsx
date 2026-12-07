@@ -111,6 +111,15 @@ export default async function SubcategoryPage({
         </p>
       </header>
       <HubIntro path={subcategory.href} />
+      {subcategory.href === "/computadores/componentes" ? (
+        <p className="mt-4 max-w-3xl">
+          Já tem as peças em mente? Use a{" "}
+          <Link href="/ferramentas/montar-pc" className="underline underline-offset-2">
+            ferramenta para montar um PC
+          </Link>{" "}
+          para revisar a configuração.
+        </p>
+      ) : null}
 
       <div className="mt-6 max-w-4xl">
         <ArticleCard post={featured} layout="lead" headingLevel="h2" />

@@ -6,8 +6,25 @@ import { PATH_REDIRECTS } from "./redirects.ts";
 
 const POSTS_DIR = path.join(process.cwd(), "content/posts");
 
-/** Truncated URLs from the 11 Nov 2026 Search Console 404 sample, each with one live post. */
+/** New aliases confirmed in the December Search Console 404 report. */
+const DECEMBER_SLUGS: [string, string][] = [
+  [
+    "/noticia/professor-layton-new-world-of-steam-b",
+    "/noticia/professor-layton-new-world-of-steam-brasil",
+  ],
+  [
+    "/noticia/palworld-sid",
+    "/noticia/palworld-side-by-side-chefes-torre-brasil",
+  ],
+  [
+    "/noticia/google-hfe-confia",
+    "/noticia/google-hfe-confiabilidade-ia-brasil",
+  ],
+];
+
+/** Truncated URLs sampled in Search Console, each with a confirmed destination. */
 const TRUNCATED_SLUGS: [string, string][] = [
+  ...DECEMBER_SLUGS,
   [
     "/noticia/node-js-corrige-falha-brotli-exe",
     "/noticia/node-js-corrige-falha-brotli-execucao-remota",
@@ -40,12 +57,14 @@ const TRUNCATED_SLUGS: [string, string][] = [
 ];
 
 const AMBIGUOUS_STUBS = [
+  "/noticia/apple",
   "/noticia/ana",
   "/noticia/so",
   "/noticia/d",
   "/n",
   "/not",
   "/no",
+  "/noti",
   "/notici",
   "/cdn-cgi/l/email-protection",
 ];
@@ -86,6 +105,13 @@ describe("truncated article redirects", () => {
       if (source !== "/noticia/call-of-duty-modern-warfare") {
         assert.deepEqual(matches, [target]);
       }
+    }
+  });
+
+  it("points the December aliases to indexable posts", () => {
+    for (const [, destination] of DECEMBER_SLUGS) {
+      const target = destination.slice("/noticia/".length);
+      assert.doesNotMatch(frontmatter(target), /^noindex:\s*true\s*$/m, target);
     }
   });
 
