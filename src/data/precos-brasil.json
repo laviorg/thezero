@@ -1,35 +1,15 @@
 {
- "checkedAt": "2026-11-30T09:30:00-03:00",
+ "checkedAt": "2026-12-07T09:30:00-03:00",
  "items": [
-  {
-   "group": "consoles",
-   "name": "PlayStation 5 Pro (SSD 2 TB)",
-   "store": "KaBuM",
-   "seller": "KaBuM!",
-   "url": "https://www.kabum.com.br/produto/636960/console-playstation-5-pro-sony-ssd-2tb-com-controle-sem-fio-dualsense-branco-1000046552",
-   "price": 7999.0,
-   "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
-  },
-  {
-   "group": "consoles",
-   "name": "PlayStation 5 com leitor de discos (SSD 1 TB, com 2 jogos)",
-   "store": "KaBuM",
-   "seller": "KaBuM!",
-   "url": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
-   "price": 4699.0,
-   "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
-  },
   {
    "group": "consoles",
    "name": "PlayStation 5 Edição Digital (SSD 825 GB, com 2 jogos digitais)",
    "store": "KaBuM",
    "seller": "KaBuM!",
    "url": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
-   "price": 4649.07,
+   "price": 4599.0,
    "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "consoles",
@@ -39,7 +19,7 @@
    "url": "https://www.kabum.com.br/produto/777177/console-nintendo-switch-2-256gb-preto-azul-e-vermelho",
    "price": 4199.0,
    "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "portateis",
@@ -49,7 +29,7 @@
    "url": "https://www.kabum.com.br/produto/957884/rog-xbox-ally-x-console-portatil-tela-7-touchscreen-120hz-amd-ryzen-ai-z2-extreme-24-gb-ram-1-tb-ssd-windows-11-home-black-rc73xa-nh012w",
    "price": 8499.15,
    "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "portateis",
@@ -59,7 +39,7 @@
    "url": "https://www.kabum.com.br/produto/911036/lenovo-legion-go-s-amd-ryzen-z2-go-8-wuxga-32gb-1tb-ssd-steam-os-83l3002pbr",
    "price": 4995.74,
    "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -69,7 +49,7 @@
    "url": "https://www.apple.com/br/shop/buy-iphone",
    "price": 11999.0,
    "priceNote": "a partir de, preço de tabela",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -79,7 +59,7 @@
    "url": "https://www.apple.com/br/shop/buy-iphone/iphone-air",
    "price": 10999.0,
    "priceNote": "preço de tabela, em até 12x",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -89,7 +69,7 @@
    "url": "https://www.apple.com/br/shop/buy-iphone/iphone-17",
    "price": 8299.0,
    "priceNote": "preço de tabela, em até 12x",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -99,7 +79,7 @@
    "url": "https://www.apple.com/br/shop/buy-iphone",
    "price": 5999.0,
    "priceNote": "a partir de, preço de tabela",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -107,9 +87,9 @@
    "store": "Samsung Shop",
    "seller": "Samsung",
    "url": "https://shop.samsung.com/br/galaxy-s26-ultra-512gb/p",
-   "price": 8110.0,
+   "price": 8999.0,
    "priceNote": "promoção; preço de tabela R$ 13.599",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -117,9 +97,9 @@
    "store": "Samsung Shop",
    "seller": "Samsung",
    "url": "https://shop.samsung.com/br/galaxy-s26-ultra/p",
-   "price": 6998.89,
-   "priceNote": "promoção; preço de tabela R$ 11.999",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "price": 11999.0,
+   "priceNote": "preço de tabela",
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -127,9 +107,9 @@
    "store": "Samsung Shop",
    "seller": "Samsung",
    "url": "https://shop.samsung.com/br/galaxy-s26-512gb/p",
-   "price": 5887.78,
+   "price": 5899.0,
    "priceNote": "promoção; preço de tabela R$ 9.399",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -137,9 +117,9 @@
    "store": "Samsung Shop",
    "seller": "Samsung",
    "url": "https://shop.samsung.com/br/galaxy-s26/p",
-   "price": 4443.0,
-   "priceNote": "promoção; preço de tabela R$ 7.799",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "price": 7799.0,
+   "priceNote": "preço de tabela",
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "celulares",
@@ -147,9 +127,9 @@
    "store": "Samsung Shop",
    "seller": "Samsung",
    "url": "https://shop.samsung.com/br/galaxy-s25-256gb/p",
-   "price": 3888.0,
+   "price": 5999.0,
    "priceNote": "promoção; preço de tabela R$ 7.299",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "computadores",
@@ -159,7 +139,7 @@
    "url": "https://www.apple.com/br/shop/buy-ipad/ipad",
    "price": 5499.0,
    "priceNote": "preço de tabela, em até 12x",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "computadores",
@@ -169,37 +149,27 @@
    "url": "https://www.apple.com/br/shop/buy-mac/macbook-air",
    "price": 15999.0,
    "priceNote": "a partir de, preço de tabela",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "placas",
-   "name": "GeForce RTX 5060 8 GB (Palit Infinity 2 OC)",
+   "name": "GeForce RTX 5060 8 GB (ASUS Dual OC)",
    "store": "KaBuM",
    "seller": "KaBuM!",
-   "url": "https://www.kabum.com.br/produto/988706/placa-de-video-palit-geforce-rtx-5060-8gb-infinity-2-oc-gddr7-128bits-ne75060v19p1-gb2063l",
-   "price": 3250.38,
+   "url": "https://www.kabum.com.br/produto/1052410/placa-de-video-rtx-5060-dual-oc-asus-8gb-gddr7-90yv0ps0-m0na00",
+   "price": 3699.99,
    "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   },
   {
    "group": "placas",
-   "name": "GeForce RTX 5070 12 GB (MSI Ventus 2X OC)",
+   "name": "GeForce RTX 5060 Ti 16 GB (ASUS Dual OC)",
    "store": "KaBuM",
    "seller": "KaBuM!",
-   "url": "https://www.kabum.com.br/produto/725587/placa-de-video-msi-geforce-rtx-5070-12g-ventus-2x-oc-12-gb-gddr7-28gbps-nvidia-geforce-rtx-5070-g5070-12v2c",
-   "price": 6999.99,
+   "url": "https://www.kabum.com.br/produto/730378/placa-de-video-asus-dual-rtx-5060-ti-o16g-nvidia-geforce-16gb-gddr7-2602mhz-128-bits-opengl4-6-dlss-4-ray-tracing-90yv0mh0-m0na00",
+   "price": 5999.99,
    "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
-  },
-  {
-   "group": "placas",
-   "name": "Radeon RX 9060 XT 16 GB (ASUS Dual)",
-   "store": "KaBuM",
-   "seller": "HELTECH INFORMATICA E MARKETING DIGITAL LTDA (marketplace KaBuM)",
-   "url": "https://www.kabum.com.br/produto/989003/placa-de-video-amd-radeon-asus-rx9060xt-dual-series-16gb-gddr6-90yv0lg2-m0na00",
-   "price": 4714.99,
-   "priceNote": "à vista no Pix",
-   "checkedAt": "2026-11-30T09:30:00-03:00"
+   "checkedAt": "2026-12-07T09:30:00-03:00"
   }
  ]
 }
