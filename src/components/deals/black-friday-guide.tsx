@@ -89,11 +89,11 @@ function PriceRow({ item }: { item: BfItem }) {
           {item.available ? ` · ${item.priceNote}` : null}
         </span>
       </th>
-      <td className="bf-cell" data-label="Hoje">
+      <td className="bf-cell" data-label="Registro de 27/11">
         {item.price !== null ? (
           <span className="font-mono text-[1.02rem] font-bold text-fg">{formatBRL(item.price)}</span>
         ) : (
-          <span className="font-mono text-[0.85rem] font-semibold text-muted">esgotado</span>
+          <span className="font-mono text-[0.85rem] font-semibold text-muted">esgotado na consulta</span>
         )}
       </td>
       <td className="bf-cell" data-label="Antes">
@@ -133,7 +133,7 @@ export function BlackFridayGuide({ event }: { event: DealEvent }) {
   );
   const blockById = Object.fromEntries(event.categories.map((block) => [block.category, block]));
   const nav = [
-    { href: "#precos", label: "Preços de hoje" },
+    { href: "#precos", label: "Preços de 27/11" },
     { href: "#checklist", label: "Desconto falso" },
     { href: "#gpu", label: "Placa de vídeo" },
     { href: "#ssd", label: "SSD" },
@@ -160,7 +160,7 @@ export function BlackFridayGuide({ event }: { event: DealEvent }) {
         <div className="bf-hero-grid">
           <div className="min-w-0">
             <p className="bf-hero-kicker">
-              <span className="bf-dot" aria-hidden /> Black Friday 2026 · preços lidos hoje
+              <span className="bf-dot" aria-hidden /> Black Friday 2026 · arquivo de preços
             </p>
             <h1 className="bf-hero-title">{event.title}</h1>
             <p className="bf-hero-lede">{event.lede}</p>
@@ -185,7 +185,7 @@ export function BlackFridayGuide({ event }: { event: DealEvent }) {
         </div>
         <dl className="bf-stats">
           <div>
-            <dt>produtos checados hoje</dt>
+            <dt>produtos checados em 27/11</dt>
             <dd>{bfCheckedCount()}</dd>
           </div>
           <div>
@@ -237,13 +237,13 @@ export function BlackFridayGuide({ event }: { event: DealEvent }) {
 
       <section id="precos" className="bf-section">
         <p className="eyebrow page-kicker">Tabela da redação</p>
-        <h2 className="bf-h2">Preços checados hoje, lado a lado com o passado</h2>
+        <h2 className="bf-h2">Preços de 27/11, comparados com registros anteriores</h2>
         <p className="bf-p">
           Registros iniciais de <time dateTime={checkedAt}>{formatBRT(checkedAt)}</time>, à vista no Pix
           quando a loja mostra. Switch 2 rechecado às 17h04 por R$ 4.199 no Pix, sem CEP e sem frete; comparação com a Amazon retirada por falta de reconfirmação. As demais linhas não foram rechecadas nesta revisão. A coluna &quot;Antes&quot; é o mesmo anúncio no nosso{" "}
           <Link href="/menor-preco">arquivo de outubro</Link> ou na{" "}
           <Link href="/precos-no-brasil">tabela de 16/11</Link>. Produto esgotado fica sem preço. Preço e estoque mudam a
-          qualquer hora: vale o que a loja mostrar no checkout.
+          qualquer hora. A tabela é histórica, não anuncia ofertas vigentes; para uma referência mais recente, veja a <Link href="/precos-no-brasil">tabela de preços no Brasil</Link> e confirme na loja.
         </p>
         <p className="affiliate-note mt-3 text-[0.82rem] text-muted">
           {KABUM_DISCLOSURE} {AMAZON_DISCLOSURE}
@@ -264,7 +264,7 @@ export function BlackFridayGuide({ event }: { event: DealEvent }) {
                 <thead>
                   <tr>
                     <th scope="col">Produto</th>
-                    <th scope="col">Hoje</th>
+                    <th scope="col">Registro de 27/11</th>
                     <th scope="col">Antes</th>
                     <th scope="col">Variação</th>
                     <th scope="col">
