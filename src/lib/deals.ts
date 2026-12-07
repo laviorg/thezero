@@ -92,7 +92,7 @@ const BF_CATEGORIES: CategoryBlock[] = [
       "Modelo com 8 GB e 16 GB do mesmo chip têm nomes quase iguais. Leia a memória no título do anúncio.",
     ],
     watch: [
-      "Compare o preço de hoje com o de outubro na tabela desta página. O preço riscado da loja não é referência.",
+      "Compare o preço registrado em 27/11 com o de outubro na tabela desta página. O preço riscado da loja não é referência.",
       "Kit placa + fonte só compensa se a fonte do kit for de marca e potência que você usaria de qualquer jeito.",
       "Marketplace dentro da loja tem outra garantia e outro prazo. Veja quem vende e quem entrega.",
     ],
@@ -198,11 +198,11 @@ export const dealEvents: DealEvent[] = [
   {
     slug: "black-friday",
     path: "/black-friday",
-    title: "Black Friday 2026: preços checados hoje e o que vale comprar em tech",
+    title: "Black Friday 2026: histórico de preços e como comparar",
     documentTitle: "Black Friday 2026: preços checados e o que vale comprar em tech",
     kicker: "Black Friday 2026",
     lede:
-      "Preço à vista lido hoje nas lojas, comparado com o mesmo anúncio em outubro. O que caiu de verdade, o que subiu, como pegar desconto falso e o critério pra escolher placa de vídeo, SSD, console e notebook.",
+      "O que aconteceu com os preços à vista de placas de vídeo, SSDs, consoles e notebooks em 27 de novembro. Compare os registros com o histórico e veja como conferir o próximo desconto.",
     description:
       "Black Friday 2026 no Brasil: preços de placa de vídeo, SSD, console e notebook checados na loja em 27/11, comparados com outubro, checklist de desconto falso e regras de importação.",
     cover: "/images/pages/black-friday-2026.jpg",
@@ -212,10 +212,10 @@ export const dealEvents: DealEvent[] = [
     updatedLabel: "27 de novembro de 2026, às 17h04 (Brasília); revisão do Switch 2",
     dateHeading: "Quando é a Black Friday 2026",
     dateText: [
-      "A Black Friday 2026 é nesta sexta-feira, 27 de novembro, um dia depois do Dia de Ação de Graças dos EUA. Muitas lojas estendem as ofertas pelo fim de semana até a Cyber Monday, segunda-feira, 30 de novembro. O calendário de cada loja é dela: confira no site da loja.",
+      "A Black Friday 2026 aconteceu na sexta-feira, 27 de novembro. A Cyber Monday foi na segunda-feira, 30 de novembro. As datas são referências para a comparação histórica, não prazos de ofertas atuais.",
     ],
     howTo: [
-      "Compare o preço de hoje com o histórico do mesmo anúncio, não com o preço riscado. A tabela desta página traz o valor de outubro ou de meados de novembro ao lado do de hoje.",
+      "Compare o preço de hoje com o histórico do mesmo anúncio, não com o preço riscado. A tabela desta página traz o valor de outubro ou de meados de novembro ao lado do registro de 27/11.",
       "Abra pelo menos duas lojas e reconfirme modelo, vendedor e pagamento. O Switch 2 foi rechecado às 17h04 por R$ 4.199 no Pix na KaBuM; a comparação com a Amazon foi retirada por falta de reconfirmação.",
       "Veja quem vende e quem entrega: vendedor parceiro dentro da loja tem outra garantia, outro prazo e outra política de troca.",
       "Compare o preço à vista no Pix com o total parcelado. Juros escondidos no parcelamento comem o desconto.",
@@ -225,12 +225,12 @@ export const dealEvents: DealEvent[] = [
     categories: BF_CATEGORIES,
     faq: [
       {
-        q: "Quando é a Black Friday 2026?",
-        a: "Na sexta-feira, 27 de novembro de 2026. Muitas lojas estendem as ofertas até a Cyber Monday, segunda-feira, 30 de novembro.",
+        q: "Quando foi a Black Friday 2026?",
+        a: "Na sexta-feira, 27 de novembro de 2026. A Cyber Monday daquele ano foi na segunda-feira, 30 de novembro.",
       },
       {
         q: "Como saber se o desconto da Black Friday é real?",
-        a: "Compare com o preço do mesmo anúncio semanas antes, não com o preço riscado da página. Na checagem de 27/11/2026, uma placa de vídeo exibia \"de R$ 3.411,75\" e 15% de desconto, mas custava R$ 1.999,99 em 16 de outubro e R$ 2.199,99 nesta sexta.",
+        a: "Compare com o preço do mesmo anúncio semanas antes, não com o preço riscado da página. Na checagem de 27/11/2026, uma placa de vídeo exibia \"de R$ 3.411,75\" e 15% de desconto, mas custava R$ 1.999,99 em 16 de outubro e R$ 2.199,99 em 27 de novembro.",
       },
       {
         q: "O que ficou mais barato e o que ficou mais caro nesta Black Friday?",

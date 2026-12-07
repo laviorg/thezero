@@ -53,7 +53,7 @@ export default function HomePage() {
   const indexablePosts = getIndexablePosts();
   const posts = indexablePosts.filter(isNewsFormat);
   const featured = getFeaturedPost(posts);
-  const reviews = getReviewPosts().filter((post) => !post.noindex).slice(0, 6);
+  const reviews = getReviewPosts(6);
   const rest = featured
     ? posts.filter((post) => post.slug !== featured.slug)
     : posts;

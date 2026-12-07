@@ -35,6 +35,7 @@ const STATIC_PAGE_SOURCES = [
   { path: "/menor-preco", file: "src/data/prices.json" },
   { path: "/precos-no-brasil", file: "src/data/precos-brasil.json" },
   { path: "/ferramentas", file: "src/app/ferramentas/page.tsx" },
+  { path: "/ferramentas/reparar-ou-trocar", file: "src/app/ferramentas/reparar-ou-trocar/page.tsx" },
   { path: "/ferramentas/meu-pc-roda", file: "src/data/game-requirements.json" },
   { path: "/ferramentas/calculadora-de-fonte", file: "src/data/psu-components.json" },
   { path: "/ferramentas/montar-pc", file: "src/data/pc-builds.json" },

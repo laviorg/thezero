@@ -65,7 +65,7 @@ export default async function SubcategoryPage({
   if (!category || !subcategory) notFound();
 
   const posts = getPostsBySubcategory(category.slug, subcategory.slug);
-  if (posts.length === 0) notFound();
+
 
   const featured = posts[0];
   const rest = posts.slice(1);
@@ -121,9 +121,15 @@ export default async function SubcategoryPage({
         </p>
       ) : null}
 
-      <div className="mt-6 max-w-4xl">
-        <ArticleCard post={featured} layout="lead" headingLevel="h2" />
-      </div>
+      {featured ? (
+        <div className="mt-6 max-w-4xl">
+          <ArticleCard post={featured} layout="lead" headingLevel="h2" />
+        </div>
+      ) : (
+        <p className="mt-6 text-muted">
+          Ainda não há matérias em destaque neste caderno. Veja a <Link href={category.href} className="underline">editoria {category.label}</Link>.
+        </p>
+      )}
 
       {rest.length > 0 ? (
         <section className="mt-9 border-t border-border pt-7">

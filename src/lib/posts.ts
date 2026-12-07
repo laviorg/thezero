@@ -283,12 +283,12 @@ export function getNewsPosts(): Post[] {
 }
 
 export function getPostsByFormat(format: PostFormat): Post[] {
-  return getAllPosts().filter((post) => (post.format ?? "noticia") === format);
+  return getIndexablePosts().filter((post) => (post.format ?? "noticia") === format);
 }
 
 /** Review archive (`review`, `guia`, `comparativo`), newest first. */
 export function getReviewPosts(limit?: number): Post[] {
-  const posts = getAllPosts().filter(isReviewArchiveFormat);
+  const posts = getIndexablePosts().filter(isReviewArchiveFormat);
   return typeof limit === "number" ? posts.slice(0, limit) : posts;
 }
 
@@ -337,15 +337,16 @@ export function getReviewPostsByBucket(slug: string): Post[] {
   return getReviewPosts().filter((post) => assignReviewBucket(post) === slug);
 }
 
+/** Editorial listings exclude archived articles without changing their direct URLs. */
 export function getPostsByCategory(category: CategorySlug): Post[] {
-  return getAllPosts().filter((post) => post.category === category);
+  return getIndexablePosts().filter((post) => post.category === category);
 }
 
 export function getPostsBySubcategory(
   category: CategorySlug,
   subcategory: SubcategorySlug,
 ): Post[] {
-  return getAllPosts().filter(
+  return getIndexablePosts().filter(
     (post) =>
       post.category === category && post.subcategory === subcategory,
   );
@@ -444,7 +445,7 @@ export function getRelatedPosts(
 
 export function getAdjacentPosts(post: Post) {
   /** Same desk first: subcategory, falling back to the parent category. */
-  const all = getAllPosts();
+  const all = getIndexablePosts();
   const sameSub = post.subcategory
     ? all.filter(
         (item) =>
