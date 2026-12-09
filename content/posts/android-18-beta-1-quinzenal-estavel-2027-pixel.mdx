@@ -1,0 +1,88 @@
+---
+title: "Android 18 ganha Beta 1 dois meses antes e passa a receber builds a cada duas semanas"
+seoTitle: "Android 18 Beta 1: calendário quinzenal e versão estável em 2027"
+seoDescription: "O Google lançou o Beta 1 do Android 18 para Pixels, com Betas quinzenais, estabilidade em fevereiro e versão final no 2º trimestre de 2027."
+excerpt: "O Google lançou o Beta 1 do Android 18 para Pixels, passa a liberar builds a cada duas semanas e prevê a versão estável para o segundo trimestre de 2027."
+category: dispositivos
+subcategory: celulares
+format: noticia
+date: "2026-12-09T04:15:00-03:00"
+updated: "2026-12-09T04:15:00-03:00"
+featured: false
+kicker: "Android · Beta"
+author: "nicholas"
+cover: "/images/posts/android-18-beta-1-quinzenal-estavel-2027-pixel/cover.jpg"
+coverAlt: "Texto Android 18 em letras pretas sobre fundo branco"
+coverCredit: "Google / Android Developers Blog"
+coverSource: "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+cover_source: real
+---
+
+O Google lançou o primeiro Beta do **Android 18** para celulares Pixel, e o calendário mudou. Segundo o [blog oficial para desenvolvedores do Android](https://developer.android.com/blog/posts/the-first-beta-of-android-18), publicado em 4 de dezembro, os Betas passam a sair mais ou menos a cada duas semanas, em vez dos marcos mensais maiores. A estabilidade de plataforma está prevista para fevereiro de 2027, e a versão final, para o segundo trimestre do mesmo ano.
+
+O que isso muda para quem usa Android no Brasil? Para a maioria, ainda nada: o Beta é voltado a desenvolvedores e a quem tem um Pixel compatível. Mas o novo ritmo diz muito sobre quando os aplicativos que você usa devem ficar prontos para o Android 18, e quando os fabricantes poderão começar a preparar suas próprias atualizações.
+
+## O que o Google anunciou
+
+O Beta 1 abre um ciclo contínuo. De acordo com o Google, novos recursos, APIs e correções de estabilidade chegarão por atualização OTA (pelo ar) assim que passarem pela validação interna, sem esperar por lançamentos maiores. Quem já estiver inscrito em um Pixel compatível, ou usar as imagens de emulador de 64 bits, recebe as builds automaticamente.
+
+O Beta 1 também começa enquanto o Beta do Android 17 QPR3 ainda está terminando. O Google descreve isso como uma janela antecipada para testar o próximo sistema sem interromper a validação trimestral em andamento. O [Android Authority](https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/) resume que, na prática, a empresa mantém duas trilhas de Beta em paralelo por um tempo.
+
+O Android 18 usa o nível de API 38. É a versão principal anual do SDK, a única do ciclo com mudanças de comportamento planejadas que podem quebrar aplicativos e a única com atualizações do NDK, o kit para código nativo. As versões trimestrais que vêm depois trazem só atualizações menores do SDK.
+
+## O calendário, mês a mês
+
+Pelo cronograma divulgado pelo Google e detalhado pelo Android Authority:
+
+- **Dezembro de 2026:** Beta 1.
+- **De dezembro a fevereiro:** novos Betas aproximadamente a cada duas semanas.
+- **Fevereiro de 2027:** estabilidade de plataforma, com APIs finais de SDK e NDK e comportamentos para aplicativos em grande parte definidos.
+- **Segundo trimestre de 2027:** versão estável do Android 18.
+- **Depois:** versões trimestrais, que seguem recebendo recursos ao longo do ano.
+
+A comparação com o Android 17 ajuda a medir a antecipação. Segundo o Android Authority, o Beta do Android 17 só começou em meados de fevereiro de 2026, a estabilidade de plataforma veio em março e a versão estável chegou aos Pixels em 16 de junho. O Android 18 adianta o início do Beta em cerca de dois meses, e a meta de lançamento continua no segundo trimestre. Com isso, desenvolvedores ganham mais tempo entre a estabilidade de plataforma e o lançamento para testar seus aplicativos.
+
+## O que o Beta 1 traz
+
+O Google destaca, como foco principal, a memória. A empresa lembra que a maioria dos celulares ainda tem entre 4 GB e 8 GB de RAM e que muita coisa que expulsa aplicativos da memória não é uso ativo: imagens decodificadas de telas fechadas, dados de inicialização e hierarquias de interface que ficam presas junto de um pequeno serviço em segundo plano.
+
+A principal novidade é o **limite suave de memória por processo** para serviços em segundo plano. Ele vale quando um processo roda um serviço sem interface visível, e o valor é ajustado conforme a função do serviço e a RAM do aparelho. Passar do limite não encerra o aplicativo. Em vez disso, o kernel retira da RAM páginas de arquivos frias, como código e recursos sem uso, e comprime páginas ociosas da memória privada em zRAM.
+
+Para o usuário, a promessa, nas palavras do Google, é manter mais aplicativos "aquecidos" na memória e retomá-los mais rápido, sem voltar a uma tela de abertura do zero. O [TechTudo](https://www.techtudo.com.br/noticias/2026/12/beta-do-android-18-e-antecipada-veja-novo-nome-e-calendario-do-update-edapps.ghtml) descreve o efeito esperado em português claro: ao sair de um app para responder uma mensagem e voltar, o celular tende a precisar recarregar menos coisas.
+
+Ficam de fora os processos com interface visível, inclusive tela dividida e picture-in-picture, e os serviços de câmera, microfone e chamada telefônica.
+
+Outros destaques do Beta 1, de acordo com o Google:
+
+- novas capacidades no seletor de fotos, incluindo um bloco de câmera dentro do próprio seletor;
+- novas APIs de entrada e saída do sistema;
+- uma fila de mensagens sem bloqueio (`MessageQueue`) para todos os aplicativos;
+- coleta de lixo por tempo como padrão e atualizações de verificação no Android Runtime (ART);
+- refinamentos em janelas de área de trabalho e em formatos de tela adaptáveis.
+
+## O nome Daifuku
+
+O Google não usou o nome de sobremesa do Android 18 em seus anúncios, mas ele apareceu. Segundo o [Estadão/TecMundo](https://www.estadao.com.br/tecmundo/produto-e-review/android-18-recebe-nome-de-doce-tradicional-japones-saiba-o-que-e-daifuku/), o apelido interno é **Daifuku** e foi encontrado na URL do Android Flash Tool, a ferramenta web do Google para instalar builds em Pixels (flash.android.com/preview/daifuku-beta1), que distribui a compilação DP21.261120.006. Daifuku é um doce japonês de mochi com recheio, geralmente de pasta de feijão vermelho. O Google segue tratando o nome apenas como codinome interno.
+
+## Quem pode testar
+
+De acordo com o TechTudo, o Beta 1 está disponível para a linha Pixel a partir do Pixel 7, incluindo as famílias 8, 9, 10 e 11, o Pixel Tablet e os dobráveis Pixel Fold, Pixel 9 Pro Fold e Pixel 10 Pro Fold. O Android Authority observa que é a primeira versão principal do Android a deixar o Pixel 6a para trás.
+
+Para participar, é preciso inscrever um aparelho compatível no Programa Beta do Android, em google.com/android/beta, ou instalar as imagens de fábrica e os arquivos OTA manualmente. Também é possível testar pelo Android Emulator, no Android Studio, com imagens de sistema de 64 bits.
+
+A recomendação do TechTudo é fazer backup antes de instalar, porque o Beta ainda pode ter falhas e incompatibilidades com aplicativos. O Google diz que o Beta é voltado sobretudo a desenvolvedores.
+
+## O que esperar no Brasil
+
+As fontes consultadas não detalham datas por país nem por fabricante. O que existe de confirmado é o cronograma global: estabilidade de plataforma em fevereiro e versão estável no segundo trimestre de 2027. Atualizações para celulares de outras marcas vendidos aqui dependem de cada fabricante, e nenhuma das fontes citadas traz um calendário para eles.
+
+Na prática, quem usa um Pixel compatível e aceita o risco pode testar agora. Quem tem outro celular deve esperar a versão estável e a decisão do fabricante. Como o foco do Beta 1 é memória, o assunto interessa sobretudo a quem tem aparelhos com 4 GB a 8 GB de RAM, a faixa que o próprio Google cita como a mais comum. Para entender quanto a RAM pesa na hora de escolher um aparelho, vale ler nosso [guia sobre quanta RAM usar em 2026](/guias/ram-16-ou-32-gb-2026), que trata de computadores, mas explica o raciocínio por trás do uso de memória.
+
+Para ver o que já chegou ao sistema atual, veja o [Android Drop de dezembro de 2026](/noticia/android-drop-dezembro-2026-o-que-chega-ao-brasil).
+
+## Fontes
+
+- [Android Developers Blog: The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18)
+- [Android Authority: Android 18 release timeline](https://www.androidauthority.com/android-18-release-schedule-timeline-3743208/)
+- [TechTudo: Beta do Android 18 é antecipada](https://www.techtudo.com.br/noticias/2026/12/beta-do-android-18-e-antecipada-veja-novo-nome-e-calendario-do-update-edapps.ghtml)
+- [Estadão/TecMundo: Android 18 recebe nome de doce japonês](https://www.estadao.com.br/tecmundo/produto-e-review/android-18-recebe-nome-de-doce-tradicional-japones-saiba-o-que-e-daifuku/)
