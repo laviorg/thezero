@@ -28,7 +28,7 @@ export const site = {
   locale: "pt_BR",
   language: "pt-BR",
   description:
-    "The Zero é o newsroom de tech do Brasil. Ruído zero, dado bruto: IA, computadores, dispositivos, apps e jogos com teste, número e fonte.",
+    "The Zero é o newsroom de tech do Brasil. Ruído zero, dado bruto: IA, computadores, dispositivos, apps e jogos com número, preço em real e fonte.",
   slogan: "Ruído zero, dado bruto",
   bio: "Ruído zero, dado bruto.",
   email: "hello@thezero.com.br",

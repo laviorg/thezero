@@ -77,7 +77,7 @@ export default function ValeAPenaPage() {
         <Link href="/reviews" className="text-accent">
           Reviews
         </Link>
-        . O método — pesquisa quando não há bancada, preço com data — está
+        . O método — critérios de avaliação e preço com data — está
         em{" "}
         <Link href="/como-testamos" className="text-accent">
           Como testamos

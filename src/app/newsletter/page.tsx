@@ -16,8 +16,8 @@ export const metadata: Metadata = {
     imagePath: "/opengraph-image",
     imageAlt: title,
   }),
-  // Enquanto o formulário do Kit não está ligado, a página não entra no índice.
-  ...(NEWSLETTER_ENABLED ? {} : { robots: { index: false, follow: true } }),
+  // Página fina: fica publicada, mas fora do índice.
+  robots: { index: false, follow: true },
 };
 
 export default function NewsletterPage() {

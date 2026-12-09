@@ -23,7 +23,7 @@ export default function AboutPage() {
       <Wordmark className="mb-10 h-10 w-auto text-fg sm:h-12" />
       <p className="eyebrow page-kicker">Sobre</p>
       <h1 className="font-display mt-4 text-[clamp(2.4rem,7vw,4.6rem)] font-extrabold leading-[0.98] tracking-tight text-balance">
-        Se não dá pra testar, medir ou discordar em 40 segundos, não entra.
+        Tecnologia explicada com fonte, preço em real e opinião clara.
       </h1>
       <div className="mt-10 space-y-6 text-lg leading-8 text-fg/90">
         <p>
@@ -34,7 +34,7 @@ export default function AboutPage() {
         </p>
         <p>
           O critério é de bastidor técnico: setup, falha, workaround, o que você
-          mudaria. Demo na tela. Se for só discurso, a gente não publica.
+          mudaria. Cada número, data e citação leva à fonte primária.
         </p>
         <p>
           Instagram{" "}
@@ -93,8 +93,8 @@ export default function AboutPage() {
             The Zero é um newsroom independente de tecnologia, publicado no
             Brasil. Fundado e editado por Nicholas Nishimura, São
             Paulo–SP. Não somos assessoria, loja de hype nem agregador. A
-            pauta, o critério e o texto são da casa. Se um fabricante mandou
-            o produto, a gente diz. Se não testamos, não fingimos.
+            pauta, o critério e o texto são da casa. Quando um fabricante
+            empresta ou envia um produto, a matéria diz.
           </p>
           <dl className="grid gap-4 border border-border bg-surface px-5 py-5 sm:grid-cols-2">
             <div>
@@ -161,9 +161,9 @@ export default function AboutPage() {
             </div>
           </dl>
           <p>
-            Ruído zero, dado bruto: existimos para testar e medir IA,
-            computadores, dispositivos, apps e jogos — em português do
-            Brasil, com opinião e número. Sem unboxing emocional. Sem
+            Ruído zero, dado bruto: cobrimos IA, computadores, dispositivos,
+            apps e jogos em português do Brasil, com opinião, número e
+            fonte. Sem unboxing emocional. Sem
             página feita só para anúncio.
           </p>
           <p>
@@ -183,29 +183,22 @@ export default function AboutPage() {
       </section>
 
       <section className="mt-14 border-t border-border pt-10">
-        <h2 className="text-2xl font-semibold tracking-tight">Cinco regras de voz</h2>
-        <ol className="mt-6 list-decimal space-y-4 pl-5 text-base leading-7 text-fg/90">
-          <li>
-            <strong className="text-fg">Opinião clara em 1 frase</strong> no
-            gancho. Sem “vamos falar sobre…”.
-          </li>
-          <li>
-            <strong className="text-fg">Nomear ferramenta, atalho, preço ou número.</strong>{" "}
-            Nada de “revolucionário”.
-          </li>
-          <li>
-            <strong className="text-fg">Ironia leve contra hype</strong> — inclusive o da
-            própria Big Tech. Sem “X está morto” sem argumento.
-          </li>
-          <li>
-            <strong className="text-fg">Demo &gt; discurso.</strong> Se dá pra gravar a
-            tela, grava.
-          </li>
-          <li>
-            <strong className="text-fg">Tom de bastidor técnico.</strong> Sem rotina de
-            CEO.
-          </li>
-        </ol>
+        <h2 className="text-2xl font-semibold tracking-tight">O que publicamos</h2>
+        <div className="mt-6 space-y-4 text-base leading-7 text-fg/90">
+          <p>
+            Notícias de tecnologia com contexto para quem lê do Brasil,
+            reviews, comparativos, guias de compra, a série{" "}
+            <Link href="/vale-a-pena" className="text-accent">Vale a pena?</Link>{" "}
+            e tutoriais. O foco é ajudar o leitor a decidir: o que muda, quanto
+            custa em reais, para quem serve e o que fica de fora.
+          </p>
+          <p>
+            Reviews, comparativos e guias seguem o método descrito em{" "}
+            <Link href="/como-testamos" className="text-accent">Como testamos</Link>.
+            As regras de independência, fonte e correção estão na{" "}
+            <Link href="/politica-editorial" className="text-accent">política editorial</Link>.
+          </p>
+        </div>
       </section>
 
       <p className="mt-12 text-muted">
