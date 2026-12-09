@@ -11,13 +11,15 @@ import {
   groupReviewPosts,
   latestUpdatedDate,
 } from "@/lib/posts";
-import { fichas } from "@/lib/fichas";
 import { isIndexableHub } from "@/lib/seo";
 import { absoluteUrl, site } from "@/lib/site";
 import { assertUniqueDocumentTitles } from "@/lib/title-audit";
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
+
+// Páginas finas que ficam publicadas, mas fora do índice e do sitemap.
+const NOINDEX_STATIC_PATHS = ["/newsletter"] as const;
 
 const STATIC_PAGE_SOURCES = [
   { path: "/sobre", file: "src/app/sobre/page.tsx" },
@@ -91,10 +93,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...(contentFreshness ? { lastModified: contentFreshness } : {}),
       alternates: languageAlternates(absoluteUrl("/")),
     },
-    ...[
-      ...STATIC_PAGE_SOURCES,
-      ...fichas.map((f) => ({ path: `/ficha/${f.slug}`, file: "src/data/fichas.json" })),
-    ].map((page) => {
+    ...STATIC_PAGE_SOURCES.filter(
+      (page) => !(NOINDEX_STATIC_PATHS as readonly string[]).includes(page.path),
+    ).map((page) => {
       const url = `${site.url}${page.path}`;
       return {
         url,

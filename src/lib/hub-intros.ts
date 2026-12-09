@@ -1,7 +1,7 @@
 /**
  * Introdução editorial das páginas de editoria, subeditoria e review (150–300 palavras, contexto Brasil).
  * Só texto e links para guias que já existem; sem preço inventado. A regra de noindex
- * (`isIndexableHub`, menos de 3 matérias) continua valendo e não depende deste arquivo.
+ * (`isIndexableHub`, menos de 5 matérias) continua valendo e não depende deste arquivo.
  */
 export type HubIntro = { paragraphs: string[]; guides: string[] };
 

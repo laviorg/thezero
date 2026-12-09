@@ -81,7 +81,7 @@ export function toMetaDescription(value: string): string {
  * Editorias, subeditorias and review lines with fewer stories are thin:
  * noindex and absent from the sitemap until they reach this count.
  */
-export const MIN_INDEXABLE_HUB_POSTS = 3;
+export const MIN_INDEXABLE_HUB_POSTS = 5;
 
 export function isIndexableHub(postCount: number): boolean {
   return postCount >= MIN_INDEXABLE_HUB_POSTS;

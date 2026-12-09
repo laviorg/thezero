@@ -7,9 +7,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const description =
-  "Como o The Zero avalia produto, preço em real e texto de review, comparativo, guia e Vale a pena — sem laboratório que a casa não tem.";
+  "O método do The Zero para reviews, comparativos e guias: o que avaliamos, como chegamos ao veredito, independência em relação às marcas e como divulgamos unidades emprestadas ou patrocinadas.";
 
-const updated = "26 de setembro de 2026";
+const updated = "9 de dezembro de 2026";
 
 export const metadata: Metadata = buildPageMetadata({
   title: HOW_WE_TEST_TITLE,
@@ -24,8 +24,8 @@ export default function HowWeTestPage() {
   return (
     <LegalDocument
       kicker="Método"
-      title="Como a gente avalia — e o que a gente não finge ter medido."
-      lede="Sem nota de 0 a 10. Sem bancada que não existe. Preço em real com data, ficha com fonte, e um veredito que cabe numa frase."
+      title="Como avaliamos: método e critérios de review"
+      lede="Critérios claros, preço em real com data, fonte para cada número e um veredito que cabe numa frase. Independência em relação às marcas."
       updated={updated}
       jsonLd={
         <TrustPageJsonLd
@@ -43,31 +43,64 @@ export default function HowWeTestPage() {
         se o número não tem fonte, ele não entra.
       </p>
 
-      <h2>O que a casa não tem</h2>
+      <h2>O que avaliamos em um review</h2>
       <p>
-        Não há laboratório, câmara acústica, esteira de bateria nem amostra
-        estatística de aparelhos. Quando o texto não saiu de um aparelho na
-        mão da redação, ele diz isso. A avaliação, nesse caso, é de
-        pesquisa: ficha do fabricante, página da loja, documentação oficial
-        e o que a casa já publicou sobre o mesmo assunto.
+        Um review do The Zero responde a uma pergunta prática: este produto
+        vale o que custa no Brasil, e para quem? Para chegar lá, olhamos o
+        conjunto, não um número isolado:
+      </p>
+      <ul>
+        <li>
+          <strong>Desempenho no uso real:</strong> jogos, aplicativos e
+          tarefas do dia a dia, com a configuração e a versão de software
+          registradas na matéria.
+        </li>
+        <li>
+          <strong>Bateria e consumo:</strong> autonomia em cenários descritos
+          (vídeo, navegação, jogo) e comportamento de carga.
+        </li>
+        <li>
+          <strong>Tela, som, câmera e construção:</strong> qualidade
+          percebida e medida, acabamento e ergonomia.
+        </li>
+        <li>
+          <strong>Software e suporte:</strong> sistema, atualizações
+          prometidas, garantia e assistência no Brasil.
+        </li>
+        <li>
+          <strong>Preço e custo total:</strong> valor em reais na loja
+          oficial ou no varejo, com data, frete, imposto de importação quando
+          houver e alternativas na mesma faixa.
+        </li>
+      </ul>
+      <p>
+        Cada número publicado tem origem identificada: medição feita pela
+        redação, ficha do fabricante ou avaliação independente citada com link. Quando
+        o dado vem de terceiro, o texto diz de quem é.
+      </p>
+
+      <h2>Como chegamos ao veredito</h2>
+      <p>
+        Reviews, comparativos e a série{" "}
+        <Link href="/vale-a-pena">Vale a pena?</Link> abrem com um card de
+        veredito: <strong>Comprar</strong>, <strong>Esperar</strong> ou{" "}
+        <strong>Pular</strong>, com prós, contras e para quem o produto faz
+        sentido. Não usamos nota de 0 a 10. O veredito é uma recomendação de
+        compra em palavras, sustentada pelos critérios acima, e é decidido
+        antes de qualquer link de afiliado.
       </p>
       <p>
-        Isso não vira “teste”. Não publicamos quadro de fps, autonomia em
-        horas ou temperatura de superfície como se tivéssemos medido. Se um
-        fabricante publica um número de bateria, o texto atribui o número a
-        ele. Se a redação não repetiu a medição, ela não assina o resultado.
-      </p>
-      <p>
-        Se um fabricante emprestar um produto, a matéria diz. Empréstimo não
-        compra o veredito. A maior parte do arquivo evergreen de hoje é
-        pesquisa de mesa, não unboxing.
+        O peso de cada critério depende do produto e de quem compra. Em um
+        console portátil, bateria e biblioteca pesam mais; em um celular de
+        entrada, suporte de software e preço. A matéria explica qual
+        critério decidiu a recomendação.
       </p>
 
       <h2>Como a conclusão é escrita</h2>
       <ul>
         <li>
-          <strong>Review</strong> descreve o que a ficha e o uso conhecido
-          sustentam: para quem serve, o que o anúncio infla, o que fica de
+          <strong>Review</strong> descreve o que a avaliação do produto
+          sustenta: para quem serve, o que o anúncio infla, o que fica de
           fora. Sem nota numérica.
         </li>
         <li>
@@ -92,6 +125,34 @@ export default function HowWeTestPage() {
           fazer quando a tela não bate com o texto, e o que o botão não
           apaga. Sem JSON-LD de HowTo: o Google aposentou esse rich result, e
           a casa não emite markup que a busca não usa.
+        </li>
+      </ul>
+
+      <h2 id="independencia">Independência em relação às marcas</h2>
+      <p>
+        Fabricantes, lojas e assessorias não têm acesso antecipado ao
+        veredito, não revisam o texto antes da publicação e não pagam por
+        recomendação. Publicidade e links de afiliado, quando existem,
+        financiam o newsroom e não mudam a conclusão, a ordem das opções nem
+        o preço exibido. As regras completas estão na{" "}
+        <Link href="/politica-editorial">política editorial</Link>.
+      </p>
+
+      <h2 id="unidades">Unidades emprestadas, enviadas ou patrocinadas</h2>
+      <ul>
+        <li>
+          Quando a unidade avaliada é emprestada ou enviada por fabricante,
+          assessoria ou loja, a matéria informa isso junto ao texto, com quem
+          forneceu e se a unidade foi devolvida.
+        </li>
+        <li>
+          Conteúdo patrocinado, quando houver, é identificado como tal e fica
+          separado da avaliação editorial.
+        </li>
+        <li>
+          A origem da unidade não altera o método nem o veredito. O produto é
+          avaliado pelos mesmos critérios, seja comprado, emprestado ou
+          enviado.
         </li>
       </ul>
 

@@ -100,10 +100,10 @@ describe("toMetaDescription", () => {
 });
 
 describe("isIndexableHub", () => {
-  it("indexes a hub only from the third story on", () => {
+  it("indexes a hub only from the fifth story on", () => {
     assert.equal(isIndexableHub(0), false);
-    assert.equal(isIndexableHub(2), false);
-    assert.equal(isIndexableHub(3), true);
+    assert.equal(isIndexableHub(4), false);
+    assert.equal(isIndexableHub(5), true);
   });
 });
 

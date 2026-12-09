@@ -19,6 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${f.name}: ficha técnica e veredito`,
     description: `Chip, tela, bateria, sistema e veredito do ${f.name}, com a fonte de cada dado e as matérias do The Zero sobre ele.`,
     path: `/ficha/${f.slug}`,
+    // Fichas são páginas curtas: publicadas, mas fora do índice.
+    noIndex: true,
   });
 }
 
