@@ -77,7 +77,7 @@ export default function ReviewsPage() {
       <p className="mt-6 max-w-2xl text-sm leading-6 text-muted">
         Veja{" "}
         <Link href="/como-testamos" className="text-accent">
-          como avaliamos e o que não medimos
+          como avaliamos
         </Link>
         . A decisão de compra, com veredito curto, está em{" "}
         <Link href="/vale-a-pena" className="text-accent">
