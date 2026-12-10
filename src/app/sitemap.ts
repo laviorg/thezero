@@ -19,7 +19,13 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 // Páginas finas que ficam publicadas, mas fora do índice e do sitemap.
-const NOINDEX_STATIC_PATHS = ["/newsletter"] as const;
+const NOINDEX_STATIC_PATHS = [
+  "/newsletter",
+  // Páginas de evento e arquivo de preços paradas: ficam no ar, fora do índice.
+  "/menor-preco",
+  "/11-11",
+  "/prime-day",
+] as const;
 
 const STATIC_PAGE_SOURCES = [
   { path: "/sobre", file: "src/app/sobre/page.tsx" },

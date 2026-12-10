@@ -12,6 +12,7 @@ export const metadata: Metadata = buildPageMetadata({
   brand: "auto",
   imagePath: event.cover,
   imageAlt: event.coverAlt,
+  noIndex: true,
 });
 
 export default function Page() {

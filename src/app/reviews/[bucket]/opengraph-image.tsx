@@ -6,7 +6,7 @@ import { ogPalette } from "@/lib/theme";
 import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
-export const alt = "Reviews";
+export const alt = "Guias de compra";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -21,7 +21,7 @@ export default async function ReviewBucketOpenGraphImage({
 }) {
   const { bucket: slug } = await params;
   const bucket = getReviewBucket(slug);
-  const label = bucket?.label ?? "Reviews";
+  const label = bucket?.label ?? "Guias de compra";
   const fontSize = [...label].length > 14 ? 60 : 72;
 
   return new ImageResponse(
@@ -50,7 +50,7 @@ export default async function ReviewBucketOpenGraphImage({
               textTransform: "uppercase",
             }}
           >
-            Reviews
+            Guias de compra
           </div>
           <div
             style={{

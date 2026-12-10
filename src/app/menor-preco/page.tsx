@@ -21,6 +21,7 @@ export const metadata: Metadata = buildPageMetadata({
   path: "/menor-preco",
   imagePath: cover,
   imageAlt: coverAlt,
+  noIndex: true,
 });
 
 const sections = [

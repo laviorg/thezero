@@ -15,7 +15,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const DESCRIPTION =
-  "Reviews, comparativos e guias para escolher PC, celular e console no Brasil. Cada texto informa quando a avaliação é documental ou quando houve teste próprio.";
+  "Guias de compra e comparativos para escolher PC, celular e console no Brasil, com preço em real, ficha oficial e fonte.";
 
 /** Cards per product line on the hub. The rest live on `/reviews/<linha>`. */
 const LINE_PREVIEW = 6;
@@ -47,7 +47,7 @@ export default function ReviewsPage() {
   return (
     <PageShell>
       <CollectionPageJsonLd
-        name="Reviews"
+        name="Guias de compra"
         description={DESCRIPTION}
         url={pageUrl}
         items={posts.map((post) => ({
@@ -58,17 +58,17 @@ export default function ReviewsPage() {
       <BreadcrumbJsonLd
         items={[
           { name: HOME_CRUMB_LABEL, url: site.url },
-          { name: "Reviews", url: pageUrl },
+          { name: "Guias de compra", url: pageUrl },
         ]}
       />
 
       <ReviewsMasthead
         crumbs={[
           { href: "/", label: HOME_CRUMB_LABEL },
-          { label: "Reviews" },
+          { label: "Guias de compra" },
         ]}
         eyebrow="Guia de decisão · Comprar, Esperar ou Pular"
-        title="Reviews"
+        title="Guias de compra"
         lede={DESCRIPTION}
         count={posts.length}
         lines={lines}

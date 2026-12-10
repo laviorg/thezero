@@ -52,7 +52,7 @@ export default function EditorialPolicyPage() {
       <p>
         Se um fabricante mandar produto, a matéria diz. Se a redação não
         usou o aparelho, ela também diz — o método está em{" "}
-        <Link href="/como-testamos">Como testamos</Link>. Assessoria pode
+        <Link href="/como-testamos">Como avaliamos</Link>. Assessoria pode
         mandar pauta. A pauta só vira texto se a tese se sustentar sem o
         release.
       </p>
@@ -69,7 +69,7 @@ export default function EditorialPolicyPage() {
         Amazon, o The Zero é remunerado pelas compras qualificadas efetuadas.
       </p>
       <p>
-        Reviews e páginas “Vale a pena?” abrem com um card de veredito:
+        As páginas da série “Vale a pena?” abrem com um card de veredito:
         Comprar, Esperar ou Pular, três prós, três contras e para quem o
         produto é. O veredito é decidido antes de qualquer link e não muda
         por causa de comissão. Quando o card mostra preço, ele vem da

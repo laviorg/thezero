@@ -75,12 +75,12 @@ export default function ValeAPenaPage() {
       <p className="mt-6 max-w-2xl text-sm leading-6 text-muted">
         O arquivo de uso continua em{" "}
         <Link href="/reviews" className="text-accent">
-          Reviews
+          Guias de compra
         </Link>
         . O método — critérios de avaliação e preço com data — está
         em{" "}
         <Link href="/como-testamos" className="text-accent">
-          Como testamos
+          Como avaliamos
         </Link>
         .
       </p>

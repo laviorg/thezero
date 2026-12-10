@@ -102,7 +102,7 @@ export function Fontes({
   return (
     <details className={cn("fontes my-10 rounded-md border border-border bg-surface px-5 py-3")}>
       <summary className="cursor-pointer font-mono text-[0.78rem] font-semibold tracking-[0.06em] text-fg tabular-nums">
-        Fontes primárias verificadas ({n}) ▾
+        Fontes ({n}) ▾
       </summary>
       <div className="mt-3 text-[0.95rem]">{children}</div>
     </details>

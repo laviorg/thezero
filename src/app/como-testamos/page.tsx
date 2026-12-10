@@ -81,7 +81,7 @@ export default function HowWeTestPage() {
 
       <h2>Como chegamos ao veredito</h2>
       <p>
-        Reviews, comparativos e a série{" "}
+        As páginas da série{" "}
         <Link href="/vale-a-pena">Vale a pena?</Link> abrem com um card de
         veredito: <strong>Comprar</strong>, <strong>Esperar</strong> ou{" "}
         <strong>Pular</strong>, com prós, contras e para quem o produto faz
