@@ -82,7 +82,7 @@ export default async function ReviewLinePage({ params }: ReviewLinePageProps) {
       <BreadcrumbJsonLd
         items={[
           { name: HOME_CRUMB_LABEL, url: site.url },
-          { name: "Reviews", url: absoluteUrl("/reviews") },
+          { name: "Guias de compra", url: absoluteUrl("/reviews") },
           { name: bucket.label, url: pageUrl },
         ]}
       />
@@ -90,10 +90,10 @@ export default async function ReviewLinePage({ params }: ReviewLinePageProps) {
       <ReviewsMasthead
         crumbs={[
           { href: "/", label: HOME_CRUMB_LABEL },
-          { href: "/reviews", label: "Reviews" },
+          { href: "/reviews", label: "Guias de compra" },
           { label: bucket.label },
         ]}
-        eyebrow="Reviews"
+        eyebrow="Guias de compra"
         title={bucket.label}
         lede={bucket.description}
         count={posts.length}

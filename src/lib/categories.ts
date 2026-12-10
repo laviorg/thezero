@@ -190,8 +190,8 @@ export const categories: Record<CategorySlug, Category> = {
     label: "Computadores",
     href: "/computadores",
     description:
-      "PCs, notebooks, peças e periféricos medidos pelo uso — não pela caixa nem pela ficha.",
-    kicker: "Ficha vs. uso",
+      "PCs, notebooks, peças e periféricos explicados pelo uso que você vai dar, com preço em real e fonte.",
+    kicker: "Para que serve",
     seoTitle: "Computadores: PCs, peças e periféricos",
     subcategories: [
       subcategory(

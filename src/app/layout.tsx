@@ -102,7 +102,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     {
       id: "reviews",
       href: "/reviews",
-      label: "Reviews",
+      label: "Guias de compra",
       menuLabel: "Por produto",
       links: [
         ...getActiveReviewBuckets().map((bucket) => ({
@@ -121,19 +121,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         { href: "/tutoriais", label: "Tutoriais" },
         { href: "/vale-a-pena", label: "Vale a pena?" },
         { href: "/glossario", label: "Glossário" },
-        { href: "/como-testamos", label: "Como testamos" },
+        { href: "/como-testamos", label: "Como avaliamos" },
       ],
     },
     {
       id: "ofertas",
-      href: "/menor-preco",
+      href: "/precos-no-brasil",
       label: "Ofertas",
       menuLabel: "Compras",
       links: [
         { href: "/precos-no-brasil", label: "Preços no Brasil" },
         { href: "/black-friday", label: "Black Friday 2026" },
-        { href: "/11-11", label: "11.11" },
-        { href: "/prime-day", label: "Prime Day" },
       ],
     },
     {

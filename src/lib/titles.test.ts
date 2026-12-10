@@ -66,7 +66,7 @@ describe("composePageTitle", () => {
     assert.notEqual(ABOUT_DESCRIPTION, site.description);
     assert.equal(ABOUT_DESCRIPTION.includes("Ruído zero"), false);
     assert.match(ABOUT_DESCRIPTION, /assin/u);
-    assert.match(ABOUT_DESCRIPTION, /testa/u);
+    assert.match(ABOUT_DESCRIPTION, /avalia/u);
     assert.match(ABOUT_DESCRIPTION, /fonte/u);
     assert.ok([...ABOUT_DESCRIPTION].length <= 155);
   });
@@ -174,7 +174,7 @@ describe("reviewsPageTitle", () => {
   it("names the subjects, not the format, and keeps the brand", () => {
     assert.equal(
       reviewsPageTitle(),
-      "Reviews: hardware, celular e jogos | The Zero",
+      "Guias de compra: hardware, celular e jogos | The Zero",
     );
     assert.ok(titleLength(reviewsPageTitle()) <= TITLE_SOFT_MAX);
   });
@@ -187,7 +187,7 @@ describe("reviewsPageTitle", () => {
     assert.equal(titles.includes(reviewsPageTitle()), false);
     for (const title of titles) {
       assert.ok(titleLength(title) <= TITLE_HARD_MAX, title);
-      assert.match(title, /^Reviews: /u);
+      assert.match(title, /^Guias de compra: /u);
       assert.match(title, / | The Zero$/u);
     }
   });

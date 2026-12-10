@@ -29,15 +29,15 @@ export const HOME_TITLE =
 export const ABOUT_TITLE = "Quem somos e como trabalhamos | The Zero";
 /** About meta description. Method and authorship, not the home tagline. */
 export const ABOUT_DESCRIPTION =
-  "Quem assina, como o The Zero testa e como citamos a fonte primária de cada número, data e afirmação.";
+  "Quem assina, como o The Zero avalia produtos e como citamos a fonte primária de cada número, data e afirmação.";
 export const PRIVACY_TITLE = "Privacidade no The Zero — dados, cookies e LGPD";
 export const CONTACT_TITLE = "Fale com a redação do The Zero";
 export const TERMS_TITLE = "Termos de uso do The Zero";
-export const HOW_WE_TEST_TITLE = "Como o The Zero testa — preço, fonte e limite";
+export const HOW_WE_TEST_TITLE = "Como o The Zero avalia — preço, fonte e limite";
 export const EDITORIAL_POLICY_TITLE = "Política editorial do The Zero";
 export const AUTHORS_TITLE = "Autores do The Zero";
 export const SEARCH_HUB_CORE = "Busca no newsroom";
-export const REVIEWS_HUB_CORE = "Reviews: hardware, celular e jogos";
+export const REVIEWS_HUB_CORE = "Guias de compra: hardware, celular e jogos";
 export const VALE_A_PENA_HUB_CORE = "Vale a pena? comprar, esperar ou pular";
 export const TUTORIALS_HUB_CORE = "Tutoriais: iPhone, Android e jogos";
 export const NOT_FOUND_CORE = "Página não encontrada";

@@ -53,7 +53,7 @@ const TOOLS = [
   { href: "/ferramentas/meu-pc-roda", label: "Meu PC roda?", text: "Antes da placa nova, veja o que falta." },
   { href: "/ferramentas/calculadora-de-fonte", label: "Calculadora de fonte", text: "Potência certa pra placa que você vai comprar." },
   { href: "/ferramentas/montar-pc", label: "Montar PC", text: "Peças compatíveis e orçamento por faixa." },
-  { href: "/reviews", label: "Reviews e comparativos", text: "Guias de compra por categoria." },
+  { href: "/reviews", label: "Guias de compra", text: "Guias de compra por categoria." },
 ];
 
 function storeUrl(item: BfItem) {

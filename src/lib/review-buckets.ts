@@ -87,80 +87,80 @@ const REVIEW_BUCKETS: Record<ReviewBucketSlug, ReviewBucket> = {
   consoles: bucket(
     "consoles",
     "Consoles",
-    "PlayStation, Xbox e Nintendo no uso real, com o preço em real. Controle e upgrade entram junto.",
-    "Reviews: consoles",
+    "PlayStation, Xbox e Nintendo com o preço em real. Controle, assinatura e upgrade entram na conta.",
+    "Guias de compra: consoles",
   ),
   "consoles-portateis": bucket(
     "consoles-portateis",
     "Consoles portáteis",
     "Steam Deck, ROG Ally, Legion Go e outros PCs de mão. O que roda, não o teraflop do anúncio.",
-    "Reviews: consoles portáteis",
+    "Guias de compra: consoles portáteis",
   ),
   notebooks: bucket(
     "notebooks",
     "Notebooks",
     "Ultrabook, notebook gamer e máquina de estudo. Bateria, tela e teclado antes da ficha.",
-    "Reviews: notebooks",
+    "Guias de compra: notebooks",
   ),
   pcs: bucket(
     "pcs",
     "PCs",
     "Desktop, mini PC e montagem. Peça e gabinete quando o assunto é o computador, não o acessório.",
-    "Reviews: PCs e montagem",
+    "Guias de compra: PCs e montagem",
   ),
   celulares: bucket(
     "celulares",
     "Celulares",
     "Smartphone no Brasil: câmera, bateria, armazenamento e o preço que a loja cobra.",
-    "Reviews: celulares",
+    "Guias de compra: celulares",
   ),
   acessorios: bucket(
     "acessorios",
     "Acessórios",
     "Fone, teclado, mouse, monitor, dock, cabo e cadeira. O que acompanha o aparelho.",
-    "Reviews: acessórios",
+    "Guias de compra: acessórios",
   ),
   tablets: bucket(
     "tablets",
     "Tablets",
     "Tablet para estudar e assistir. Tela e armazenamento antes da caneta.",
-    "Reviews: tablets",
+    "Guias de compra: tablets",
   ),
   vestiveis: bucket(
     "vestiveis",
     "Vestíveis",
-    "Relógio e pulseira. O que o sensor mede de verdade.",
-    "Reviews: vestíveis",
+    "Relógio e pulseira. O que a ficha e os estudos dizem sobre cada sensor.",
+    "Guias de compra: vestíveis",
   ),
   "tv-e-streaming": bucket(
     "tv-e-streaming",
     "TV e streaming",
     "TV, soundbar e aparelho de streaming. O que a sala aceita.",
-    "Reviews: TV e streaming",
+    "Guias de compra: TV e streaming",
   ),
   "casa-conectada": bucket(
     "casa-conectada",
     "Casa conectada",
     "Roteador, tomada e o que fica ligado em casa. A conta aparece no aparelho, não no anúncio.",
-    "Reviews: casa conectada",
+    "Guias de compra: casa conectada",
   ),
   "software-e-servicos": bucket(
     "software-e-servicos",
     "Software e serviços",
     "Programa, sistema e serviço digital. O que resolve a tarefa e o que só ocupa a tela.",
-    "Reviews: software e serviços",
+    "Guias de compra: software e serviços",
   ),
   ia: bucket(
     "ia",
     "IA",
-    "Ferramenta e modelo no uso real. Limite e custo antes da promessa.",
-    "Reviews: ferramentas de IA",
+    "Ferramenta e modelo de IA. Limite e custo antes da promessa.",
+    "Guias de compra: ferramentas de IA",
   ),
   "lojas-e-assinaturas": bucket(
     "lojas-e-assinaturas",
     "Lojas e assinaturas",
     "Game Pass, PS Plus, Steam e chave barata. A conta mensal contra comprar o jogo.",
-    "Reviews: lojas de jogos",
+    "Guias de compra: lojas de jogos",
   ),
 };
 
@@ -175,7 +175,7 @@ export function getReviewBucket(slug: string): ReviewBucket | undefined {
 }
 
 export function reviewBucketDescription(bucket: ReviewBucket): string {
-  return `${bucket.label} em Reviews. ${bucket.description}`;
+  return `${bucket.label} em Guias de compra. ${bucket.description}`;
 }
 
 function haystack(post: ReviewBucketInput): string {

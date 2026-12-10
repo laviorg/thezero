@@ -95,7 +95,7 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/reviews" className="hover:text-accent">
-                Reviews
+                Guias de compra
               </Link>
             </li>
             <li>
@@ -110,7 +110,7 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/como-testamos" className="hover:text-accent">
-                Como testamos
+                Como avaliamos
               </Link>
             </li>
             <li>
@@ -126,15 +126,6 @@ export function SiteFooter() {
             <li>
               <a href="/rss.xml" className="hover:text-accent">
                 RSS
-              </a>
-            </li>
-            <li>
-              <a
-                href={site.storeUrl}
-                className="hover:text-accent"
-                rel="noopener noreferrer"
-              >
-                Loja
               </a>
             </li>
           </ul>
@@ -208,7 +199,7 @@ export function SiteFooter() {
           </p>
           <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <Link href="/como-testamos" className="hover:text-accent">
-              Como testamos
+              Como avaliamos
             </Link>
             <Link href="/politica-editorial" className="hover:text-accent">
               Política editorial

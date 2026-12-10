@@ -27,14 +27,16 @@ export default function AboutPage() {
       </h1>
       <div className="mt-10 space-y-6 text-lg leading-8 text-fg/90">
         <p>
-          <Link href="/" className="text-accent">The Zero</Link> é o newsroom de tech do Brasil pra quem já passou do unboxing
-          emocional. Tecnologia, IA, computadores, dispositivos, aplicativos e
-          jogos. Opinião em uma frase. Nome de ferramenta, atalho, preço ou
-          número. Ironia no hype — não hate bait.
+          <Link href="/" className="text-accent">The Zero</Link> é um site brasileiro de notícias e guias de tecnologia. Cobrimos
+          IA, computadores, celulares e outros dispositivos, aplicativos e
+          jogos, sempre com a pergunta que importa para quem mora aqui: o que
+          muda para você, quanto custa em reais e se vale a compra.
         </p>
         <p>
-          O critério é de bastidor técnico: setup, falha, workaround, o que você
-          mudaria. Cada número, data e citação leva à fonte primária.
+          Cada texto informa de onde vem cada número, data e citação, com link
+          para a fonte: comunicado oficial, documentação, página da loja ou
+          decisão de órgão público. Quando não há confirmação para o Brasil, o
+          texto diz isso claramente.
         </p>
         <p>
           Instagram{" "}
@@ -163,7 +165,7 @@ export default function AboutPage() {
           <p>
             Ruído zero, dado bruto: cobrimos IA, computadores, dispositivos,
             apps e jogos em português do Brasil, com opinião, número e
-            fonte. Sem unboxing emocional. Sem
+            fonte. Sem
             página feita só para anúncio.
           </p>
           <p>
@@ -171,7 +173,7 @@ export default function AboutPage() {
             <strong className="text-fg">Não compra a pauta.</strong> O
             critério de avaliação está em{" "}
             <Link href="/como-testamos" className="text-accent">
-              Como testamos
+              Como avaliamos
             </Link>
             . Independência, correção e fonte estão na{" "}
             <Link href="/politica-editorial" className="text-accent">
@@ -187,14 +189,14 @@ export default function AboutPage() {
         <div className="mt-6 space-y-4 text-base leading-7 text-fg/90">
           <p>
             Notícias de tecnologia com contexto para quem lê do Brasil,
-            reviews, comparativos, guias de compra, a série{" "}
+            guias de compra, comparativos, a série{" "}
             <Link href="/vale-a-pena" className="text-accent">Vale a pena?</Link>{" "}
             e tutoriais. O foco é ajudar o leitor a decidir: o que muda, quanto
             custa em reais, para quem serve e o que fica de fora.
           </p>
           <p>
-            Reviews, comparativos e guias seguem o método descrito em{" "}
-            <Link href="/como-testamos" className="text-accent">Como testamos</Link>.
+            Guias de compra e comparativos seguem o método descrito em{" "}
+            <Link href="/como-testamos" className="text-accent">Como avaliamos</Link>.
             As regras de independência, fonte e correção estão na{" "}
             <Link href="/politica-editorial" className="text-accent">política editorial</Link>.
           </p>
@@ -217,7 +219,7 @@ export default function AboutPage() {
         </Link>
         . Método em{" "}
         <Link href="/como-testamos" className="text-accent">
-          Como testamos
+          Como avaliamos
         </Link>
         . Regras da casa na{" "}
         <Link href="/politica-editorial" className="text-accent">

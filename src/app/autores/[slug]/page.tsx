@@ -73,13 +73,13 @@ export default async function AuthorPage({ params }: Props) {
           ))}
         </ul>
         <p>
-          Método: <Link href="/como-testamos">Como testamos</Link> ·{" "}
+          Método: <Link href="/como-testamos">Como avaliamos</Link> ·{" "}
           <Link href="/politica-editorial">Política editorial</Link> ·{" "}
           <Link href="/contato">Contato</Link>
         </p>
         {recent.length > 0 ? (
           <>
-            <h2 className="font-display mt-10 text-2xl font-bold">Reviews e guias recentes</h2>
+            <h2 className="font-display mt-10 text-2xl font-bold">Guias de compra recentes</h2>
             <ul className="list-disc pl-6">
               {recent.map((p) => (
                 <li key={p.slug}>

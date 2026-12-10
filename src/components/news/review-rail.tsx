@@ -18,10 +18,10 @@ export function ReviewRail({ posts }: { posts: Post[] }) {
     >
       <SectionHeading
         id="secao-reviews"
-        title="Reviews"
-        subtitle="Guias, comparativos e reviews. Cada texto explica como a avaliação foi feita."
+        title="Guias de compra"
+        subtitle="Guias de compra e comparativos com preço em real, ficha oficial e fonte."
         href="/reviews"
-        actionLabel="Ver reviews"
+        actionLabel="Ver guias de compra"
       />
 
       {single ? (
@@ -45,7 +45,7 @@ export function ReviewRail({ posts }: { posts: Post[] }) {
         href="/reviews"
         className="mt-5 inline-block text-[0.78rem] font-medium tracking-[0.12em] text-accent uppercase sm:hidden"
       >
-        Ver reviews
+        Ver guias de compra
       </Link>
     </section>
   );
