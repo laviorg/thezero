@@ -4240,6 +4240,17 @@
       "updated_at": "2026-12-11T09:08:23Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgzXvQnkUSJ",
       "story": "https://www.instagram.com/stories/hello.the.zero/4049685016480745229"
+    },
+    "chatgpt-pausa-24h-violencia": {
+      "article_url": "https://www.thezero.com.br/noticia/chatgpt-pausa-24h-violencia",
+      "pr": 897,
+      "commit": "00dc371e10be577c74cc0e917d2ac6fec6e6cb17",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-pausa-24h-violencia.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-pausa-24h-violencia.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-pausa-24h-violencia-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgzm2sKjTuY/",
+      "slug": "chatgpt-pausa-24h-violencia",
+      "updated_at": "2026-12-11T11:20:14Z"
     }
   }
 }
