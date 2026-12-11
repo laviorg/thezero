@@ -1,0 +1,63 @@
+---
+title: "Google lança Gemini Transcribe 1 e Live 1, novos modelos de fala para texto"
+seoTitle: "Gemini Transcribe 1 e Live 1: novos modelos de transcrição do Google"
+seoDescription: "Google lançou os modelos Gemini Transcribe 1 e Transcribe Live 1, com até 8 horas de áudio, 93 idiomas e legendas mais precisas no YouTube e no Gemini."
+excerpt: "Os dois modelos de fala para texto estreiam um novo esquema de nomes, reconhecem até 8 falantes e chegam ao app Gemini, ao YouTube e ao Chrome."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2026-12-11T03:20:00-03:00"
+updated: "2026-12-11T03:20:00-03:00"
+featured: false
+kicker: "Google · Gemini"
+author: "nicholas"
+cover: "/images/posts/gemini-transcribe-live-1-google/cover.jpg"
+coverAlt: "Imagem oficial de apresentação dos modelos Gemini Transcribe Live 1 e Gemini Transcribe 1, com texto sobre fundo azul-claro e o símbolo do Gemini"
+coverCredit: "Google / Divulgação"
+coverSource: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+cover_source: real
+---
+
+O Google lançou na quarta-feira (10) dois novos modelos de fala para texto, o **Gemini Transcribe Live 1** e o **Gemini Transcribe 1**, que estreiam um novo esquema de nomes para os modelos de áudio da família Gemini. O anúncio está no [blog oficial da empresa](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/), e a distribuição já começou: os modelos estão disponíveis para desenvolvedores na API do Gemini e no Google AI Studio e chegam aos produtos de consumo, com legendas automáticas mais precisas no YouTube, inclusive nos Shorts, e transcrição de voz no aplicativo do Gemini.
+
+A divisão de trabalho é clara. O Transcribe Live 1 foi feito para transcrição em tempo real, como agentes de voz e ligações telefônicas, enquanto o Transcribe 1 processa áudio pré-gravado de até oito horas, com marcação de tempo palavra por palavra. Os dois são os primeiros modelos de áudio do Gemini a usar o novo sistema de nomes, que, segundo o Google, marca uma fase de ritmo mais rápido de pesquisa na área.
+
+## O que cada modelo faz
+
+O Gemini Transcribe Live 1 mira o streaming: chamadas de telefone com áudio comprimido de 8 kHz, ruído de fundo e respostas curtas e rápidas, o cenário típico de centrais de atendimento. O Google afirma que o modelo acompanha o ritmo de conversação de agentes de voz sem cortar o falante antes da hora e captura corretamente códigos alfanuméricos ditos em voz alta, como números de conta.
+
+O Gemini Transcribe 1 é o modelo de lote. Ele aceita gravações contínuas de até oito horas, útil para reuniões, podcasts e calls de resultados, e processa o material cerca de 30% mais rápido que o antecessor, o Gemini 3.5 Transcribe. Em gravações de menos de 15 minutos, consegue separar até 8 falantes diferentes na transcrição.
+
+Os dois modelos identificam automaticamente o idioma falado e devolvem a etiqueta de idioma no resultado, o que permite a aplicativos rotear ligações e aplicar formatos regionais sem configuração manual. O Transcribe Live 1 suporta 88 idiomas e o Transcribe 1, 93.
+
+## Números de benchmark
+
+No Voice Arena, benchmark externo de reconhecimento de fala, o Transcribe Live 1 ficou em primeiro lugar em streaming tanto na taxa de erro de palavra (WER) quanto na precisão de entidades, e em terceiro em áudio pré-gravado. No Artificial Analysis, atingiu 2,6% de WER em streaming, terceiro lugar geral, atrás do MAI-Transcribe-2-Streaming e do Zoom Scribe V2.1 Pro Live, segundo o [Rafas Geek](https://rafasgeek.com.br/google-lanca-gemini-transcribe-live-1-e-transcribe-1/). Já o Transcribe 1 marcou 2,2% de WER fora de streaming, ante 2,6% do modelo anterior.
+
+O Google também destaca a robustez a sotaques e ruído. No Voice Arena, o Live 1 liderou em WER e precisão de entidade em todos os sete sotaques avaliados. No benchmark FLEURS, os dois modelos mantiveram taxas de erro baixas em 25 idiomas principais, com 19 deles abaixo de 5%. No SVQ, teste de consultas de voz simples em 12 localidades, o Live 1 superou os concorrentes e o próprio antecessor em condições de áudio do mundo real, ficando próximo da precisão que tem com fala limpa.
+
+## Vocabulário personalizado e separação de falantes
+
+Para usos profissionais, os dois modelos aceitam um vocabulário personalizado de até 1.000 termos por requisição. A ideia é que nomes de medicamentos, códigos de ações ou citações jurídicas saiam escritos corretamente quando falados, e não apareçam quando não foram ditos. O Google cita finanças, direito e atendimento ao cliente como domínios em que um termo errado muda o sentido de um registro.
+
+A separação de falantes, recurso essencial para transcribir vídeos e reuniões, foi aprimorada: em gravações de até 15 minutos, o Transcribe 1 atribui as falas de até 8 participantes em uma única requisição. Para gravações longas, as marcas de tempo por palavra permitem montar legendas sincronizadas, alinhamento de legendas e ferramentas de revisão de compliance sem trabalho extra.
+
+## Onde os modelos aparecem
+
+Para o usuário final, a mudança chega aos produtos do dia a dia. No aplicativo do Gemini, a entrada de voz falada passa a ser transcrita com mais precisão. No YouTube, as legendas automáticas de todos os vídeos compatíveis, incluindo Shorts, usam os novos modelos. No Chrome, eles alimentam recursos de entrada de voz e acessibilidade, como a Legenda ao Vivo, em distribuição gradual. O Google Antigravity, ambiente de desenvolvimento da empresa, também recebe os modelos. Uma versão mais leve para rodar no dispositivo poderia beneficiar o app Recorder dos celulares Pixel, mas o Google não mencionou essa possibilidade.
+
+Para empresas, os dois estão disponíveis no Gemini for business via API e no console do Google Cloud. Plataformas de voz em tempo real como Pipecat, Agora, LiveKit e Stream já integram o Transcribe Live 1, segundo o Google, o que deve levar o modelo a centrais de atendimento e aplicativos web de terceiros. Casos de acesso antecipado citados pela empresa incluem fonoaudiologia multilíngue, controle de qualidade de audiolivros e legendagem de agentes de voz.
+
+## O que isso significa no Brasil
+
+Com suporte a dezenas de idiomas e detecção automática, o português entra no pacote, e o ganho mais visível para o usuário brasileiro deve ser nas legendas automáticas do YouTube, historicamente irregulares com sotaques regionais e termos em inglês misturados à fala. O teste do SVQ em 12 localidades e o desempenho declarado em sotaques sugerem melhora justamente no ponto em que a transcrição automática mais falha por aqui.
+
+Para desenvolvedores e empresas brasileiras, os modelos já podem ser usados via API do Gemini e AI Studio, sem lista de espera. É o caso típico de centrais de atendimento e de startups de voz, que ganham transcrição em português com precisão de benchmark internacional sem precisar treinar modelo próprio. O Google não detalhou preços no anúncio nem mencionou uma versão mais leve para rodar no dispositivo, algo que beneficiaria o app Recorder dos celulares Pixel, vendidos de forma limitada no país. A companhia também não informou quando a Legenda ao Vivo do Chrome com os novos modelos chega a todos os usuários.
+
+Quem acompanha a estratégia de voz do Google pode comparar com a matéria sobre o [Gemini 4 Live e a voz brasileira com tradução](/noticia/gemini-4-live-voz-brasileira-traducao), que mostra como a empresa vem apostando no português falado nos seus produtos.
+
+## Fontes
+
+- [Google, Gemini Transcribe 1: Higher-accuracy AI speech-to-text](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- [Rafas Geek, Google lança Gemini Transcribe Live 1 e Transcribe 1](https://rafasgeek.com.br/google-lanca-gemini-transcribe-live-1-e-transcribe-1/)
+- [Google DeepMind, ficha do modelo Gemini Transcribe 1](https://deepmind.google/models/model-cards/gemini-transcribe-1/)
