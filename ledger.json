@@ -4214,6 +4214,17 @@
       "updated_at": "2026-12-11T06:03:50Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DgzCnEhkXhB",
       "story": "https://www.instagram.com/stories/hello.the.zero/4049592102179379068"
+    },
+    "gemini-transcribe-live-1-google": {
+      "article_url": "https://www.thezero.com.br/noticia/gemini-transcribe-live-1-google",
+      "pr": 894,
+      "commit": "cffa741d085b260d46ce02aaa9f9fa69d52115e3",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-transcribe-live-1-google.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-transcribe-live-1-google.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-transcribe-live-1-google-story.jpg",
+      "ig": "https://www.instagram.com/p/DgzM7PUm9sJ/",
+      "slug": "gemini-transcribe-live-1-google",
+      "updated_at": "2026-12-11T07:33:42Z"
     }
   }
 }
