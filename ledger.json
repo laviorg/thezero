@@ -4201,6 +4201,17 @@
       "updated_at": "2026-12-11T04:42:31Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgy5TqckTOq",
       "story": "https://www.instagram.com/stories/hello.the.zero/4049551177381780592"
+    },
+    "xiaomi-ai-glasses-pro-oculos-4k-iris": {
+      "article_url": "https://www.thezero.com.br/noticia/xiaomi-ai-glasses-pro-oculos-4k-iris",
+      "pr": 893,
+      "commit": "d326a26fd73f61547319d5e27693cde6a456bb0d",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/xiaomi-ai-glasses-pro-oculos-4k-iris.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/xiaomi-ai-glasses-pro-oculos-4k-iris.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/xiaomi-ai-glasses-pro-oculos-4k-iris-story.jpg",
+      "ig": "https://www.instagram.com/p/DgzClbDISIY/",
+      "slug": "xiaomi-ai-glasses-pro-oculos-4k-iris",
+      "updated_at": "2026-12-11T06:03:20Z"
     }
   }
 }
