@@ -4188,6 +4188,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DgxIhCMnNWv",
       "story": "https://www.instagram.com/stories/hello.the.zero/4049055110228136986",
       "reel": "https://www.instagram.com/reel/Dgxfxg3Tuz6/"
+    },
+    "claude-duet-agente-proativo-lancamento": {
+      "article_url": "https://www.thezero.com.br/noticia/claude-duet-agente-proativo-lancamento",
+      "pr": 892,
+      "commit": "081e1793d7d2038d5dc3b6bef2fb669ef6bcb853",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/claude-duet-agente-proativo-lancamento.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/claude-duet-agente-proativo-lancamento.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/claude-duet-agente-proativo-lancamento-story.jpg",
+      "ig": "https://www.instagram.com/p/Dgy5SbHG6TC/",
+      "slug": "claude-duet-agente-proativo-lancamento",
+      "updated_at": "2026-12-11T04:42:03Z"
     }
   }
 }
