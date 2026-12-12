@@ -4258,6 +4258,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/Dgzm4FJHBnX",
       "story": "https://www.instagram.com/stories/hello.the.zero/4049751607373227582",
       "reel": "https://www.instagram.com/reel/Dg0O_XewG9e/"
+    },
+    "gpt-63-astra-video-modo-persistente": {
+      "article_url": "https://www.thezero.com.br/noticia/gpt-63-astra-video-modo-persistente",
+      "pr": 899,
+      "commit": "89baadea9cb6a49d483640aebce81e6f849fbcad",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gpt-63-astra-video-modo-persistente.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gpt-63-astra-video-modo-persistente.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gpt-63-astra-video-modo-persistente-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg1rx50miyc/",
+      "slug": "gpt-63-astra-video-modo-persistente",
+      "updated_at": "2026-12-12T06:41:46Z"
     }
   }
 }
