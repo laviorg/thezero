@@ -4310,6 +4310,17 @@
       "updated_at": "2026-12-12T11:21:30Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg2Lwi-ESS7",
       "story": "https://www.instagram.com/stories/hello.the.zero/4050476762915420098"
+    },
+    "google-play-dispatch-replaced-compra-unica-pc-android": {
+      "article_url": "https://www.thezero.com.br/noticia/google-play-dispatch-replaced-compra-unica-pc-android",
+      "pr": 903,
+      "commit": "e6aa9f49f7d5621fc22e750c34a65dff7ef3549c",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-play-dispatch-replaced-compra-unica-pc-android.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-play-dispatch-replaced-compra-unica-pc-android.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-play-dispatch-replaced-compra-unica-pc-android-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg2aExaDBid/",
+      "slug": "google-play-dispatch-replaced-compra-unica-pc-android",
+      "updated_at": "2026-12-12T13:26:16Z"
     }
   }
 }
