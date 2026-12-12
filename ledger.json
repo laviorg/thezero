@@ -4271,6 +4271,17 @@
       "updated_at": "2026-12-12T06:42:11Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg1rzUBFtJF",
       "story": "https://www.instagram.com/stories/hello.the.zero/4050336200993165108"
+    },
+    "bioshock-remake-2028-memento-mori-coletanea": {
+      "article_url": "https://www.thezero.com.br/noticia/bioshock-remake-2028-memento-mori-coletanea",
+      "pr": 900,
+      "commit": "4786bac51da3132cb43d19915e5d65ea1cdd7d8d",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/bioshock-remake-2028-memento-mori-coletanea.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/bioshock-remake-2028-memento-mori-coletanea.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/bioshock-remake-2028-memento-mori-coletanea-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg11Z-vjJzM/",
+      "slug": "bioshock-remake-2028-memento-mori-coletanea",
+      "updated_at": "2026-12-12T08:05:52Z"
     }
   }
 }
