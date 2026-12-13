@@ -4354,6 +4354,17 @@
       "updated_at": "2026-12-13T08:19:43Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg4bwtrFemA",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051110075917269362"
+    },
+    "monster-hunter-wilds-ascendance-beta-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/monster-hunter-wilds-ascendance-beta-brasil",
+      "pr": 906,
+      "commit": "cb31848acd65e5f9089393bce2364fb918e8939c",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/monster-hunter-wilds-ascendance-beta-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/monster-hunter-wilds-ascendance-beta-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/monster-hunter-wilds-ascendance-beta-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg4mwOwjUf7/",
+      "slug": "monster-hunter-wilds-ascendance-beta-brasil",
+      "updated_at": "2026-12-13T09:55:36Z"
     }
   }
 }
