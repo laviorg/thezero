@@ -1,0 +1,51 @@
+---
+title: "Intel abre código do TSNC para reduzir o tamanho das texturas em jogos"
+seoTitle: "Intel TSNC: o que significa a redução de até 73% nas texturas"
+seoDescription: "Intel abre o SDK TSNC para comprimir conjuntos de texturas. Veja de onde vêm os 73% e por que o número não mede a VRAM de um jogo inteiro."
+excerpt: "O SDK de código aberto reduziu um conjunto de texturas de 40 MB para 10,63 MB no exemplo da Intel. Jogos precisam integrar a técnica."
+category: "computadores"
+subcategory: "componentes"
+date: "2026-12-14T08:06:00-03:00"
+kicker: "Intel · Computação gráfica"
+coverAlt: "Arte da Intel mostra o texto Texture Set Neural Compression ao lado de um dinossauro renderizado"
+coverCredit: "Intel / Divulgação"
+coverSource: "https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html"
+updated: "2026-12-14T08:06:00-03:00"
+format: "noticia"
+featured: false
+author: "nicholas"
+cover: "/images/posts/intel-tsnc-codigo-aberto-compressao-texturas-vram/cover.jpg"
+cover_source: "real"
+---
+
+A Intel abriu o código do SDK **Texture Set Neural Compression**, ou TSNC, para quem desenvolve jogos e outros aplicativos gráficos. A ferramenta comprime em conjunto os mapas que dão aparência a um material, como cor e relevo. Em um exemplo publicado pela própria empresa, os arquivos recuam de 40 MB com compressão convencional para 10,63 MB no preset mais agressivo. É uma redução de cerca de 73% para aquele conjunto, não uma promessa de que jogos passarão a usar 73% menos memória de vídeo.
+
+O [material técnico da Intel](https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html) inclui esse comparativo, os requisitos e o que o desenvolvedor precisa integrar. O [Adrenaline](https://www.adrenaline.com.br/intel/intel-torna-open-source-sua-tecnologia-capaz-reduzir-em-ate-73-o-uso-de-memoria-em-texturas/) repercutiu a abertura do SDK e usou o mesmo exemplo para explicar como a compressão pode aliviar o uso de memória em texturas. Quem tem uma placa de 8 GB, porém, não precisa procurar um botão para ligar o TSNC: a adoção depende de quem faz o jogo.
+
+## O que exatamente foi comprimido
+
+O teste parte de três texturas de 4.096 por 4.096 pixels que compõem um material. Uma pode definir a cor da superfície; outra ajuda a descrever seu relevo. A Intel explica que a compressão convencional costuma tratar mapas como recursos separados. O TSNC tenta aproveitar a relação entre eles, compactando os dados conjuntamente e usando uma pequena rede neural para reconstruir o material quando ele é necessário.
+
+Na tabela, a Intel compara 40 MB com formatos de blocos BC7, BC5 e BC1, 20 MB no preset High e 10,63 MB no Low. Contra a referência de 40 MB, o High reduz a metade, e o Low fica perto de um quarto do tamanho. A comparação com texturas totalmente sem compressão dá um número maior, mas responde a outra pergunta. Para avaliar a troca em jogos que já aplicam algum método de compressão, a coluna dos 40 MB é uma referência mais útil do que partir de arquivos brutos.
+
+É importante separar os nomes dos presets do resultado visual. Low e High são opções do SDK, não nomes de níveis gráficos de um jogo. A tabela mostra tamanhos, sem dizer que os dois presets terão aparência idêntica em toda superfície e a qualquer distância. Para escolher um deles, um estúdio precisa olhar para materiais que usam detalhes pequenos, superfícies com reflexo e elementos próximos da câmera. Uma textura leve que produz artefatos visíveis pode ser uma troca ruim, mesmo quando o tamanho obtido parece bom.
+
+## O que o estúdio precisa fazer para usar
+
+O [repositório público da Intel](https://github.com/intel/tsnc) disponibiliza o SDK com licença MIT. A documentação separa o trabalho de preparar os materiais durante o desenvolvimento do trabalho de lê-los dentro do aplicativo. Há ferramentas de linha de comando e um editor para testar e inspecionar conjuntos comprimidos. O jogo ainda precisa integrar uma forma de decodificar o material nos pontos em que ele for usado.
+
+Para a decodificação em tempo real, a Intel aponta compatibilidade com dispositivos Direct3D 12 com Shader Model 6.2 e um caminho alternativo. Para o caminho com aceleração de matrizes via DirectX 12 Linear Algebra, a documentação lista Shader Model 6.10 e Agility SDK 1.621, além do hardware e dos drivers apropriados. O [Notebookcheck](https://www.notebookcheck.net/Intel-open-sources-technology-that-could-cut-gaming-texture-memory-by-73.1477366.0.html) também distingue o suporte de base da aceleração. Uma placa ser compatível não significa que todos os caminhos terão o mesmo desempenho.
+
+Essa distinção explica por que abrir o código é relevante para um estúdio, mas não equivale a lançar uma atualização para todo jogador. O ganho possível vem acompanhado de trabalho de integração e teste. Se o aplicativo muda quando e como decodifica a textura, precisa medir o efeito na GPU, no carregamento e na qualidade da imagem. A Intel fala em reduzir armazenamento, tráfego e memória de vídeo; uma equipe terá de medir quais desses custos caem no próprio jogo.
+
+## O que muda para quem escolhe GPU no Brasil
+
+A memória de vídeo de um jogo não é feita só de texturas. A cena também precisa de espaço para imagens intermediárias, geometria e outros dados. A quantidade de memória liberada por um método de compressão depende de quanto do total vinha das texturas envolvidas e de quais delas foram convertidas. Por isso um exemplo de um material não diz como uma placa de 8 GB vai se comportar em dois jogos distintos, mesmo que ambos usem a mesma resolução de tela.
+
+Para quem está cotando no Brasil, o efeito mais imediato é nenhum: o anúncio não muda sozinho os requisitos de um jogo já instalado. O [guia do The Zero sobre placa de vídeo usada](/noticia/placa-de-video-usada-brasil-checklist) ajuda a pesar estado, garantia e preço. Para uma compra baseada em desempenho, procure medições do jogo que você pretende usar, com resolução, preset e quantidade de memória da placa candidata. Não vale pagar mais por uma promessa técnica que o jogo ainda não anunciou incorporar, nem comprar menos memória contando com uma futura atualização.
+
+Se um jogo vier a adotar o SDK, boas evidências seriam dados publicados pelo próprio estúdio e testes comparáveis antes e depois. O número útil seria a mudança do pico de memória e do tempo de quadro na mesma cena, com qualidade visual equivalente. Uma média de desempenho sozinha pode não mostrar engasgos de carregamento. Também vale comparar placas diferentes: um caminho rápido em determinada GPU não resolve automaticamente a medição em outra.
+
+O que existe agora é uma ferramenta de código aberto e um exemplo que permite reproduzir a conta de tamanho dos materiais. Isso dá aos desenvolvedores uma opção nova para experimentar. Para o jogador, o próximo marco útil é saber quais jogos vão incorporá-la, em quais versões e com que efeito medido. Até lá, os 73% descrevem o caso escolhido para a demonstração, não um desconto em toda a memória que a máquina precisa ter.
+
+Também não confunda os 10,63 MB com o espaço ocupado por um jogo instalado. O exemplo mede a representação comprimida de três mapas. Uma instalação inclui os demais materiais, arquivos de áudio, executáveis e outros dados que esse teste não mede. A economia final, se houver adoção, precisa ser publicada separadamente para cada versão do jogo.
