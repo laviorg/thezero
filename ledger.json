@@ -4437,6 +4437,17 @@
       "updated_at": "2026-12-14T09:45:24Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg7KW95m9OT",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051877968430991173"
+    },
+    "intel-tsnc-codigo-aberto-compressao-texturas-vram": {
+      "article_url": "https://www.thezero.com.br/noticia/intel-tsnc-codigo-aberto-compressao-texturas-vram",
+      "pr": 912,
+      "commit": "d8aaadebecf32eb446ea25c528a87fca37d7cc81",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/intel-tsnc-codigo-aberto-compressao-texturas-vram.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/intel-tsnc-codigo-aberto-compressao-texturas-vram.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/intel-tsnc-codigo-aberto-compressao-texturas-vram-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg7XZyJlDV_/",
+      "slug": "intel-tsnc-codigo-aberto-compressao-texturas-vram",
+      "updated_at": "2026-12-14T11:39:08Z"
     }
   }
 }
