@@ -4450,6 +4450,17 @@
       "updated_at": "2026-12-14T11:39:30Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg7XbAOkRR6",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051935414449794779"
+    },
+    "huawei-watch-6-brasil-42-46-mm-esim": {
+      "article_url": "https://www.thezero.com.br/noticia/huawei-watch-6-brasil-42-46-mm-esim",
+      "pr": 913,
+      "commit": "48c5c15134eb00d7683271a19f696ba686ba9c1b",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/huawei-watch-6-brasil-42-46-mm-esim.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/huawei-watch-6-brasil-42-46-mm-esim.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/huawei-watch-6-brasil-42-46-mm-esim-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg7ihcPl6g_/",
+      "slug": "huawei-watch-6-brasil-42-46-mm-esim",
+      "updated_at": "2026-12-14T13:16:19Z"
     }
   }
 }
