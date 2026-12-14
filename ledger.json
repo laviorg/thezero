@@ -4398,6 +4398,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg49IwtlV-X",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051256911394883351",
       "reel": "https://www.instagram.com/reel/Dg5nVM2Ny22/"
+    },
+    "android-auto-beta-aberto-novo-visual-maps": {
+      "article_url": "https://www.thezero.com.br/noticia/android-auto-beta-aberto-novo-visual-maps",
+      "pr": 909,
+      "commit": "5badf1b88bee0db1d2c33ae9e4576f9828bacc95",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/android-auto-beta-aberto-novo-visual-maps.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/android-auto-beta-aberto-novo-visual-maps.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/android-auto-beta-aberto-novo-visual-maps-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg61PA8lx-C/",
+      "slug": "android-auto-beta-aberto-novo-visual-maps",
+      "updated_at": "2026-12-14T06:40:34Z"
     }
   }
 }
