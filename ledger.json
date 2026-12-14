@@ -4424,6 +4424,17 @@
       "updated_at": "2026-12-14T08:11:16Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg6_l4PlnhN",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051830599337261353"
+    },
+    "frostpunk-2-the-surge-dlc-tesla-valley-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/frostpunk-2-the-surge-dlc-tesla-valley-brasil",
+      "pr": 911,
+      "commit": "166528bb58a71259fa393bd618f99850738c1e08",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/frostpunk-2-the-surge-dlc-tesla-valley-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/frostpunk-2-the-surge-dlc-tesla-valley-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/frostpunk-2-the-surge-dlc-tesla-valley-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg7KVtej8aX/",
+      "slug": "frostpunk-2-the-surge-dlc-tesla-valley-brasil",
+      "updated_at": "2026-12-14T09:44:59Z"
     }
   }
 }
