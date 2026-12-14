@@ -4411,6 +4411,17 @@
       "updated_at": "2026-12-14T06:40:58Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg61QS3leds",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051785144038011682"
+    },
+    "gemini-para-home-brasil-portugues-acesso-antecipado": {
+      "article_url": "https://www.thezero.com.br/noticia/gemini-para-home-brasil-portugues-acesso-antecipado",
+      "pr": 910,
+      "commit": "0e6cadfab5aaa1dbf750327755c3f40cd12913b1",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-para-home-brasil-portugues-acesso-antecipado.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-para-home-brasil-portugues-acesso-antecipado.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-para-home-brasil-portugues-acesso-antecipado-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg6_ke2lSJL/",
+      "slug": "gemini-para-home-brasil-portugues-acesso-antecipado",
+      "updated_at": "2026-12-14T08:10:53Z"
     }
   }
 }
