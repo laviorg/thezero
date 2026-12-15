@@ -4468,6 +4468,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg7ii3gFAma",
       "story": "https://www.instagram.com/stories/hello.the.zero/4051984334546489840",
       "reel": "https://www.instagram.com/reel/Dg8PK5Jh4Yu/"
+    },
+    "openai-skydive-controle-por-voz-macos-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/openai-skydive-controle-por-voz-macos-brasil",
+      "pr": 914,
+      "commit": "4f2a8ee2d169df0501f73fa513b63af2720aaf14",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openai-skydive-controle-por-voz-macos-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openai-skydive-controle-por-voz-macos-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openai-skydive-controle-por-voz-macos-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg9YgDvjmOJ/",
+      "slug": "openai-skydive-controle-por-voz-macos-brasil",
+      "updated_at": "2026-12-15T06:27:13Z"
     }
   }
 }
