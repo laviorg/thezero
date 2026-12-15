@@ -4481,6 +4481,17 @@
       "updated_at": "2026-12-15T06:27:40Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dg9YhaZjpcH",
       "story": "https://www.instagram.com/stories/hello.the.zero/4052503208999701305"
+    },
+    "ios-27-3-siri-ai-limite-diario-icloud-plus-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/ios-27-3-siri-ai-limite-diario-icloud-plus-brasil",
+      "pr": 915,
+      "commit": "371db0af2a8e00e8f4748e6ebdd9e89e4342650c",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ios-27-3-siri-ai-limite-diario-icloud-plus-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ios-27-3-siri-ai-limite-diario-icloud-plus-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ios-27-3-siri-ai-limite-diario-icloud-plus-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/Dg9j_-PF3FF/",
+      "slug": "ios-27-3-siri-ai-limite-diario-icloud-plus-brasil",
+      "updated_at": "2026-12-15T08:07:40Z"
     }
   }
 }
