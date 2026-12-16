@@ -4564,6 +4564,17 @@
       "updated_at": "2026-12-16T08:15:46Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhAJsPcm1W5",
       "story": "https://www.instagram.com/stories/hello.the.zero/4053282411101670053"
+    },
+    "google-lyria-4-flow-music-edicao-portugues": {
+      "article_url": "https://www.thezero.com.br/noticia/google-lyria-4-flow-music-edicao-portugues",
+      "pr": 922,
+      "commit": "93ff985bca74f940895495af4fe34609c456c8d7",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-lyria-4-flow-music-edicao-portugues.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-lyria-4-flow-music-edicao-portugues.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-lyria-4-flow-music-edicao-portugues-story.jpg",
+      "ig": "https://www.instagram.com/p/DhAVLA_G1RW/",
+      "slug": "google-lyria-4-flow-music-edicao-portugues",
+      "updated_at": "2026-12-16T09:55:49Z"
     }
   }
 }
