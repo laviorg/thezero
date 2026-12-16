@@ -1,10 +1,11 @@
 ---
 title: "Emular no Steam Deck: a expectativa real, sem drama"
-excerpt: "PS2, GameCube, Wii e PSP cabem no Deck. Switch pesado e PS3 não são promessa. O ROM tem de ser o seu jogo, não um arquivo achado na busca."
+excerpt: "Veja como conferir se um jogo antigo roda no Steam Deck, o que afeta desempenho e o que a compra do portátil não inclui."
 category: computadores
 subcategory: pcs-portateis
 format: guia
 date: "2026-08-31T09:20:00-03:00"
+updated: "2026-12-16T17:02:00-03:00"
 kicker: "Emulação · Deck"
 author: "nicholas"
 cover: "/images/posts/emular-no-steam-deck-expectativa-real/cover.webp"
@@ -14,64 +15,52 @@ cover_locked: true
 cover_source: real
 ---
 
-Dá para emular no Steam Deck o que cabe num PC modesto: PlayStation 2, GameCube, Wii, PSP, Nintendo DS e a maior parte do que é mais antigo. Switch pesado e PlayStation 3 são loteria. Trate como extra, não como o motivo de comprar o aparelho.
+O **Steam Deck é um bom ponto de partida para emular jogos antigos que você já pode usar**, mas a unidade de comparação é o jogo, não o nome do console. Um título de PlayStation 2 pode rodar bem e outro exigir configurações diferentes. Em plataformas mais exigentes, como o PlayStation 3, vale mais procurar resultados recentes para os jogos da sua lista do que comprar o portátil com a expectativa de substituir o aparelho original.
 
-Emulação aqui é rodar, num programa, o jogo de um console que você tem. O Deck não vem com esses jogos. Baixar ROM de site é pirataria. Esta página não ensina isso. Se o cartucho ou o disco não é seu, o teste acaba antes do fps.
+A Valve apresenta o Deck como um computador portátil para jogos de PC. Na [ficha do Deck OLED](https://www.steamdeck.com/pt-br/tech/oled/), a tela interna tem resolução de 1280 por 800 pixels e taxa de até 90 Hz. Essa taxa é uma capacidade da tela, não uma promessa de 90 quadros por segundo no jogo original ou no emulador. E o selo [Verificado para Steam Deck](https://www.steamdeck.com/pt-br/verified) é do programa da Valve para jogos da Steam; ele não certifica um jogo rodando em um emulador separado.
 
-<Verdict overrated="Deck como ‘todos os consoles numa caixa’" underrated="a geração que já roda liso, com o jogo que você possui" />
+## Como descobrir o que roda de verdade
 
-## O que roda e o que tropeça
+| O que você pretende jogar | Por onde começar |
+| --- | --- |
+| PlayStation 2 | Procure o título na lista do PCSX2 e confira a versão do jogo anotada no relato. |
+| GameCube e Wii | Consulte a documentação do Dolphin e procure testes do jogo, não só do console. Veja se há controle de movimento. |
+| PlayStation 3 | Leia os requisitos do RPCS3 e procure um teste recente do mesmo jogo no Steam Deck. Se não houver, trate o desempenho como desconhecido. |
 
-A APU do Deck é a mesma conversa do [OLED](/noticia/steam-deck-oled-ainda-vale-a-pena-2026): quatro núcleos Zen 2 e gráfico RDNA 2, desenhados para jogo de PC em 800p, não para reconstruir um console moderno inteiro.
+A [lista do PCSX2](https://pcsx2.net/compat/) é um ponto de partida, não um teste no Deck. Ela informa a compatibilidade no emulador e organiza resultados por jogo. Se um título abre, isso ainda não diz como se comporta nos trechos mais pesados ou com o aparelho na bateria. Para GameCube e Wii, a [documentação do Dolphin](https://dolphin-emu.org/docs/faq/) também trata o desempenho como algo que depende do jogo e da configuração. Em Wii, ver a imagem rodando bem não resolve sozinho a questão do controle: pense em como fará os movimentos que aquele título exige.
 
-Na prática, com o emulador certo e um ajuste curto:
+Para PlayStation 3, o [guia do RPCS3](https://www.rpcs3.net/quickstart) separa requisitos de processador, vídeo e software do sistema. Não tire da lista de compatibilidade a conclusão de que qualquer máquina capaz de abrir o emulador executa todo o catálogo. Se você procura um título específico de PS3 e não encontra evidência para o modelo de Deck que quer comprar, compare outra forma de jogar antes de gastar.
 
-- até PlayStation 2, GameCube e Wii, a expectativa é jogar de verdade, em tela cheia, com folga na maior parte do catálogo;
-- PSP, DS e gerações de 16 bits são confortáveis;
-- Wii U varia conforme o jogo;
-- Switch leve e médio às vezes chega em velocidade jogável; exclusivo pesado, com efeito e mundo aberto, cai o fps e não há patch milagroso;
-- PlayStation 3 existe como emulador de PC e continua irregular. Não compre o Deck para um exclusivo de PS3.
+## Um jeito de testar sem passar a noite ajustando
 
-“Roda” não significa 60 fps estáveis com upscale 4K. Significa jogável na tela do aparelho. Upscale além da resolução nativa gasta desempenho que você não tem de sobra.
+Comece com a versão do jogo que pretende usar e a resolução original no emulador. Jogue uma parte com ação, diálogo e mudança de cenário. Repare em cortes de áudio, lentidão e comandos que deixam de responder, em vez de olhar só para o contador de quadros no menu. Se o jogo se mantém estável, experimente subir a resolução ou ativar um filtro de cada vez. Se piorar, você sabe o que desfazer. Um vídeo em 4K gravado em outro computador não diz quanto desempenho sobra na tela de 800p do Deck.
 
-## Como organizar sem transformar em projeto
+Quando o jogo exige um ajuste, aplique-o só àquele título se o emulador oferecer perfis. Uma mudança que melhora som ou imagem num jogo pode atrapalhar outro. A [documentação do EmuDeck](https://manual.emudeck.com/faq/) orienta como organizar configurações por jogo em vários emuladores e indica que alguns precisam de arquivos de BIOS ou firmware. Isso é uma diferença importante entre arrumar atalhos e ter o software necessário para rodar o título. A ferramenta não fornece uma licença para jogos de terceiros.
 
-No modo desktop do SteamOS dá para instalar emulador pela Discover ou por um instalador que a comunidade mantém, como o EmuDeck, que arruma pastas e atalhos. Isso é organização. Não é licença.
+Teste também onde você vai jogar. Na TV, confira se a interface fica legível do sofá e se o controle externo mapeia os botões esperados. No portátil, veja se os comandos de que precisa estão ao alcance sem mudar a pegada. Antes de confiar na suspensão, salve dentro do jogo, suspenda e volte uma vez. Guarde cópia dos seus salvamentos se forem importantes: o fato de um emulador abrir pela biblioteca Steam não garante que ele use a mesma sincronização de um jogo comprado na loja.
 
-BIOS e firmware de console também são software do fabricante. Dump a partir do aparelho que você tem é o caminho que a lei reconhece melhor do que “arquivo de fórum”. Se você não tem o console, você não tem essa peça.
+Há ainda uma diferença entre compatibilidade do jogo e praticidade para manter a biblioteca. Quem tem pouco espaço pode instalar um ou dois títulos, configurar o que precisa e medir quanto sobra antes de comprar outro cartão. Separe arquivos de jogo de salvamentos para conseguir copiar o progresso sem mover uma biblioteca inteira. Se você tem mais de uma versão do mesmo título, mantenha anotado qual delas usou na configuração. Isso ajuda a repetir o teste depois de uma atualização e a descobrir se o resultado mudou por causa do software ou do arquivo selecionado.
 
-Salve o progresso no cartão ou no SSD interno, e faça cópia. Cartão microSD barato corrompe save. O critério do cartão está em [acessórios do Deck](/noticia/acessorios-steam-deck-dock-case-sd).
+Não mude vários ajustes de energia para imitar um vídeo. Anote como o jogo se comportou com o aparelho na tomada e depois na bateria, no mesmo trecho e com o mesmo perfil. Se você quer jogar em uma viagem, autonomia e controles confortáveis importam mais do que um resultado alto num teste curto. A comparação justa é com o trecho que pretende jogar, nas condições que vai usar.
 
-Controle: os botões do Deck mapeiam bem. Gyro ajuda em jogo de mira que o console original resolvia com sensor. Não espere o gatilho adaptativo do DualSense. Isso é outro hardware.
+## O custo no Brasil e o que a compra não inclui
 
-## O que não fazer
+Na consulta de **16 de dezembro de 2026**, um anúncio do Steam Deck OLED de **1 TB** no [marketplace do KaBuM!](https://www.kabum.com.br/produto/1072152/console-portatil-valve-steam-deck-oled-1tb-16gb-ram-7-4-90hz-wi-fi-6-preto-gamer), vendido e entregue pela Truex Informática e Hardware, mostrava **R$ 19.545,41 à vista no Pix**. Era o preço de um vendedor, não uma indicação de valor justo ou preço médio. O [anúncio de 512 GB no mesmo marketplace](https://www.kabum.com.br/produto/577296/console-portatil-valve-steam-deck-oled-512-gb), da Viia Solutions, estava esgotado. Compare a mesma capacidade, o vendedor, a nota fiscal e o atendimento antes de pagar. A compra do portátil não inclui autorização para baixar jogos ou firmware de páginas de terceiros.
 
-Não encha o SSD de ROM que você não vai abrir. 512 GB acabam entre jogo da Steam e biblioteca antiga. Não persiga shader no primeiro frame e chame de defeito: emulador compila e depois flui. Não use o Deck só para isso se o que você quer é o jogo novo de PC. Emulação é sobremesa. A refeição continua sendo a biblioteca Steam, com o Proton.
-
-Se o aparelho é Windows — Ally, Legion, Zeenix — a emulação também existe, com mais atrito de sistema. O Deck só é mais cômodo porque o modo jogo já está no botão.
-
-## No Brasil
-
-O Brasil tem uma cultura forte de console antigo: PlayStation 2, Mega Drive e Master System ficaram anos nas lojas, muitos pela TecToy. Isso significa que muita gente tem o disco ou o cartucho na gaveta, e é esse acervo que a emulação legal atende. Fazer a cópia do jogo que você possui exige o equipamento certo e paciência, mas é o caminho que respeita a Lei de Software (Lei 9.609/1998) e os direitos autorais dos jogos.
-
-Outro ponto: parte desses clássicos voltou em lojas oficiais, coletâneas e assinaturas, cobrados em reais. Antes de montar a pasta de emulador, veja se o jogo que você quer existe à venda na Steam ou em outra loja. Às vezes custa pouco e roda sem configuração.
+Se já tem a mídia original, não trate a posse como autorização geral para baixar, compartilhar ou redistribuir arquivos. A [Lei de Software brasileira](https://www.planalto.gov.br/ccivil_03/leis/l9609.htm), no art. 6º, I, traz uma exceção específica para um exemplar de cópia legitimamente adquirida com finalidade de salvaguarda ou armazenamento eletrônico. Isso é mais restrito que dizer que “qualquer ROM do jogo que eu tenho está liberada”. Antes de investir tempo em configuração, procure uma edição oficial, coletânea ou relançamento do jogo que quer revisitar. Não é sempre o mesmo produto, mas pode atender ao que você procura sem exigir configuração.
 
 ## Nossa leitura
 
-Emulação é um dos melhores argumentos do Deck e um dos mais mal vendidos. Vídeos de "todos os consoles num só aparelho" ignoram a parte jurídica e escolhem o jogo que roda bem. A realidade é mais estreita e ainda assim boa: as gerações antigas funcionam muito bem, com o conforto de suspender e voltar.
+Para quem já quer jogar a biblioteca Steam fora da mesa, a emulação pode dar um segundo uso ao Deck. Comece com poucos títulos e cheque o que realmente funciona para você. Isso pesa mais que instalar dezenas de emuladores por precaução. O [guia de compra do Steam Deck OLED](https://www.thezero.com.br/noticia/steam-deck-oled-ainda-vale-a-pena-2026) ajuda a pôr preço, tela e uso fora de casa na mesma decisão.
 
-Quem compra esperando console moderno emulado sai frustrado. Quem compra para jogar a Steam e, de bônus, revisitar o acervo antigo que possui, sai satisfeito.
+Se a compra depende de um único jogo, exija uma resposta sobre ele: compatibilidade, áudio, controle e trechos mais pesados, de preferência em uma versão recente do emulador. Se ninguém verificou esse conjunto no aparelho, conte a emulação como uma possibilidade, não como a função que paga a compra.
 
-## Veredito
+## Fontes
 
-Compre a ideia de emular no Deck para a geração que cabe: até PS2 e GameCube, com o seu jogo. Não compre o Deck como substituto de Switch ou de PS3. Se esse for o plano, o plano está errado e o cartão vai sentir.
-
-<Rule>
-Emule o que você possui. A geração que cabe no Deck é a antiga. A moderna é exceção, não catálogo.
-</Rule>
-
-Fontes: [EmuDeck, documentação do projeto](https://www.emudeck.com/) · [Valve, Verificado para Steam Deck](https://www.steamdeck.com/pt-br/verified) · [Lei 9.609/1998 (Lei de Software), Planalto](http://www.planalto.gov.br/ccivil_03/leis/l9609.htm)
-
-[PCs portáteis](/computadores/pcs-portateis) · [Reviews](/reviews)
-
-The Zero.
+- [Valve, especificações do Steam Deck OLED](https://www.steamdeck.com/pt-br/tech/oled/)
+- [Valve, programa Verificado para Steam Deck](https://www.steamdeck.com/pt-br/verified)
+- [PCSX2, catálogo de compatibilidade](https://pcsx2.net/compat/)
+- [Dolphin, perguntas frequentes](https://dolphin-emu.org/docs/faq/)
+- [RPCS3, requisitos e guia inicial](https://www.rpcs3.net/quickstart)
+- [EmuDeck, perguntas frequentes](https://manual.emudeck.com/faq/)
+- [Planalto, Lei 9.609/1998](https://www.planalto.gov.br/ccivil_03/leis/l9609.htm)
