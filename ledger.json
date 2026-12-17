@@ -4660,6 +4660,17 @@
       "updated_at": "2026-12-17T11:18:09Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhDDWfeG5V3",
       "story": "https://www.instagram.com/stories/hello.the.zero/4054098949590321857"
+    },
+    "gemini-live-1-duplex-voz-video-app-studio": {
+      "article_url": "https://www.thezero.com.br/noticia/gemini-live-1-duplex-voz-video-app-studio",
+      "pr": 934,
+      "commit": "6f449db66920a5cad07a496724365b5b0c8f0e24",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-live-1-duplex-voz-video-app-studio.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-live-1-duplex-voz-video-app-studio.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-live-1-duplex-voz-video-app-studio-story.jpg",
+      "ig": "https://www.instagram.com/p/DhDQf_kD99-/",
+      "slug": "gemini-live-1-duplex-voz-video-app-studio",
+      "updated_at": "2026-12-17T13:12:45Z"
     }
   }
 }
