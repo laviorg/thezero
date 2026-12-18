@@ -4678,6 +4678,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DhDQhZvlkE6",
       "story": "https://www.instagram.com/stories/hello.the.zero/4054156872700732778",
       "reel": "https://www.instagram.com/reel/DhD8JgPhLBs/"
+    },
+    "quasimorph-xbox-play-anywhere-preco-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/quasimorph-xbox-play-anywhere-preco-brasil",
+      "pr": 941,
+      "commit": "9e268bc59aa849bbe49cc58427cf51b952419518",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/quasimorph-xbox-play-anywhere-preco-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/quasimorph-xbox-play-anywhere-preco-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/quasimorph-xbox-play-anywhere-preco-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhE_rSLGAPB/",
+      "slug": "quasimorph-xbox-play-anywhere-preco-brasil",
+      "updated_at": "2026-12-18T05:24:14Z"
     }
   }
 }
