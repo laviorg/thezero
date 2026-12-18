@@ -4730,6 +4730,17 @@
       "updated_at": "2026-12-18T11:11:55Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhFncCPkUAM",
       "story": "https://www.instagram.com/stories/hello.the.zero/4054820622391986060"
+    },
+    "gemma-4-litert-neural-engine-mac-teste-google": {
+      "article_url": "https://www.thezero.com.br/noticia/gemma-4-litert-neural-engine-mac-teste-google",
+      "pr": 945,
+      "commit": "5fe620665e8e05d028417ba32908d7377cf2c1cc",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemma-4-litert-neural-engine-mac-teste-google.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemma-4-litert-neural-engine-mac-teste-google.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemma-4-litert-neural-engine-mac-teste-google-story.jpg",
+      "ig": "https://www.instagram.com/p/DhF2E0XoFDz/",
+      "slug": "gemma-4-litert-neural-engine-mac-teste-google",
+      "updated_at": "2026-12-18T13:19:34Z"
     }
   }
 }
