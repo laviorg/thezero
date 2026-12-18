@@ -1,0 +1,53 @@
+---
+title: "Gemma 4 usa Neural Engine no Mac e termina resumo mais depressa em teste"
+seoTitle: "Gemma 4 no Neural Engine: o teste do Google no Mac"
+seoDescription: "O LiteRT ganhou aceleração no Mac, em GPUs NVIDIA e em chips Intel. Veja onde o Neural Engine venceu a GPU no teste com Gemma 4 e onde ficou atrás."
+excerpt: "O Gemma 4 terminou um resumo em 5,95 s no Neural Engine do M4 Pro, contra 9,06 s na GPU. No mesmo teste, a GPU gerou mais tokens por segundo."
+category: "ia"
+subcategory: "modelos"
+kicker: "Google · IA local"
+coverAlt: "Tabela oficial do Google comparando tempos, velocidades e energia do Gemma 4 E2B na GPU e no Neural Engine do Mac"
+coverCredit: "Google Developers / Divulgação"
+coverSource: "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+date: "2026-12-18T09:50:00-03:00"
+updated: "2026-12-18T09:50:00-03:00"
+author: "nicholas"
+cover: "/images/posts/gemma-4-litert-neural-engine-mac-teste-google/cover.jpg"
+cover_source: "real"
+format: "noticia"
+featured: false
+---
+
+O Google anunciou em **17 de dezembro** novos aceleradores para rodar o **Gemma 4** no próprio computador com o LiteRT. O que muda no Mac é que aplicativos podem usar o **Neural Engine**, unidade dedicada a cálculos de IA, em vez de depender da GPU para todo o processamento. Numa medição interna do Google, um **MacBook Pro com M4 Pro** terminou um resumo de texto em **5,95 segundos** no Neural Engine. O mesmo trabalho levou **9,06 segundos** com o backend padrão do LiteRT para a GPU. A GPU, porém, escreveu os tokens da resposta mais depressa na fase de geração.
+
+O [anúncio técnico do Google](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) também apresenta aceleração para placas NVIDIA RTX e para a NPU de processadores Intel Core Ultra Series 3. A [AppleInsider](https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration) confirmou os detalhes do teste no Mac e a vantagem da GPU em uma parte do trabalho. Trata-se de uma mudança na camada que roda o modelo dentro dos aplicativos. Ela não transforma todo Mac num produto novo nem faz o Gemini da web passar a funcionar sem internet.
+
+## O teste no M4 Pro foi sobre ler muito e responder pouco
+
+O experimento usou o **Gemma 4 E2B** numa versão quantizada em quatro bits, com **48 GB de memória unificada** e **macOS 27.2.1**. O Google entregou ao modelo um documento de cerca de 24 páginas, com **16 mil tokens**, e pediu um resumo de **128 tokens**. Tokens são pedaços de texto processados pelo modelo. Eles não equivalem necessariamente a palavras, e dois textos da mesma extensão em páginas podem resultar em quantidades diferentes de tokens. Os 48 GB e a versão do macOS descrevem a máquina usada, não uma lista de requisitos mínimos para toda implementação.
+
+No resultado publicado, o Neural Engine começou a devolver texto em **3,10 segundos** e a GPU em **7,42 segundos**. Quando chegou a hora de produzir novos tokens, a ordem se inverteu: o Neural Engine atingiu **45,0 tokens por segundo** ante **77,8** na GPU. O resumo era curto, então o tempo poupado na leitura da entrada pesou mais no cronômetro final que a vantagem da GPU ao escrever. O ganho pode mudar quando o aplicativo recebe pouco texto e produz uma resposta longa. A tabela não mede essa outra tarefa e não permite prometer um vencedor para ela.
+
+Há uma diferença também na energia medida para aquele resumo: **22,6 joules** no Neural Engine contra **300,3 joules** na GPU, na medição do sistema em chip. É a origem da diferença de aproximadamente 13,2 vezes citada pelo Google. Não é uma medição de horas extras de bateria. Tela, rede, outros aplicativos e etapas antes e depois do resumo ficam fora de uma promessa desse tipo. O número faz sentido como comparação entre aquelas duas execuções do LiteRT, não como estimativa para todo o consumo de um MacBook durante o dia.
+
+## O que muda para um aplicativo local
+
+O **LiteRT** é o software que executa os cálculos do modelo. O **Core AI** da Apple é a rota usada pelo LiteRT para colocar o trabalho no Neural Engine. Segundo o Google, na primeira carga a camada prepara e guarda uma versão adaptada ao chip e ao sistema do usuário. Isso ajuda o desenvolvedor a distribuir um modelo portátil, sem publicar manualmente uma versão para cada máquina. Não quer dizer que instalar a atualização do macOS faça todo app existente usar a NPU. O aplicativo precisa incorporar a rota e fornecer um modelo que funcione com ela.
+
+O Google aponta como demonstração o **Foresight**, um app experimental de acompanhamento de reuniões, e oferece documentação para integrar o backend. Para quem usa um app pronto, vale procurar nas notas da versão se ele suporta Gemma no aparelho e se usa mesmo o Core AI. Para quem desenvolve, vale comparar a primeira abertura com as rodadas seguintes, medir a espera antes da primeira palavra e separar esse valor da duração total. Uma ferramenta de reuniões e um gerador de textos longos podem ter pontos lentos diferentes, mesmo que ambos rodem o mesmo modelo.
+
+Rodar a inferência no computador pode dispensar uma chamada a um servidor durante aquela tarefa. Isso não garante que qualquer app que diga usar IA local fique sempre desconectado. Download do modelo, sincronização de arquivos, telemetria ou serviços opcionais são coisas diferentes da execução da inferência. Se a escolha envolve documentos sensíveis, confirme o comportamento do aplicativo e as permissões de rede em vez de deduzir privacidade só pelo nome do processador.
+
+## NVIDIA e Intel são casos diferentes
+
+No anúncio, o Google também detalha o **TensorRT RTX** para GPUs NVIDIA em Windows e Linux. A edição **Gemma 4 26B-A4B** foi testada numa GeForce RTX 5080 com entradas longas. Já a rota da Intel usa o **OpenVINO** para rodar o **Gemma 4 12B** na NPU de processadores Core Ultra Series 3. Não é uma disputa entre três marcas pelo mesmo teste: modelos, tarefas, máquinas e bases de comparação variam. O [registro do LiteRT 2.5.0 no GitHub](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.5.0) é um ponto de partida para verificar a versão da ferramenta, mas não substitui a ficha da plataforma em que o aplicativo será distribuído.
+
+Os dados de cada plataforma podem ajudar a decidir por onde começar um teste. Se o trabalho envolve ler páginas de código ou um documento extenso, anote quanto tempo passa antes de aparecer a primeira resposta. Se o trabalho gera muitas linhas de uma vez, anote também quanto tempo demora para entregar a saída completa. Compare com a mesma entrada e o mesmo tamanho de saída, em vez de escolher o número mais alto entre as tabelas do anúncio.
+
+Para quem compra computador no Brasil, o anúncio não é motivo para trocar de máquina sem olhar para o software que quer usar. Confira primeiro o modelo de IA, o chip compatível, a versão do sistema e a memória que o app pede. Se parte da decisão é manter o notebook por vários anos, o [guia do The Zero sobre RAM soldada e possibilidade de upgrade](https://www.thezero.com.br/noticia/ram-soldada-notebook-arrependimento) mostra o que verificar na configuração exata em vez de confiar no nome comercial. Neste caso, o teste indica onde compensa experimentar a NPU: ler entradas longas e produzir respostas curtas. Para outras tarefas, a comparação útil é medir o seu próprio fluxo no hardware disponível.
+
+## Fontes
+
+- [Google Developers Blog, anúncio e testes de aceleração Gemma 4 no LiteRT](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
+- [AppleInsider, cobertura da execução no Apple Neural Engine](https://appleinsider.com/articles/26/12/17/faster-more-efficient-local-ai-models-for-mac-built-by-apple-google-collaboration)
+- [Google AI Edge, registro do LiteRT 2.5.0](https://github.com/google-ai-edge/LiteRT/releases/tag/v2.5.0)
