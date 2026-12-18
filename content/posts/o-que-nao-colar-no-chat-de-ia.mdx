@@ -5,70 +5,52 @@ category: ia
 subcategory: seguranca
 format: guia
 date: "2026-09-11T11:55:00-03:00"
+updated: "2026-12-18T10:29:00-03:00"
 kicker: "IA · privacidade"
 author: "nicholas"
 cover: "/covers/reviews/o-que-nao-colar-no-chat-de-ia.webp"
 coverAlt: "Cartaz editorial do The Zero em azul-marinho, com a marca da casa e faixa azul de Segurança, para o guia sobre O que não colar no chat de IA."
 ---
 
-Não cole no chat de IA nada que você não mandaria num e-mail para um desconhecido. Senha, documento de identidade, dado de cliente, chave técnica e prontuário ficam de fora. O modelo responde melhor com contexto — e esse contexto não precisa ser a sua vida inteira nem a do seu cliente.
+Não cole em um chat de IA senhas, documentos pessoais, prontuários, contratos de cliente, planilhas de funcionários nem chaves de acesso. Se o objetivo é melhorar um e-mail, mande o texto sem a assinatura e sem o histórico. Se é entender um trecho de contrato, escreva um exemplo sem nomes, valores específicos e detalhes que identifiquem o negócio. Se o documento original é indispensável, use o serviço autorizado para aquele tipo de informação ou faça a tarefa sem enviar o arquivo.
 
-O chat guarda histórico na conta. Essa conta sincroniza no celular. Print vaza. Política de treinamento muda. Trate a caixa de texto como lugar público com login.
+A pergunta útil vem antes da escolha do aplicativo: **que informação o chat precisa receber para responder?** Na maioria das tarefas de redação, organização e estudo, a resposta é um pequeno trecho, não a cópia do documento inteiro. Mandar menos também facilita conferir se o resultado ficou certo. O modelo pode usar uma informação só porque ela estava no texto, mesmo quando ela não deveria aparecer no resultado.
 
-<Verdict overrated="colar o contrato inteiro para ‘resumir rápido’" underrated="resumir você mesmo e colar só o trecho burro" />
+## O que deve ficar fora
 
-## A lista curta
+**Credenciais.** Senhas, códigos de autenticação, frases de recuperação, chaves de API, tokens, cookies de sessão e arquivos de configuração com segredos podem permitir acesso a uma conta ou sistema. Não mande um segredo para pedir que o chat diga se parece válido. Para explicar um erro, use valores inventados e mande só a parte da mensagem que não contém credenciais. Senhas ficam em um [gerenciador de senhas](/noticia/gerenciador-de-senhas-gratis-vs-pago), não em uma conversa.
 
-Não cole:
+**Documentos e dados de terceiros.** CPF, RG, holerite, endereço, relatório escolar e foto de documento não são necessários para melhorar uma frase ou organizar uma lista de tarefas. Cuidado também com a soma de informações que parecem inofensivas. Cargo, cidade, data do atendimento e um evento incomum podem apontar para uma pessoa mesmo sem mostrar o nome. Esse risco é maior em equipes pequenas e grupos restritos.
 
-- Senha, código de SMS, frase de recuperação, seed de carteira, chave PIX com nome completo e banco.
-- CPF, RG, CNH, cartão do SUS, foto de documento, holerite, declaração de imposto.
-- Prontuário, exame, laudo com nome, conversa de paciente ou aluno.
-- Contrato com cláusula de sigilo, proposta com preço de cliente, base de CRM, planilha de funcionários.
-- Chave de API, arquivo `.env`, token, cookie de sessão, dump de banco.
-- Código de repositório privado que o empregador não autorizou sair da empresa.
-- Foto de criança, endereço e rotina de quem não pediu para estar num modelo.
+**Arquivos de trabalho.** Contrato, proposta, conversa com cliente, planilha de vendas, código privado e apresentação não publicada podem estar sujeitos a sigilo mesmo que não contenham CPF. Ser capaz de abrir o arquivo no trabalho não significa ter autorização para enviá-lo a um serviço de fora. Se a empresa aprovou uma ferramenta, confira qual conta, qual tipo de arquivo e para qual finalidade. Não extrapole a aprovação de uma conta de trabalho para a sua conta pessoal.
 
-Se a tarefa precisa desse material, anonimize antes. Troque o nome por “cliente A”. Apague o número. Mande o parágrafo problemático, não as quarenta páginas. Pergunte ao jurídico da empresa se a ferramenta está aprovada. Na dúvida, a ferramenta não está.
+## Reduza o material antes de enviar
 
-## O que pode
+Troque detalhes reais por exemplos montados por você. Em vez de mandar uma planilha de funcionários para pedir uma fórmula, monte três linhas falsas com as mesmas colunas. Se a dúvida é sobre uma multa contratual, descreva o tipo de multa e inclua só o trecho que a estabelece, com valores fictícios se os números reais não forem necessários. O [guia de contexto para IA](/noticia/contexto-maior-que-prompt) mostra por que explicar a tarefa ajuda mais que copiar material sem dizer o que precisa sair dele.
 
-Texto seu, já público. Rascunho sem dado de terceiro. Código de exercício. Trecho de documentação aberta. E-mail que você está escrevendo, sem o anexo do cliente. Pergunta genérica de como o imposto funciona — e você confere na fonte oficial, porque o chat erra prazo.
+Trocar um nome por "Cliente A" não garante anonimização. Leia o que ficou: endereço, número de pedido, profissão rara, datas precisas, nome na assinatura ou link que leva ao documento. Com anexos, olhe também nome do arquivo, comentários, propriedades e abas que não aparecem na primeira tela. Se você não sabe o que um PDF, foto ou planilha carrega, copie apenas o trecho limpo para um arquivo novo. Não presuma que esconder visualmente uma coluna ou cobrir uma linha com um retângulo remove a informação do arquivo.
 
-Contexto ajuda. O ponto de [contexto maior que o prompt](/noticia/contexto-maior-que-prompt) é dar o material da tarefa, não esvaziar a gaveta. Dado pessoal não é contexto. É incidente.
+Antes de copiar a resposta para um e-mail ou documento, confira se ela reintroduziu detalhes, inventou informações ou fez um julgamento sobre alguém que você não pediu. A resposta vira outro registro quando é colada em um lugar que mais gente pode ver. Por isso, cuidar só do momento do envio ao chat deixa a última etapa sem revisão.
 
-Senha mora no [cofre](/noticia/gerenciador-de-senhas-gratis-vs-pago), não no histórico do Gemini. O [rastreador de localização](/noticia/google-multa-403-milhoes-localizacao) já mostrou que dado “inofensivo” vira processo. Chat não é mais leve que mapa.
+## Histórico, treinamento e retenção são coisas diferentes
 
-## Antes de apertar enter
+O [controle de dados do ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt) explica como ajustar se novas conversas podem ser usadas para melhorar modelos. O [modo temporário do ChatGPT](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt) não usa o conteúdo para esse fim enquanto a conversa permanece temporária. A OpenAI diz que pode guardar uma cópia por até 30 dias para segurança e que dados enviados a terceiros por ações de um GPT seguem a política de quem os recebe. Salvar a conversa muda as regras aplicáveis.
 
-Leia de novo o que está na caixa. Tem número de documento? Tem nome de quem não é você? Tem segredo de produção? Apague. Use a conta da empresa se ela ofereceu uma, com contrato, em vez da conta grátis pessoal. Saia do navegador do computador compartilhado.
+No [Centro de Privacidade dos Apps do Gemini](https://support.google.com/gemini/answer/13594961?hl=en), o Google informa que conversas temporárias não são usadas para treinar seus modelos. A página consultada diz que conversas temporárias e conversas com o histórico desativado ficam vinculadas à conta por cerca de dois meses para as finalidades descritas no aviso. É um exemplo de por que não se deve transportar o prazo de um app para outro. Consulte o aviso da conta e do recurso que está usando; não use o modo temporário para transformar material restrito em material liberado.
 
-Histórico antigo também conta. Apague conversas que já nasceram erradas. Não salve o export do chat na mesma pasta do contrato.
+## Se você já enviou algo que não devia
 
-Ferramenta com “não treinar com meus dados” é melhor que o padrão, e não é autorização para colar prontuário. O botão reduz um uso. Não cria sigilo profissional.
+Se foi uma credencial, trate-a como exposta. Revogue o token ou troque a senha no serviço original e siga o processo de segurança da organização. Apagar a conversa não invalida uma chave que ainda dá acesso. Informe a equipe responsável se a credencial é do trabalho ou se não sabe qual acesso ela permite. Não encaminhe a conversa com o segredo para explicar o que aconteceu; identifique o sistema, o tipo de informação e o momento aproximado pelo canal aprovado.
 
-## No Brasil
+Se foram dados de clientes, alunos ou pacientes, não tente decidir sozinho que apagar basta. Procure a pessoa responsável por segurança ou privacidade da organização. A [Lei Geral de Proteção de Dados](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) trata dados de saúde como sensíveis e estabelece, entre outros princípios, que o tratamento deve se limitar ao necessário para a finalidade. A avaliação de incidente e de medidas aplicáveis cabe a quem é responsável pelo tratamento. Não copie o material mais uma vez para pedir uma opinião ao próprio chat.
 
-A Lei Geral de Proteção de Dados (LGPD) trata CPF, endereço, dado de saúde e dado de criança como informação protegida, e saúde entra na categoria de dado sensível. Se você trabalha com cliente, paciente ou aluno, colar esse material numa conta pessoal de chat é tratamento de dado de terceiro sem base clara. A responsabilidade não é da ferramenta. É de quem colou e da empresa que deixou.
+Uma conta protegida com autenticação em dois fatores também não muda a autorização para enviar arquivos. Ela protege o acesso à conta; não muda o que o serviço recebeu.
 
-A Autoridade Nacional de Proteção de Dados (ANPD) é o órgão que fiscaliza isso e publica orientação para empresa e cidadão. Para o profissional autônomo — contador, psicólogo, advogado, corretor — a regra prática é a mesma do papel: o que não sai da pasta do cliente não entra no chat. Golpe também conta. Print de conversa com número de documento circula em grupo, e golpe com dado vazado é rotina no país.
+Se nada disso é necessário para a tarefa, comece com três linhas fictícias. Se você consegue obter uma resposta útil com elas, não há razão para trocar o exemplo pelos dados reais. Se não consegue, pare antes do envio e confira se existe um ambiente aprovado para o arquivo e para a finalidade. É mais fácil fazer esse teste antes do que administrar a cópia depois.
 
-## Nossa leitura
+## Fontes
 
-O debate sobre privacidade em IA fica preso à pergunta "a empresa treina com meus dados?". Ela importa, mas é a menor parte. O risco maior é mais banal: histórico guardado, conta sem segundo fator, celular desbloqueado, print. Nenhuma configuração de treino protege disso.
-
-A boa notícia é que quase toda tarefa útil funciona com texto anonimizado. Resumir um contrato, reescrever um e-mail ou entender uma cláusula não exige o nome de ninguém. O hábito de apagar o identificador antes de colar custa dez segundos e resolve a maioria dos casos.
-
-## Veredito
-
-Cola rascunho seu e trecho anonimizado. Não cola segredo, documento, chave e dado de terceiro. Se a empresa não assinou a ferramenta, a ferramenta não vê o arquivo da empresa.
-
-<Rule>
-Se você não colocaria isso num grupo de desconhecidos, não coloque no chat.
-</Rule>
-
-Fontes: [ANPD, Autoridade Nacional de Proteção de Dados](https://www.gov.br/anpd/pt-br) · [Lei 13.709/2018 (LGPD), Planalto](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) · [CERT.br, Cartilha de Segurança para Internet](https://cartilha.cert.br/)
-
-Mais em [Segurança](/ia/seguranca) e [Reviews](/reviews).
-
-The Zero.
+- [Planalto, Lei 13.709/2018, artigos 5º e 6º](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+- [OpenAI, controles de dados no ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt)
+- [OpenAI, histórico, retenção e uso de chats temporários](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt)
+- [Google, Centro de Privacidade dos Apps do Gemini](https://support.google.com/gemini/answer/13594961?hl=en)
