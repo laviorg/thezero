@@ -1,64 +1,59 @@
 ---
 title: "Fonte para RTX 4060 e 4070: quantos watts bastam"
-excerpt: "A RTX 4060 vive bem com fonte boa de 550 W. A RTX 4070 pede 650 W de verdade. O número da etiqueta importa menos que o trilho de 12 V e a marca que troca a peça se ela falhar."
+excerpt: "Veja a referência de 550 W para a RTX 4060 e 650 W para RTX 4070 e 4070 Super, e o que conferir nos cabos e na ficha da fonte."
 category: computadores
 subcategory: componentes
 format: guia
 date: "2026-09-17T15:55:00-03:00"
+updated: "2026-12-19T10:37:00-03:00"
 kicker: "Fonte · GPU"
 author: "nicholas"
 cover: "/covers/reviews/fonte-rtx-4060-e-4070-quantos-watts.webp"
 coverAlt: "Cartaz editorial do The Zero em azul-marinho, com a marca da casa e faixa verde de Componentes, para o guia sobre Fonte para RTX 4060 e 4070."
 ---
 
-Para uma RTX 4060, uma fonte boa de 550 W basta, e 650 W sobra com conforto. Para uma RTX 4070 ou 4070 Super, use 650 W de uma marca que publica o que o trilho de 12 V entrega. Watt a mais de fonte desconhecida não substitui isso.
+Para uma **GeForce RTX 4060 de desktop**, a NVIDIA indica **550 W para o sistema inteiro**. Para a **RTX 4070 e a RTX 4070 Super**, a referência é **650 W**. Use esses números como ponto de partida, depois confira o modelo exato da placa, os conectores que a fonte fornece e o consumo do restante do computador. Uma fonte não vira compatível só porque o número impresso na caixa ultrapassa a recomendação. Esta comparação é para placas de desktop, não para notebooks com GPUs de nome parecido.
 
-A Nvidia recomenda, no sistema inteiro, 550 W para a RTX 4060 (placa em torno de 115 W) e 650 W para a RTX 4070 (em torno de 200 W) e para a 4070 Super (em torno de 220 W). Recomendação de sistema já inclui processador, placa-mãe e discos. Não é a potência da GPU sozinha.
+<Verdict overrated="Comprar pelo maior número de watts da caixa" underrated="Conferir a recomendação do modelo exato e os cabos que a fonte entrega" />
 
-<Verdict overrated="fonte de 800 W sem nome porque a conta deu medo" underrated="650 W com trilho de 12 V honesto nas duas classes" />
+## Watts da GPU não são os watts do computador
 
-## A conta sem planilha de terror
+A [ficha da NVIDIA para a RTX 4060](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/) lista **115 W** de potência gráfica total. A [ficha da família RTX 4070](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/) lista **200 W** para a 4070 e **220 W** para a 4070 Super. Os valores de 550 W e 650 W, por sua vez, são para a fonte do computador completo. Nas duas páginas, a NVIDIA informa que usou um Ryzen 9 5900X como base e avisa que a necessidade pode variar com a configuração.
 
-Some de forma grosseira, de propósito: processador de meio de tabela sobe a 100–150 W em carga, a placa de vídeo no número do TGP, o resto do PC fica na casa de 50–80 W. Uma 4060 com Ryzen 5 mora perto de 300 W em uso pesado. Uma 4070 com o mesmo tipo de CPU mora perto de 450 W. A fonte não deve viver no talo. Folga cobre o pico curto, aquele instante em que a placa pede mais do que a média.
+Isso evita duas contas erradas. Você não precisa comprar uma fonte de 650 W e somar mais 200 W por cima por causa da GPU, pois a orientação já é para o conjunto. E uma fonte de 200 W não serve para uma RTX 4070 só porque a especificação da placa cita esse valor. Processador, placa-mãe, discos e ventoinhas também precisam ser alimentados. Não transforme a leitura num teste específico de jogo no tamanho certo da fonte para todos os seus usos.
 
-Pico é o motivo de a fonte ruim falhar com “watts suficientes” na média. A etiqueta soma trilhos de um jeito otimista. O que alimenta a GPU é o trilho de 12 V. Se ele não aguenta a corrente, o resto da conta é decoração. O que exigir de uma 650 W — proteção, garantia, cabo — está em [o que não economizar na fonte](/noticia/fonte-650w-80-plus-o-que-nao-economizar).
+Para quem está trocando só a GPU, a primeira triagem é o modelo da fonte que já está no gabinete. Se ela está em bom estado, atende à recomendação do fabricante da placa e tem o cabeamento necessário, não precisa trocar só para comprar um número maior. Se não dá para identificar o modelo, conferir como os cabos estão distribuídos ou achar a ficha de potência em 12 V, não use o rótulo genérico de um PC montado como prova de compatibilidade. Fonte de maior potência faz sentido quando a sua combinação exige mais, ou quando há um plano concreto de troca de GPU; não é correção para conector ausente.
 
-RTX 5060, na casa de 145 W, cai no mesmo conselho da 4060 com uma folga a mais: 550 W boas ou 650 W sem drama. A comparação das duas placas está em [4060 vs 5060](/noticia/rtx-4060-vs-5060-brasil). RTX 5070, perto de 250 W, trata como 4070: 650 W no mínimo, de preferência uma Gold que você não vai lembrar com raiva.
+## Conte cabos, não só pontas
 
-## Processador quente muda o número
+A NVIDIA indica que versões da RTX 4060 de fabricantes parceiros podem usar um conector PCIe de 6 ou 8 pinos. Algumas RTX 4070 têm um conector PCIe de 8 pinos, mas a documentação das 4070 de referência mostra duas rotas: **dois cabos PCIe de 8 pinos** no adaptador fornecido, ou um cabo PCIe Gen 5 compatível. Não compre pelo nome RTX 4070 sem conferir a ficha da placa específica. Também não confunda o cabo EPS de processador com o PCIe de placa de vídeo, mesmo que as pontas pareçam semelhantes.
 
-O conselho acima assume Ryzen 5, Core i5, Ryzen 7 contido. Um processador de topo sem limite de energia, mais uma 4070, come a folga da 650 W. Aí 750 W de linha boa passa a ser o tamanho certo. Não é o caso de quem monta o miolo desta editoria.
+Quando o manual pede dois cabos, contar duas pontas na mesma derivação não atende a essa instrução. Olhe a lista da fonte para distinguir quantidade de cabos e quantidade de conectores. A [orientação de cabeamento da Seasonic](https://knowledge.seasonic.com/article/72-psu-recommendations-for-nvidia-rtx-4000-cards) explica por que cabos de 16 pinos vendidos para fontes específicas precisam ter compatibilidade verificada. Em fontes modulares, use o cabo original ou um modelo que a fabricante aprove expressamente para aquela fonte. O [guia da Corsair sobre cabos](https://www.corsair.com/us/cs/explorer/diy-builder/power-supply-units/are-psu-cable-universal/) descreve o risco de reaproveitar cabos de outra fonte só porque o encaixe parece igual.
 
-Vídeo integrado, sem placa dedicada, vive em 450 W de fonte decente ou até menos, se a fonte for honesta. Não é licença para a fonte de gabinete de R$ 90. É licença para não comprar 850 W.
+Na hora de montar, confira também se o gabinete deixa espaço entre o conector de alimentação e o painel lateral. Siga o manual para assentar o conector e acomodar o cabo sem apertá-lo contra a tampa. Não abra a fonte para inspecionar componentes. Se ela tem cheiro de queimado, ruído incomum ou desliga repetidamente sob carga, interrompa o uso e consulte a assistência, em vez de tentar compensar com limites de energia no software.
 
-Cabo: 4060 em geral pede um conector de 8 pinos, às vezes adapta a partir da própria placa com um puxão modesto. 4070 pede um ou dois de 8 pinos, conforme o parceiro. Use o cabo que veio na fonte. Não use adaptador achado na gaveta, em série, “porque encaixou”.
+## Dois anúncios brasileiros, dois motivos para ler a ficha
 
-## O que não fazer com a fonte velha
+Em **19 de dezembro de 2026**, a [KaBuM!](https://www.kabum.com.br/produto/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-com-cabo-preto-cp-9020278-br) anunciava a Corsair CX650 **CP-9020278-BR** por **R$ 349,99 no Pix**, vendida e entregue pela própria loja. A ficha descrevia **um cabo PCIe com dois conectores 6+2**. Esse é um bom exemplo de fonte cujo número atende aos 650 W de referência, mas cuja ficha de cabos precisa ser comparada com o manual da GPU. Não a escolha para um adaptador que exija dois cabos separados só porque o anúncio cita dois conectores.
 
-Fonte de dez anos, 500 W, que “nunca deu problema” no Core i5 de quarta geração, não é candidata a uma 4070. O capacitor envelheceu e o pico da placa nova não existia no manual dela.
+Já a [ficha da MSI MAG A550BN na mesma loja](https://www.kabum.com.br/produto/369657/fonte-msi-mag-a550bn-550w-80-plus-bronze-pfc-ativo-com-cabo-preto-306-7zp2a22-ce0) exibia **R$ 319,99** e indicava falta de estoque na consulta. O valor não é uma oferta válida nem foi confirmado como condição Pix. A [MSI](https://www.msi.com/Power-Supply/MAG-A550BN/Specification) lista a unidade como 550 W e entrada de 100 a 240 V. Use o exemplo para entender a faixa, não para concluir que toda 550 W custa menos que qualquer 650 W. Na compra, compare o código completo, o vendedor, o prazo de garantia no Brasil e o preço entregue.
 
-Fonte de kit de gabinete, sem ficha de 12 V, não é candidata a nenhuma das duas. Se o PC já está montado e você só vai trocar a placa de vídeo, troque a fonte no mesmo pedido se ela for anônima.
+## Por que Bronze e Gold não resolvem a escolha
 
-No Brasil, bivolt automático. Chave 115/230 manual na posição errada queima a fonte na hora. Garantia com nota. Loja que soma “fonte 650 W” no combo sem dizer o modelo está escondendo a peça em que você não devia economizar.
+O programa [80 PLUS](https://www.clearesult.com/80plus/program-details) classifica **eficiência energética**. Isso explica a diferença entre energia da tomada e energia entregue ao computador; não prova que a fonte traz o cabo certo ou que o fabricante da placa aprova a combinação. Leia a [orientação do The Zero sobre fontes 650 W](/noticia/fonte-650w-80-plus-o-que-nao-economizar) para pesar certificação, garantia e ficha técnica sem transformar um selo em critério único.
 
-Undervolt na placa de vídeo baixa consumo e temperatura. É configuração, não desculpa para fonte ruim. Faça se você sabe reverter. Não faça como substituto de watt.
+Antes de comprar, confirme três coisas: o manual da sua placa indica a faixa de potência, a fonte entrega os cabos na configuração pedida e o gabinete deixa esses cabos acomodados. Se uma não confere, troque o modelo da fonte ou da placa antes do pagamento. Não trate um adaptador avulso como solução automática.
 
-Eficiência 80 Plus não muda o watt que a placa pode puxar. Muda quanto a tomada entrega para produzir esse watt. Uma Gold de 650 W e uma Bronze de 650 W, se as duas forem honestas no trilho de 12 V, ligam a mesma 4070. A Gold esquenta menos e, em geral, vem de uma linha que a imprensa já mediu. Se a Bronze da semana for de marca que você consegue citar a assistência, ela serve. Se for Bronze de nome inventado, o selo não salva.
-
-Deixe folga também para o que você vai plugar na USB: dock, controle, HD externo. Não são 200 W, mas a fonte no limite não gosta de pico somado. E não ligue o PC num filtro de linha que já está com a air fryer e o ar-condicionado no mesmo benjamin. A fonte boa não corrige extensão ruim. Queda de tensão na parede aparece como reinício em cena pesada, e a culpa cai no jogo.
-
-Se for montar aos poucos, compre a fonte do tamanho da placa que você vai ter, não da que está no anúncio de “por enquanto vídeo integrado”. Trocar fonte depois significa refazer cabo e, às vezes, descobrir que a nova não cabe no gabinete que você escolheu pela foto.
-
-## Veredito
-
-RTX 4060: 550 W boas ou 650 W que você já ia comprar para ter folga. RTX 4070 e 4070 Super: 650 W de verdade. Suba para 750 W só com processador guloso ou com a série 5070 se a 650 W da prateleira for duvidosa.
-
-O mesmo número, em marcas diferentes, não é a mesma fonte.
+Se ainda houver dúvida sobre a fonte que você já tem, fotografe a etiqueta com o computador desligado e anote o código, sem desmontar a unidade. Procure o manual daquele código, não só o da família. Nomes parecidos podem abrigar revisões diferentes. Faça a mesma conferência na caixa da placa de vídeo: a ficha genérica da família orienta a compra, mas o manual do produto mostra o cabo que você terá de usar na prática.
 
 <Rule>
-Watt da etiqueta não alimenta a placa. O trilho de 12 V alimenta.
+Use os 550 W ou 650 W como ponto de partida e confirme placa, fonte e cabos pelo código exato.
 </Rule>
 
-[Componentes](/computadores/componentes) · [Reviews](/reviews)
+## Fontes
 
-The Zero.
+- [NVIDIA, especificações da RTX 4060](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/)
+- [NVIDIA, especificações da família RTX 4070](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/)
+- [Seasonic, orientações para cabeamento das RTX 4000](https://knowledge.seasonic.com/article/72-psu-recommendations-for-nvidia-rtx-4000-cards)
+- [Corsair, compatibilidade de cabos de fontes](https://www.corsair.com/us/cs/explorer/diy-builder/power-supply-units/are-psu-cable-universal/)
+- [MSI, ficha da A550BN](https://www.msi.com/Power-Supply/MAG-A550BN/Specification)
