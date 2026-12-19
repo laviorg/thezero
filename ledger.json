@@ -4774,6 +4774,17 @@
       "updated_at": "2026-12-19T07:30:28Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhHy5OOkfYv",
       "story": "https://www.instagram.com/stories/hello.the.zero/4055433938924323363"
+    },
+    "gemini-helium-google-app-acesso-api-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/gemini-helium-google-app-acesso-api-brasil",
+      "pr": 951,
+      "commit": "fae62686a6a11af02dcbfd33c72ddacd432596ef",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-helium-google-app-acesso-api-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-helium-google-app-acesso-api-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-helium-google-app-acesso-api-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhH-wR6D4hx/",
+      "slug": "gemini-helium-google-app-acesso-api-brasil",
+      "updated_at": "2026-12-19T09:13:55Z"
     }
   }
 }
