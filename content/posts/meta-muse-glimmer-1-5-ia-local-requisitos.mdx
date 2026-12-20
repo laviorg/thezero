@@ -1,0 +1,54 @@
+---
+title: "Meta libera Muse Glimmer 1.5 para rodar IA no próprio computador"
+seoTitle: "Muse Glimmer 1.5: requisitos da IA local da Meta"
+seoDescription: "A Meta abriu os pesos de Muse Glimmer 1.5. Saiba como memória, versão e hardware mudam o que é possível rodar localmente."
+excerpt: "A Meta publicou os pesos do Muse Glimmer 1.5, de 30 bilhões de parâmetros, com duas versões compactas. Veja o que a documentação exige do computador."
+category: "ia"
+subcategory: "modelos"
+kicker: "Meta · IA local"
+coverAlt: "Arte oficial do Muse Glimmer 1.5 com linhas azuis em espiral ao redor de um quadrado sobre fundo claro"
+coverCredit: "Meta / Divulgação"
+coverSource: "https://research.meta.ai/blog/muse-glimmer-1-5"
+date: "2026-12-20T05:45:00-03:00"
+updated: "2026-12-20T05:45:00-03:00"
+author: "nicholas"
+cover: "/images/posts/meta-muse-glimmer-1-5-ia-local-requisitos/cover.jpg"
+cover_source: "real"
+format: "noticia"
+featured: false
+---
+
+A Meta publicou o **Muse Glimmer 1.5**, um modelo de IA de **30 bilhões de parâmetros** com pesos disponíveis para download. O [anúncio da Meta](https://research.meta.ai/blog/muse-glimmer-1-5), de 18 de dezembro, traz duas versões reduzidas a quatro bits para rodar em máquinas compatíveis. Na prática, o lançamento abre uma alternativa local para quem já tem o hardware; não é uma função nova no aplicativo Meta AI. O [repositório da Meta no Hugging Face](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) também lista a versão de precisão completa e indica **licença Apache 2.0** para os arquivos distribuídos.
+
+A diferença mais importante para quem está no Brasil é separar o **acesso ao modelo**, que pode ser baixado sem contratar um plano da Meta, do **custo de executá-lo**. No [relato do Digital Trends](https://www.digitaltrends.com/computing/metas-muse-glimmer-1-5-brings-agent-level-ai-to-your-own-hardware/), os exemplos de máquinas para as versões compactas incluem um Mac com M4 ou M5 e 32 GB de memória ou uma GPU com 24 GB, como a RTX 4090. Isso não transforma qualquer computador de 32 GB em uma máquina capaz de entregar o mesmo desempenho. O tipo de memória, a versão baixada, o tamanho da entrada e o hardware testado são informações distintas.
+
+## O que muda com as versões de quatro bits
+
+O modelo recebe **texto, imagens ou vídeo** e devolve **texto**, segundo a ficha no Hugging Face. A mesma página diz expressamente que não há entrada ou saída de áudio. Isso ajuda na escolha: ler dados visuais e gerar uma resposta escrita é um caso diferente de conversar por voz. Se o seu objetivo é transcrever uma gravação, essa ficha não promete que o modelo faça a transcrição por si só. Se você quer analisar uma imagem em um computador local, a modalidade existe, mas a documentação não promete o mesmo tempo de resposta para uma imagem, um vídeo e um pedido curto de texto.
+
+As versões compactas aparecem como **INT4** e **NVFP4**. A Meta lista a primeira para uma faixa mais ampla de hardware, incluindo Apple Silicon e GPUs de várias fabricantes. A segunda tem como alvo placas NVIDIA Blackwell ou mais novas. Não trate as duas siglas como arquivos intercambiáveis: se um pacote foi preparado para uma arquitetura, o fato de outro computador ter memória suficiente não prova que ele tenha suporte àquele mesmo formato. No anúncio, a Meta também descreve o **muse-inference**, um programa de execução local. A existência desse programa não comprova compatibilidade com todo aparelho ou toda versão de sistema.
+
+A tabela da empresa estima cerca de **22 GiB** para os pesos compactos e a memória de contexto de um milhão de tokens somados, antes de reservar espaço para a execução. O próprio rodapé exclui cerca de **2,5 a 3,5 GiB** de buffers e avisa que GPUs de 24 GiB acomodam 512 mil tokens ou chegam a um milhão se parte do processamento visual for para a CPU. Já no Mac, o número de 32 GB está ligado à configuração indicada pela Meta com memória de contexto de quatro bits. São condições específicas, não uma promessa para qualquer modelo de notebook. O [guia do The Zero sobre 16 GB ou 32 GB de RAM](https://www.thezero.com.br/noticia/ram-16-ou-32-gb-2026) explica por que vale conferir o tipo de memória e o resto da máquina antes de decidir por um upgrade.
+
+## O que o teste independente de desempenho diz
+
+A [Artificial Analysis](https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5) registrou **31 pontos** para o Muse Glimmer 1.5 no seu Intelligence Index **v5.1**, no ajuste de esforço **xhigh**. Na comparação daquele laboratório, foi a maior pontuação entre os modelos de pesos abertos com menos de 40 bilhões de parâmetros avaliados. Isso não significa que seja o modelo mais rápido, que responda melhor em português ou que a sua GPU entregue um resultado igual ao do laboratório. A própria publicação identifica a configuração usada e separa a pontuação agregada de outras medições.
+
+Também é fácil comparar por engano números de versões diferentes do índice. A própria Meta reproduz no anúncio gráficos que mencionam uma versão anterior da avaliação. Antes de ler dois números lado a lado, verifique a versão do teste, a configuração do raciocínio e se o resultado veio de pesos completos ou comprimidos. Uma pontuação de laboratório não serve para escolher entre comprar memória e contratar uma ferramenta: para isso, importa o tempo que a sua tarefa de verdade leva, quanto espaço ela usa e se você consegue conferir a resposta.
+
+## Como decidir se vale considerar um modelo local
+
+Comece por uma tarefa pequena, repetível e sem dados de terceiros: um resumo de texto seu ou a descrição de uma imagem sem informação sensível. Compare a qualidade com a ferramenta que já usa. Em português, valide datas, nomes próprios e a capacidade de seguir o formato que você pediu, sem tomar o resultado em um teste geral como garantia de desempenho no idioma. A ficha pública informa que o modelo não foi avaliado em todos os idiomas presentes no treinamento. Também vale observar se a máquina continua confortável para o resto do trabalho enquanto o modelo está em uso.
+
+Rodar localmente pode evitar enviar aquela entrada a um serviço remoto, mas isso depende da ferramenta e do fluxo escolhidos. Se a interface que você instalou usa serviços externos, ou se você mandou parte do trabalho para outro aplicativo, a conclusão sobre privacidade muda. O [guia do The Zero sobre contexto em IA](https://www.thezero.com.br/noticia/contexto-maior-que-prompt) ajuda a conferir o que entra em cada pedido. Para quem já tem hardware compatível, a divulgação dos arquivos torna possível comparar sem contratar um plano novo. Para quem teria de montar um computador só para isso, a pontuação e a licença, sozinhas, não fecham a conta.
+
+A escolha também depende de quem vai manter a ferramenta. Em uma conta hospedada, o serviço normalmente cuida de atualizar o modelo. Em uma configuração local, a versão dos arquivos e os limites de memória passam a fazer parte do trabalho. Se a necessidade é ocasional, o ganho deve compensar esse cuidado. Se a tarefa é repetida todos os dias, uma comparação curta com os mesmos exemplos vale mais para decidir do que uma lista de máquinas que conseguem abrir o modelo uma vez.
+
+Anote a configuração usada nessas comparações para não atribuir ao modelo uma diferença que veio do computador ou do tamanho do pedido.
+
+## Fontes
+
+- [Meta, anúncio, tabela de memória e arte oficial do Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5)
+- [Meta no Hugging Face, licença e modalidades do modelo](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
+- [Artificial Analysis, avaliação independente do modelo](https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5)
+- [Digital Trends, cobertura das configurações para uso local](https://www.digitaltrends.com/computing/metas-muse-glimmer-1-5-brings-agent-level-ai-to-your-own-hardware/)
