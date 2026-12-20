@@ -4831,6 +4831,17 @@
       "updated_at": "2026-12-20T05:47:38Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhKL6gXkdd1",
       "story": "https://www.instagram.com/stories/hello.the.zero/4056106932406476563"
+    },
+    "chatgpt-skydive-windows-plus-brasil-promocao": {
+      "article_url": "https://www.thezero.com.br/noticia/chatgpt-skydive-windows-plus-brasil-promocao",
+      "pr": 958,
+      "commit": "44b6e199626d0f1375530f2c1dcda8fe035cbfbe",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-skydive-windows-plus-brasil-promocao.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-skydive-windows-plus-brasil-promocao.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/chatgpt-skydive-windows-plus-brasil-promocao-story.jpg",
+      "ig": "https://www.instagram.com/p/DhKXRkBpY4e/",
+      "slug": "chatgpt-skydive-windows-plus-brasil-promocao",
+      "updated_at": "2026-12-20T07:26:39Z"
     }
   }
 }
