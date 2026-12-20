@@ -99,7 +99,7 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 | 37 | `micron-g11-nand-400-camadas-densidade-dobro` | noticia | 664 | 0 | sim | 0 | 2026-10-25 | 664 palavras (faltam 136+); 0 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 38 | `samsung-galaxy-f70-5g-india` | noticia | 617 | 1 | sim | 0 | 2026-10-19 | 617 palavras (faltam 183+); 1 fonte(s) externa(s) linkada(s) (precisa 2) | pendente |
 | 39 | `meta-anuncia-modelos-muse-wonder-full` | noticia | 779 | 3 | não | 0 | 2026-10-12 | 779 palavras (faltam 21+); sem link para guia | pendente |
-| 40 | `next-time-ill-work-from-home-estreia-steam` | noticia | 722 | 2 | não | 0 | 2026-10-11 | 722 palavras (faltam 78+); sem link para guia | pendente |
+| 40 | `next-time-ill-work-from-home-estreia-steam` | noticia | 722 | 2 | não | 0 | 2026-10-11 | 722 palavras (faltam 78+); sem link para guia | retido (capa: Divulgação do estúdio sem licença verificada); PR #749 Draft |
 
 
 ### Lote 5 — 02/12/2026
