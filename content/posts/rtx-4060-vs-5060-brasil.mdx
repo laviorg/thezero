@@ -1,10 +1,11 @@
 ---
 title: "RTX 4060 vs 5060 no Brasil: fps, preço e se vale trocar"
-excerpt: "As duas têm 8 GB. A 5060 é mais rápida e traz DLSS 4, mas no Brasil a conta só fecha se a diferença de preço for pequena e a garantia for de loja."
+excerpt: "A RTX 5060 ganhou 22% em 1080p em um teste independente, mas as duas têm 8 GB. Veja quando o preço brasileiro justifica trocar."
 category: computadores
 subcategory: componentes
 format: comparativo
 date: "2026-09-10T09:10:00-03:00"
+updated: "2026-12-21T11:55:00-03:00"
 kicker: "GPU · 1080p"
 author: "nicholas"
 cover: "/images/posts/rtx-4060-vs-5060-brasil/cover.webp"
@@ -14,64 +15,44 @@ cover_locked: true
 coverCredit: "ASUS / Divulgação"
 ---
 
-A RTX 5060 é a placa nova de entrada da Nvidia. A RTX 4060 continua honesta em 1080p se estiver bem mais barata. As duas param no mesmo muro: 8 GB de memória de vídeo.
+A **GeForce RTX 5060** foi em média **22% mais rápida que a RTX 4060 em 1080p** em um teste de 18 jogos da TechSpot. Mas as duas continuam com **8 GB de memória de vídeo**, e o salto de desempenho não aparece igual em todo jogo. Na nossa consulta de 21 de dezembro de 2026, duas placas novas anunciadas na KaBuM! custavam **R$ 3.443,49 e R$ 4.299,99 no Pix**, respectivamente. A R$ 856,50 a mais na amostra, a 5060 não é uma troca automática para quem já tem a 4060. Para quem monta do zero, a escolha muda se os preços se aproximarem, ou se um modelo de mais memória aparecer no mesmo orçamento.
 
-A redação não bancou as duas nesta semana. A comparação usa a ficha publicada e o que muda na nota fiscal brasileira: preço do dia, garantia e se o jogo que você abre cabe nesses 8 GB.
+## O que muda na placa
 
-<Verdict overrated="trocar a 4060 que já está no gabinete" underrated="olhar o preço com nota, não o MSRP americano" />
+A [ficha da NVIDIA para a RTX 4060](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/) lista 3.072 núcleos CUDA, 8 GB GDDR6 e potência gráfica total de 115 W. A [RTX 5060](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/) sobe para 3.840 núcleos CUDA, troca a memória por 8 GB GDDR7 e chega a 145 W. O barramento da memória segue em 128 bits. O chip mais novo pode acessar seus dados mais depressa; isso não permite manter no mesmo espaço uma textura que não cabe. O que muda é a velocidade de acesso, não a capacidade de armazenar os dados de que o jogo precisa ao mesmo tempo.
 
-## O que cada uma é
+| Especificação de referência da NVIDIA | RTX 4060 de desktop | RTX 5060 de desktop |
+| --- | --- | --- |
+| Arquitetura | Ada Lovelace | Blackwell |
+| Núcleos CUDA | 3.072 | 3.840 |
+| Memória e barramento | 8 GB GDDR6, 128 bits | 8 GB GDDR7, 128 bits |
+| Potência gráfica total | 115 W | 145 W |
+| Fonte indicada para o sistema de referência | 550 W | 550 W |
 
-A 4060 é Ada Lovelace, de 2023. São 3.072 núcleos CUDA, 8 GB GDDR6, barramento de 128 bits, cerca de 272 GB/s e 115 W de consumo de placa. A Nvidia lançou a US$ 299.
+DLSS não é uma única função. O Super Resolution reconstrói a imagem a partir de uma resolução de renderização menor. Frame Generation insere quadros gerados entre os quadros do jogo em títulos compatíveis. A RTX 4060 tem Frame Generation; a série RTX 50 também oferece Multi Frame Generation, que insere vários quadros, dependendo do modo e do suporte do jogo. Compare números com o mesmo recurso ativado. Uma taxa mais alta no contador com quadros gerados não equivale à mesma taxa renderizada pelo jogo, nem resolve por si só uma resposta lenta aos comandos ou falta de memória.
 
-A 5060 é Blackwell, de maio de 2025. São 3.840 núcleos CUDA, 8 GB GDDR7, o mesmo barramento de 128 bits, cerca de 448 GB/s e 145 W. O preço de lançamento também foi US$ 299. A interface é PCIe 5.0 x8; a 4060 usa PCIe 4.0 x8. Num slot x16 de placa-mãe comum, as duas funcionam. O x8 não é o gargalo do dia a dia.
+## O que os 22% dizem sobre o seu jogo
 
-DLSS é o upscaler da Nvidia: o jogo renderiza numa resolução menor e a placa reconstrói a imagem. A 4060 gera um quadro extra por quadro desenhado (frame generation). A 5060 gera até três (multi frame generation). Isso só existe no jogo que implementou o recurso. Não é fps de graça em tudo.
+O [teste da TechSpot](https://www.techspot.com/review/2992-nvidia-geforce-rtx-5060/) usou um Ryzen 7 9800X3D e mostrou resultados bem diferentes entre os 18 jogos em 1080p. A RTX 5060 foi **9%** mais rápida em *S.T.A.L.K.E.R. 2*, **28%** em *Cyberpunk 2077* e **45%** em *God of War Ragnarök* nos ajustes usados naqueles testes. São números de outra redação, com uma máquina e configurações específicas. O ganho no seu PC também depende de onde o jogo engasga: uma CPU no limite ou um monitor com taxa de atualização menor podem mudar o valor dessa troca.
 
-## O que muda no jogo
+Em 1440p, carregar texturas mais pesadas e combinar vários efeitos pode estourar a memória em alguns jogos. Em [outro teste da TechSpot](https://www.techspot.com/review/3012-nvidia-geforce-rtx-60-class/), *Horizon Zero Dawn Remastered* no ajuste Very High teve tempos de quadro ruins tanto na RTX 4060 como na RTX 5060. Olhe a média de FPS e os quadros mais lentos, e repare se o jogo carrega texturas corretamente. Antes de gastar para corrigir travadas, baixe a qualidade de textura e desligue ray tracing no seu título mais exigente. Se isso ataca o problema, um upgrade para outra placa de 8 GB não é uma aposta segura para manter os mesmos efeitos e texturas no máximo.
 
-Nas reviews de lançamento, o salto de raster da 5060 sobre a 4060 ficou na casa dos 20% em 1080p. Raster aqui é o desenho “cru”, sem o quadro inventado pelo DLSS. Em 1440p a vantagem continua, e o limite de 8 GB aparece nos dois lados quando o jogo pede textura alta e ray tracing junto.
+Um jeito de separar esses problemas é repetir um trecho pesado do seu jogo com os mesmos ajustes e só depois reduzir a escala de renderização. Se diminuir a resolução aumenta muito o FPS, há indício de limite na parte gráfica. Se quase nada muda, confira CPU, limite de quadros e a sincronização antes de decidir. Depois repita o trecho com texturas mais leves, sem mudar a escala novamente. Destravadas nessa segunda comparação ajudam a decidir que tipo de folga vale comprar. É uma triagem, não um diagnóstico absoluto: um jogo pode compilar shaders ou carregar dados de maneira diferente a cada passagem. Compare várias voltas e não só a primeira travada.
 
-Ray tracing é o cálculo de luz que encarece o quadro. A 5060 aguenta melhor, ainda dentro da classe de entrada. Não é placa de 1440p no ultra com tudo ligado.
+## Preço no Brasil: compare anúncios que dá para comprar
 
-Se você já tem uma 4060 e joga em 1080p com folga, a troca não se paga. Você ganha um degrau, não outra máquina. Se está montando agora e as duas custam quase o mesmo na loja com nota, a 5060 é a compra.
+Por volta das **11h55 de Brasília, em 21/12/2026**, a [PCYes RTX 4060 de 8 GB](https://www.kabum.com.br/produto/1097436/placa-de-video-pcyes-nvidia-geforce-rtx-4060-gddr6-8gb-128-bit-dual-fan-preta-ray-tracing) aparecia a **R$ 3.443,49 no Pix**, vendida e entregue pela AAZ Distribuidora de Informática no marketplace da KaBuM!. A [ASUS Dual RTX 5060 OC de 8 GB](https://www.kabum.com.br/produto/1052410/placa-de-video-rtx-5060-dual-oc-asus-8gb-gddr7-90yv0ps0-m0na00) saía por **R$ 4.299,99 no Pix**, vendida e entregue pela própria KaBuM!. São versões de parceiros e vendedores diferentes, um retrato de dois anúncios com opção de compra, sem frete. Não é o piso do mercado, e uma página de promoção sem estoque não entra como alternativa comprável.
 
-## A conta no Brasil
+Quem vai vender a própria RTX 4060 precisa calcular o custo líquido. Some o preço efetivo da nova mais frete e eventuais peças extras; depois subtraia somente quanto espera receber com uma venda realista, descontadas as taxas. A diferença entre duas placas novas não é quanto o seu upgrade vai custar. Se estiver considerando uma 4060 usada, confira nota, prazo de garantia restante, modelo exato, conectores e histórico, e peça teste sob carga conforme o [checklist de placas usadas](/noticia/placa-de-video-usada-brasil-checklist).
 
-O dólar de lançamento não é o preço da [KaBuM](/noticia/kabum-ninja-whatsapp-ia-commerce), da Pichau ou do Mercado Livre. Imposto, estoque e o câmbio do mês mandam. Compare três números no mesmo dia:
+## Fonte, gabinete e plataforma antiga
 
-- preço à vista com nota fiscal;
-- prazo de garantia no Brasil (loja e fabricante, por escrito);
-- se a placa é lacrada ou “open box” com história que ninguém confirma.
+A recomendação de **550 W** para o sistema de referência nas duas fichas não transforma qualquer fonte de 550 W em boa escolha. Consulte a ficha do modelo efetivo, a carga do processador e o conector disponível. A ASUS indica um conector de oito pinos para a [Dual RTX 4060 branca](https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx4060-o8g-white/techspec/) e para a [Dual RTX 5060 preta](https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx5060-o8g/techspec/); verifique também o comprimento, a espessura e a folga do cabo no gabinete. A geração do slot PCIe e seu número de pistas elétricas não são a mesma coisa que o tamanho físico. O [TechPowerUp confirma que a 5060 usa PCIe 5.0 x8](https://www.techpowerup.com/review/zotac-geforce-rtx-5060-solo-8-gb/42.html); uma placa-mãe mais antiga negocia uma geração menor. Não compre uma placa-mãe nova por isso sem conferir testes no seu tipo de sistema.
 
-Uma 4060 com um ano de garantia restante, muito mais barata, ganha de uma 5060 inflada. Uma 5060 no preço de uma 4060 velha ganha fácil. Placa sem nota, vendida como nova, não entra nessa conta: o risco está no [checklist de usada](/noticia/placa-de-video-usada-brasil-checklist).
+## Nossa leitura
 
-Os 8 GB doem nos dois modelos em jogo de 2025 e 2026 com textura no alto. Se o seu monitor já é 1440p e você recusa baixar preset, olhe uma classe com 12 GB — a discussão de [4070 Super usada contra 5070 nova](/noticia/rtx-4070-super-usada-vs-5070-nova) — em vez de esticar esta.
+Se a sua 4060 já entrega o que você quer em 1080p, fique com ela. Se está montando do zero e encontrar condições parecidas de preço, nota e garantia, a 5060 tende a ser a escolha mais rápida daqueles dois modelos. Com a diferença cotada neste guia, eu verificaria outros anúncios e a possibilidade de uma placa com mais VRAM antes de pagar o prêmio. Para 1440p com texturas altas em jogos recentes, vale subir a capacidade de memória em vez de resolver tudo pelo número da geração. O [comparativo entre RTX 4070 Super e RTX 5070](/noticia/rtx-4070-super-usada-vs-5070-nova) ajuda a comparar uma categoria acima, sem confundir o custo de uma usada com o de uma nova.
 
-## Fonte, gabinete e calor
+Fontes: [NVIDIA RTX 4060](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/), [NVIDIA RTX 5060](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/), [TechSpot, teste da RTX 5060](https://www.techspot.com/review/2992-nvidia-geforce-rtx-5060/) e [TechPowerUp, análise da RTX 5060 de 8 GB](https://www.techpowerup.com/review/zotac-geforce-rtx-5060-solo-8-gb/42.html).
 
-A 4060 pede sistema na casa de 550 W na recomendação da Nvidia. A 5060 sobe o consumo da placa para 145 W. Uma fonte boa de 650 W cobre as duas com folga. Fonte genérica de 500 W “no papel” não cobre. O critério está em [quantos watts para 4060 e 4070](/noticia/fonte-rtx-4060-e-4070-quantos-watts).
-
-As duas esquentam pouco para o padrão de placa de vídeo. O gabinete precisa de ar na frente, não de três ventoinhas RGB apontadas para vidro fechado.
-
-Monitor de 60 Hz não pede a 5060. Monitor de 144 Hz em 1080p é onde o salto de uns 20% no raster aparece, se o processador não for um quad-core de dez anos. Nesse caso o limite é o CPU, e trocar de placa só muda o gráfico do vendedor.
-
-Quem sobe para 1440p com uma das duas vai baixar textura em jogo novo. Os 8 GB não negociam. Anote o jogo que você mais abre e veja, num vídeo de benchmark recente, o uso de VRAM na qualidade que você aceita. Se passa de 8 GB, esta comparação acabou: nenhuma das duas resolve, e o caminho é a classe de 12 GB ou um preset mais baixo de propósito, não de surpresa.
-
-Loja que parcela em doze vezes sem dizer o total está cobrando outra placa. Feche no valor à vista ou no total do parcelado, com o modelo exato do parceiro (dual fan, triple fan) escrito no pedido. Parceiro muda ruído e tamanho. Não muda os 8 GB.
-
-## Veredito
-
-Compre a 5060 se o preço nacional está perto do da 4060 e a nota sai no seu nome. Fique na 4060 se a diferença pagar outra peça que falta: SSD, fonte ou os 16 GB que ainda estão em módulo único.
-
-Não troque a 4060 que você já tem só porque saiu a geração nova. Os 8 GB continuam 8 GB. O fps sobe; a classe, não.
-
-<Rule>
-Em placa de entrada, compare o preço com nota no mesmo dia. MSRP americano não paga boleto.
-</Rule>
-
-Mais peças em [Componentes](/computadores/componentes) e o arquivo de [Reviews](/reviews).
-
-The Zero.
-
-Pra acompanhar o preço antes de fechar, o [tabela de preços no Brasil](https://www.thezero.com.br/precos-no-brasil) mostra o valor checado na KaBuM com data e hora, e o [guia da Black Friday 2026](https://www.thezero.com.br/black-friday#gpu) explica como saber se o desconto é real.
+Mais guias em [Componentes](/computadores/componentes).
