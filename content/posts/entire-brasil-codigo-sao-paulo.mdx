@@ -1,63 +1,66 @@
 ---
-title: "Entire chega a São Paulo para hospedar código; região local não encerra a análise de dados"
-seoTitle: "Entire oferece hospedagem de código em São Paulo"
-excerpt: "Plataforma do ex-CEO do GitHub abre região brasileira. Homepage lista São Paulo, mas documento de regiões ainda não inclui o país."
+title: "Entire hospeda código em São Paulo, mas espelho do GitHub mantém cópia nos EUA"
+seoTitle: "Entire no Brasil: o espelho do GitHub fica também nos EUA"
+seoDescription: "A Entire oferece hospedagem em São Paulo. Entenda onde ficam a cópia nativa, o espelho do GitHub, o histórico de agentes e o índice de busca."
+excerpt: "São Paulo está na lista oficial de regiões da Entire. Escolher o Brasil para um espelho do GitHub não evita cópia e processamento nos EUA."
 category: aplicativos
 subcategory: desenvolvimento
 format: noticia
 date: "2026-10-31T14:35:58-03:00"
+updated: "2026-12-22T08:39:00-03:00"
 featured: false
 kicker: "Aplicativos · desenvolvimento"
 author: "nicholas"
-cover: "/images/posts/entire-brasil-codigo-sao-paulo/cover.jpg"
-coverAlt: "Rio entre margens arborizadas à noite, com prédios iluminados ao fundo, torre alta à esquerda e rastros de luz junto aos trilhos"
-coverCredit: "Wilfredor / Wikimedia Commons / CC0; São Paulo em 2014, foto ilustrativa recortada e redimensionada, não mostra instalações da Entire"
+cover: "/images/posts/entire-brasil-codigo-sao-paulo/cover.webp"
+coverAlt: "Terminal escuro com a ajuda do comando entire repo mirror e uma lista de opções para gerenciar cópias de repositórios."
+coverCredit: "Captura do Entire CLI, © 2026 Entire Inc. / licença MIT."
+coverSource: "https://github.com/entireio/cli/releases/tag/v0.14.1"
+cover_source: real
 ---
 
-A **Entire**, plataforma de desenvolvimento comandada pelo ex-CEO do GitHub **Thomas Dohmke**, passou a oferecer hospedagem de repositórios em **São Paulo em 30 de outubro**, segundo entrevista do executivo ao IT Forum. A [homepage oficial](https://entire.com) já lista **Brazil / São Paulo** entre as regiões. A expansão aproxima o armazenamento do código das equipes brasileiras, mas deixa perguntas sobre o alcance dessa residência de dados.
+**A Entire oferece hospedagem de repositórios em São Paulo, mas um espelho do GitHub não fica só no Brasil.** A [documentação de segurança](https://docs.entire.com/security) diz que espelhos do GitHub têm uma cópia nos Estados Unidos mesmo quando a equipe seleciona um ponto de hospedagem em outro país. Nessa modalidade, a atividade do repositório e o índice de busca também ficam nos EUA. A região brasileira tem outra função: manter uma cópia local dos arquivos e dos registros de sessão que o repositório hospeda.
 
-Na [entrevista ao IT Forum](https://itforum.com.br/noticias/entire-ex-ceo-github-brasil-hospedar-codigo-sp/), Dohmke afirma que a região brasileira roda na Amazon Web Services. O desenvolvedor pode escolher uma região principal e replicar projetos em outras. Hospedar em São Paulo, portanto, não deve ser traduzido automaticamente como manter todo processamento e toda informação exclusivamente no Brasil.
+A expansão foi [anunciada em 30 de outubro de 2026](https://entire.com/news/entire-brings-first-ai-native-git-forge-with-data-residency-to-brazil). Na entrevista de lançamento ao [IT Forum](https://itforum.com.br/noticias/entire-ex-ceo-github-brasil-hospedar-codigo-sp/), Thomas Dohmke, CEO da Entire e ex-CEO do GitHub, disse que a região roda na AWS. A [lista contratual de regiões](https://entire.com/regions), válida desde 25 de novembro, agora identifica formalmente São Paulo como centro de dados principal da região Brasil. Ela também avisa que prestadores contratados pela Entire podem tratar dados fora da região escolhida.
 
-![Rio entre margens arborizadas à noite, com prédios iluminados ao fundo, torre alta à esquerda e rastros de luz junto aos trilhos](/images/posts/entire-brasil-codigo-sao-paulo/cover.jpg)
-*São Paulo e o Rio Pinheiros à noite, em 2014; foto ilustrativa, não mostra instalações da Entire. [Wilfredor / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vista_Panor%C3%A2mica_de_S%C3%A3o_Paulo_Noite.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Recorte e redimensionamento.*
+## Repositório nativo e espelho não são a mesma coisa
 
-<Verdict overrated="tratar uma região de armazenamento local como garantia automática de soberania e conformidade" underrated="conferir onde ficam código, histórico das sessões e processamento dos prestadores envolvidos" />
+Com um repositório nativo, a Entire é o serviço de origem, onde a equipe recebe e registra as alterações no código. A [documentação de hospedagem](https://docs.entire.com/guides/repositories/overview) informa que, nesse modo, dá para clonar, atualizar e enviar código sem o GitHub. A empresa oferece a região brasileira como opção; é preciso verificar quais pontos de hospedagem foram de fato escolhidos e que outros serviços participam do fluxo.
 
-## Código perto da equipe, sem abandonar o GitHub de saída
+No espelho, o GitHub continua sendo a origem. A cópia em São Paulo permite que desenvolvedores e agentes façam operações de leitura a partir dessa região, sem mover a origem. A [explicação técnica da Entire](https://entire.com/blog/heres-how-entire-stores-your-code-in-region) indica que os envios de alterações continuam ligados à origem e que a replicação entre regiões é assíncrona. Uma cópia próxima pode ser útil mesmo assim. A expectativa a conferir é qual operação usa qual rota, não se todo comando passa a ser local.
 
-A proposta da Entire é oferecer uma forja Git distribuída para equipes e agentes que produzem muitas operações em paralelo. A [página de hospedagem](https://entire.com/features/code-hosting) descreve tanto a criação de repositórios nativos quanto o espelhamento de projetos do GitHub. Esse segundo caminho permite avaliar a infraestrutura sem tratar uma migração completa como condição de entrada.
+| Se a equipe escolhe | O que a documentação indica |
+| --- | --- |
+| Repositório nativo | A Entire é a origem. É possível selecionar regiões para hospedar o repositório. |
+| Espelho do GitHub em São Paulo | GitHub continua como origem. A Entire também mantém cópia e processamento nos EUA. |
+| Busca semântica em repositório indexado | Segundo a Entire, trechos de sessão podem ser enviados para gerar representações usadas na busca. |
+| Jurisdição da conta | É determinada separadamente. Guarda resumos de atividade da conta, não equivale à região do repositório. |
 
-A [documentação](https://docs.entire.io) também distingue o espelho regional do repositório que continua no GitHub como fonte principal. Isso importa porque ter uma cópia próxima não significa, por si só, transferir para ela a responsabilidade pelo projeto. A escolha da origem do código e das regiões de réplica precisa acompanhar o modo de trabalho da equipe.
+## Os dados que ficam fora do código
 
-A empresa apresenta os Trails como alternativa ao fluxo tradicional de pull requests, com avaliações e revisões por agentes. Também armazena sessões ligadas às mudanças, para preservar pedidos e decisões que ajudam a explicar o código. A novidade vai além de trocar o endereço remoto do Git: muda o conjunto de informações reunidas ao redor de cada alteração.
+A Entire chama de *checkpoint* o registro ligado ao trabalho de um agente. Segundo a [documentação de segurança](https://docs.entire.com/security), esse registro pode conter instruções, trechos de conversa, identificação da ramificação, autor e nomes de arquivos que mudaram. Não precisa conter a íntegra do código para carregar informação que a empresa não quer replicar. Um caminho de arquivo pode trazer o nome de um cliente; uma instrução de depuração pode descrever um problema interno antes de ele ser público.
 
-## O documento de regiões ainda ficou para trás
+Para repositórios indexados, a busca semântica analisa instruções e texto produzido pelo agente. A Entire identifica a Cohere como prestadora que gera os dados usados na busca e a Turbopuffer como prestadora de armazenamento do índice. A [lista de subprocessadores](https://entire.com/subprocessors) distingue o local de processamento da sede da empresa responsável. Ela indica, por exemplo, processamento nos EUA para a Cohere. O [acordo de tratamento de dados](https://entire.com/dpa) também prevê tratamento internacional sujeito às garantias documentadas. Vale verificar o contrato aplicável à sua conta, e não só o nome da região no painel.
 
-Na consulta para esta matéria, a página [Hosting Regions](https://entire.com/regions), com vigência indicada em 19 de outubro, ainda lista União Europeia, Estados Unidos, Austrália, Índia, Reino Unido e Singapura, sem Brasil. A homepage, por outro lado, já exibe São Paulo. É uma inconsistência na documentação pública, não motivo para apagar a confirmação da expansão feita pelo CEO.
+A documentação ainda separa a região de hospedagem da jurisdição da conta. São coisas diferentes: o código e os checkpoints ficam nos pontos que hospedam o repositório, enquanto resumos de atividade da conta seguem a jurisdição associada a ela. Assim, uma equipe pode ver Brasil na configuração do repositório sem que esse campo responda onde são tratados todos os dados de uso.
 
-O mesmo documento informa que alguns subprocessadores podem tratar dados fora da região selecionada e remete os detalhes à lista de prestadores. Por isso, a pergunta para uma empresa brasileira não termina em onde o repositório principal está hospedado. É preciso conferir também os serviços auxiliares e os termos aplicáveis ao próprio contrato.
+## Três coisas para pedir antes de migrar
 
-A [política de privacidade](https://entire.com/privacy) acrescenta uma distinção prática: revogar a autorização de importação ou sincronização interrompe importações futuras, mas não apaga automaticamente o conteúdo já recebido. Equipes que testarem um espelho precisam planejar a saída e a exclusão, além da entrada.
+Comece pelas cópias do próprio Git. Registre a origem, os pontos em que o serviço mantém cópias e o plano para recuperar o projeto se a região principal ficar indisponível. Se a equipe selecionar mais de uma região, cada ponto passa a ter uma cópia de acordo com a explicação técnica da Entire. Se contratar um espelho do GitHub, inclua a origem e a cópia dos Estados Unidos no mapa. Não conte apenas o ponto que foi escolhido na configuração inicial.
 
-## Velocidade anunciada pede contexto
+Depois separe o histórico dos agentes do histórico de alterações do código. Uma sessão pode reter informação que não aparece em nenhum arquivo enviado à ramificação. Decida se o time precisa manter esse histórico, quem deve consultá-lo e o que será permitido guardar nele. Se habilitar busca, peça a descrição do que é enviado aos prestadores de indexação e de quais cópias ainda existirão quando a sessão ou o projeto for removido.
 
-A Entire divulga um ganho de até 89 vezes sobre concorrentes em operações de Git, medido com o ForgeMark, seu próprio benchmark aberto. O site mostra 418 pushes por segundo para a plataforma e 4,7 para o GitHub nesse teste. São resultados de uma carga específica apresentada pelo fornecedor, não uma medida universal do tempo que qualquer brasileiro economizará.
+Por fim, anote o que não é tratado pelo mesmo contrato. Segundo o acordo da Entire, serviços de terceiros que o cliente conecta, como um provedor de identidade ou outra plataforma de hospedagem, seguem seus próprios contratos. A localização de um repositório na Entire não responde onde um serviço separado executa testes, guarda arquivos de compilação ou processa um acesso. Peça essas informações a cada fornecedor antes de usar a região como argumento de atendimento a uma exigência de residência de dados.
 
-O IT Forum ressalta que os números não são diretamente comparáveis aos testes de uma nova arquitetura anunciada pelo GitHub. Misturar essas métricas produziria um placar sem a mesma régua. Para decidir sobre adoção, importam a carga real da equipe, a localização dos agentes e da integração contínua e o comportamento com os repositórios que serão usados.
+## O que isso significa
 
-## O que isso significa no Brasil
+Para uma equipe brasileira, a primeira pergunta é o que se quer resolver. Se o problema for o tempo de leitura de um repositório, uma cópia próxima faz sentido como hipótese. Compare a duração de um clone completo com as atualizações do dia a dia, sempre na mesma conexão e em horários comparáveis. Separe esses números do tempo de envio de alterações e do tempo gasto no serviço de integração contínua. O relatado pela fornecedora não substitui a medição do fluxo da equipe.
 
-São Paulo já aparece como região de hospedagem na página oficial da Entire, e Dohmke confirmou ao IT Forum a operação na AWS brasileira. Para equipes locais, isso cria uma opção regional para código e espelhos, sem comprovar que todos os dados associados ficarão no país ou que qualquer exigência regulatória estará automaticamente atendida.
+Se o requisito for guardar código e registros só no Brasil, a cópia do GitHub em São Paulo não atende a esse objetivo por si só. Confira também os prestadores que recebem dados da busca, o destino dos registros de agentes e o que é enviado aos serviços de integração. Para começar sem expor um projeto de cliente, use um repositório privado de teste com conteúdo fictício. O [guia sobre o que não colar no chat de IA](/noticia/o-que-nao-colar-no-chat-de-ia) ajuda a escolher o que pode entrar nas sessões de teste.
 
-Antes de conectar projetos de trabalho, a decisão deve incluir quais repositórios serão sincronizados, quem pode autorizar mudanças e como encerrar o teste. A localização do armazenamento não substitui essa delimitação. O guia de [permissões que não devem ser entregues a um agente de IA](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) ajuda a separar acesso ao contexto de autorização para executar ações.
+Quando houver dados pessoais, a [Resolução 19/2024 da ANPD](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024) trata das transferências internacionais e de mecanismos como as cláusulas-padrão contratuais publicadas pela autoridade. Hospedar localmente não demonstra, por si só, que o serviço atende à LGPD; uma operação fora do país também não implica descumprimento automático. O ponto de partida é mapear o tratamento e levar o resultado à equipe que responde por privacidade e pelos contratos.
 
-<Rule>Escolher São Paulo como região é uma decisão de infraestrutura, não uma dispensa de conferir o caminho dos dados.</Rule>
+São Paulo é uma modalidade real de hospedagem. A decisão útil, porém, não é marcar Brasil e encerrar a análise. É confirmar se o projeto é nativo ou espelhado, onde vai parar cada categoria de dado e qual dependência a equipe está disposta a manter fora da região.
 
-## Fontes
+Fontes: [Entire, anúncio no Brasil](https://entire.com/news/entire-brings-first-ai-native-git-forge-with-data-residency-to-brazil) · [IT Forum, entrevista de lançamento](https://itforum.com.br/noticias/entire-ex-ceo-github-brasil-hospedar-codigo-sp/) · [Entire, regiões](https://entire.com/regions) · [Entire, documentação de segurança](https://docs.entire.com/security) · [ANPD, Resolução 19/2024](https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024).
 
-- [entire.com — Plataforma e regiões anunciadas](https://entire.com)
-- [itforum.com.br — Entrevista com Thomas Dohmke sobre a chegada ao Brasil](https://itforum.com.br/noticias/entire-ex-ceo-github-brasil-hospedar-codigo-sp/)
-- [entire.com — Hosting Regions](https://entire.com/regions)
-- [entire.com — Code Hosting](https://entire.com/features/code-hosting)
-- [docs.entire.io — Documentação](https://docs.entire.io)
-- [entire.com — Privacy Policy](https://entire.com/privacy)
+Capa: ajuda do [Entire CLI v0.14.1](https://github.com/entireio/cli/releases/tag/v0.14.1), © 2026 Entire Inc., [licença MIT](https://github.com/entireio/cli/blob/main/LICENSE). A captura mostra a interface, não um teste de hospedagem.
