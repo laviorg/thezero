@@ -1,65 +1,65 @@
 ---
-title: "Agente de IA no PC: permissões que você não deve marcar"
-seoTitle: "Agente de IA no PC: permissões para não marcar"
-excerpt: "Agente que mexe no computador pede disco, terminal, navegador e e-mail. Marque o mínimo, leia cada passo e não dê senha, banco nem “sempre permitir”."
+title: "Agente de IA no PC: quais permissões negar e como revisar as outras"
+seoTitle: "Agente de IA no PC: quais permissões negar e como revisar"
+seoDescription: "Saiba como limitar pastas, comandos, navegador e contas de um agente de IA, quando pedir confirmação e o que revisar depois do uso."
+excerpt: "Comece com uma pasta, sem senhas e sem contas sensíveis. Veja quando liberar uma ação, como revisar o acesso e o que muda com dados de clientes."
 category: ia
 subcategory: agentes
 format: guia
 date: "2026-08-18T13:15:00-03:00"
-kicker: "Agente · o mínimo"
+updated: "2026-12-22T08:31:00-03:00"
+kicker: "Agentes de IA · permissões"
 author: "nicholas"
-cover: "/covers/reviews/agente-ia-permissoes-que-nao-dar.webp"
-coverAlt: "Cartaz editorial do The Zero em azul-marinho, com a marca da casa e faixa azul de Agentes, para o guia sobre Agente de IA no PC."
+cover: "/images/posts/agente-ia-permissoes-que-nao-dar/cover.webp"
+coverAlt: "Janela escura Configure Tools com caixas de seleção para navegador, edição de arquivos, execução, leitura e busca no VS Code."
+coverCredit: "Microsoft / documentação do Visual Studio Code / CC BY 3.0 US. Captura oficial recortada, não mostra um teste do The Zero."
+coverSource: "https://code.visualstudio.com/docs/agents/run/tools"
+cover_source: real
 ---
 
-Não marque permissão ampla num agente de IA que age no seu PC. Disco inteiro, terminal sem confirmação, navegador já logado e e-mail são as quatro caixas que transformam um assistente em alguém com a sua sessão. O padrão seguro é o mínimo: uma pasta, um comando que você lê, nenhuma senha.
+**Dê ao agente de IA acesso só aos arquivos e ferramentas de que a tarefa precisa.** Para organizar documentos, comece numa pasta com cópias. Para revisar código, comece em leitura e veja as mudanças antes de aplicá-las. Se a ferramenta pedir acesso ao disco inteiro, ao chaveiro de senhas ou ao navegador em que você usa banco e gov.br, não conceda só para fazer o aviso sumir. A permissão precisa fazer sentido para o trabalho, não para a lista de recursos do aplicativo.
 
-Agente aqui é o software que não só responde: ele clica, edita arquivo e chama ferramenta. O [Meta Muse no Mac](/noticia/meta-anuncia-modelos-muse-wonder-full) é esse tipo de produto. A conveniência é real. O estrago também, porque a permissão vale enquanto você foi buscar café.
+Um agente é capaz de agir sobre o que lê: pode editar um arquivo, usar o terminal ou abrir uma página. Isso torna útil uma tarefa como separar recibos por mês, mas muda o custo de um erro. Um chat pode sugerir que você renomeie um arquivo; um agente com acesso de escrita pode renomeá-lo de fato. Antes de começar, combine o resultado e defina a ação que você quer conferir pessoalmente.
 
-<Verdict overrated="“sempre permitir” no terminal e no navegador" underrated="uma pasta do projeto e confirmação em todo passo" />
+## Separe a ferramenta, a confirmação e o acesso
 
-## O que recusar na hora
+Há três perguntas por trás de uma opção como "permitir". Quais ferramentas o agente tem para esta tarefa? Em que momento ele pede confirmação? O que o sistema operacional ou a conta realmente permite que essas ferramentas façam? Desativar um recurso no agente ajuda, mas o limite mais confiável é não dar à conta ou ao processo acesso ao que não precisa usar.
 
-Recuse acesso ao disco inteiro. O agente precisa da pasta do trabalho, não de Documentos, Fotos e do arquivo de imposto. Recuse o chaveiro e o gerenciador de senhas. Recuse o navegador com sessão de banco, e-mail e rede social aberta. Um modelo que “organiza a aba” está a um clique de um formulário que você não leu.
+Na [documentação do VS Code](https://code.visualstudio.com/docs/agents/run/approvals), por exemplo, as permissões manuais do Copilot servem para revisar ações ainda não aprovadas; não significam um aviso para todo comando. Uma regra já salva pode dispensar a confirmação, e comandos no ambiente isolado podem seguir as regras desse ambiente. A Microsoft separa a confirmação do isolamento: aceitar um comando não transforma uma pasta somente de leitura em pasta gravável. Outros apps usam nomes e regras diferentes, inclusive no mesmo editor.
 
-Terminal e shell: não autorize execução contínua. Cada comando aparece, você lê, você aceita. “Always allow” existe para o agente não perguntar de novo. É exatamente o que você não quer na máquina onde está a sua chave de API e o SSH.
+| Para fazer isto | Comece com | Revise antes de liberar |
+| --- | --- | --- |
+| Organizar recibos | Cópias numa pasta separada | Renomear, mover ou excluir os originais |
+| Revisar texto de trabalho | Trecho sem dados pessoais desnecessários | Ler outras pastas ou enviar o documento |
+| Revisar código | Repositório de teste e leitura quando disponível | Alterar arquivos, instalar dependência ou publicar |
+| Preparar uma resposta de e-mail | Texto separado da caixa de entrada | Adicionar destinatários, anexar arquivos ou enviar |
 
-Cartão, Pix e qualquer tela de pagamento ficam fora. Agente não compra, não assina, não “aproveita uma oferta”. Se o produto insiste em controlar o app do banco para ser útil, o produto não serve.
+Se houver uma confirmação, leia a ação inteira e confira o destino. "Ler arquivo" não é "enviar arquivo". Se vai executar um comando, veja a pasta em que ele vai rodar e o que pretende alterar. Se a próxima tarefa tem outro projeto, prefira autorizar só esta vez. Uma autorização salva é adequada apenas quando você quer que chamadas futuras compatíveis passem sem a mesma pergunta.
 
-Arquivo `.env`, chave privada, token de sessão e exportação de conversa com dado de cliente não entram no contexto. A regra é a mesma de não colar segredo em chat, com um agravante: o agente pode ler o arquivo sem você colar.
+## Navegador, terminal e contas sensíveis
 
-## Como deixar um uso que ainda ajuda
+Use um perfil separado no navegador se o agente só precisa consultar páginas públicas. Nesse perfil, não entre com suas contas pessoais, não sincronize senhas e não mantenha sites de banco e governo conectados. Uma aba fechada não encerra necessariamente a sessão. Se o agente não precisa navegar, remova a ferramenta de navegação em vez de deixar a sessão como estava.
 
-Uma pasta nova, com cópia do que pode ser visto. Conta do sistema sem administrador, se o seu uso permitir. Rede: se der para rodar sem enviar o repositório inteiro, melhor. Se o modo exige nuvem, assuma que o trecho saiu do computador.
+No terminal, trabalhe num projeto de teste ou em cópias. Peça para o agente propor o plano antes de instalar programas, acessar a rede ou mudar a configuração. Uma pasta de trabalho é um bom ponto de partida, não uma prova de isolamento. A [orientação de segurança do VS Code](https://code.visualstudio.com/docs/agents/run/security) recomenda limitar ferramentas e credenciais e usar controles de acesso do próprio sistema, além de diferenciar regras da ferramenta de instruções dadas ao modelo. Uma frase no chat não substitui uma restrição que o computador possa impor.
 
-Peça o plano antes da execução. “O que você vai alterar?” cabe numa lista curta. Se a lista inclui instalar programa, desligar firewall ou mudar permissão, pare. Isso não é organização de arquivo.
+## No Brasil: deixe gov.br, banco e dados de clientes fora do teste
 
-O caso do [agente da OpenAI no portal do Medicare](/noticia/openai-agente-entrou-portal-medicare) não é o seu PC, e mesmo assim mostra o desenho: sistema com ferramenta e credencial chega onde ninguém pretendia deixar um modelo. No computador de casa a credencial é o seu login já aberto. Fechar a sessão do banco antes de ligar o agente é passo de uso, não paranoia.
+Se a tarefa é organizar comprovantes, baixe os que interessam por conta própria e entregue só as cópias necessárias. Não dê acesso ao internet banking para encontrar três arquivos. O mesmo vale para documentos que você consulta pelo gov.br: retire o que for dispensável, como CPF e endereço, antes de usar o material num serviço. O [guia sobre o que não colar no chat de IA](/noticia/o-que-nao-colar-no-chat-de-ia) tem exemplos de como substituir documentos reais por trechos e exemplos fictícios.
 
-Revogue o que você marcou no teste. Permissão de aplicativo no sistema operacional continua valendo depois que você desinstala a empolgação e esquece o toggle.
+No trabalho, confirme se a empresa autorizou a ferramenta para aquele tipo de dado. Trocar nomes numa planilha não resolve se os outros campos ainda identificam as pessoas. Para pequenos agentes de tratamento, a [ANPD recomenda](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-de-seguranca-para-agentes-de-tratamento-de-pequeno-porte) aplicar controles de acesso e seu [checklist traz o princípio do menor privilégio](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/checklist-vf.pdf/@@display-file/file). É a mesma pergunta na prática: a conta precisa ler toda a base ou só receber um resumo preparado para esta tarefa? As medidas de proteção são parte das obrigações previstas no [artigo 46 da LGPD](https://legis.senado.leg.br/sdleg-getter/documento?disposition=inline&dm=7738646), não uma garantia de conformidade só porque o aplicativo tem um botão de aprovação.
 
-## No Brasil
+## Nossa leitura: faça o primeiro teste sem nada a perder
 
-O risco aqui tem cara local: o navegador do brasileiro costuma ter internet banking, Pix, gov.br e e-mail abertos ao mesmo tempo. A conta gov.br concentra Receita, INSS, carteira de trabalho e assinatura digital. Um agente com acesso ao navegador logado não precisa da sua senha para chegar nisso. Precisa só da aba aberta.
+Uma tarefa curta com arquivos fictícios diz mais que uma lista de promessas. Peça primeiro uma proposta, veja quais ferramentas o agente requisita e confira se o resultado fica no local combinado. Se ele não consegue avançar sem ler a caixa de entrada inteira ou sem receber uma credencial administrativa, mude o processo: prepare o material manualmente e use o agente para a parte que não pede esse acesso.
 
-Por isso a sessão do banco e a do gov.br saem antes de qualquer teste. Se o agente vai trabalhar com documento de cliente, entram as mesmas obrigações da LGPD de qualquer outro tratamento de dado pessoal: quem decidiu dar o acesso responde por ele.
+A [OWASP descreve o excesso de autonomia](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/) como uma combinação de funções, permissões ou decisões além do necessário. Uma boa verificação é olhar para o pior erro plausível, não para a ação ideal. Uma sugestão de resposta ruim fica num rascunho. Uma resposta ruim enviada para um cliente vira um problema real. Nessa última etapa, uma confirmação explícita economiza mais trabalho do que atrasa.
 
-## Nossa leitura
+## O que revisar no fim
 
-O mercado vende agente como funcionário que faz tudo sozinho. O desenho seguro é o oposto: um estagiário com crachá de uma sala só. A lista de riscos que a OWASP mantém para aplicações com modelos de linguagem põe no topo exatamente o que este guia descreve — instrução escondida num conteúdo que o agente lê e permissão demais para agir. Não é teoria de laboratório. É o modo de falha conhecido.
+Retire conexões que você não quer manter. Confira as permissões salvas no próprio aplicativo e revogue o que foi autorizado na plataforma conectada, quando houver essa opção. Se concedeu acesso a uma pasta de teste, retire a autorização ou apague as cópias que não precisam ficar. Se uma senha ou chave foi exposta, troque a credencial no serviço de origem; apagar a conversa ou tirar a ferramenta não invalida por si só um segredo já visto.
 
-Se o produto só entrega valor com acesso total, isso diz mais sobre o produto do que sobre a sua paranoia. Agente bom funciona dentro de uma pasta e pede confirmação. Os que não funcionam assim ainda não estão prontos para o computador onde mora a sua vida financeira.
+Vale testar a retirada de acesso antes de depender dela. Em uma pasta de exemplo, encerre a sessão, abra outra e confira se a autorização anterior aparece como permanente ou se o aplicativo volta a pedir confirmação. Se o agente estava conectado a uma conta de trabalho, anote o que foi conectado, quem deu a permissão e onde revogá-la. Quando outra pessoa cuida da conta, confirme com ela a retirada em vez de supor que apagar a extensão desconectou o serviço. O teste termina quando você sabe como recuperar o acesso apenas para a próxima tarefa.
 
-## Veredito
+O critério é simples: se você não consegue dizer o que o agente pode ler, o que pode alterar e que ações ainda dependem do seu sim, reduza o acesso antes de voltar a usar.
 
-Pasta única, confirmação em cada comando, navegador sem sessão sensível, zero senha e zero pagamento. “Sempre permitir” fica desmarcado. Se o agente só é útil com o disco inteiro e o e-mail, ele não é útil o bastante.
-
-<Rule>
-Permissão de agente é a chave da sessão. A chave mínima abre uma pasta, não a vida.
-</Rule>
-
-Fontes: [OWASP, Top 10 para aplicações com LLM](https://genai.owasp.org/llm-top-10/) · [ANPD, Autoridade Nacional de Proteção de Dados](https://www.gov.br/anpd/pt-br) · [CERT.br, Cartilha de Segurança](https://cartilha.cert.br/)
-
-Mais em [Agentes](/ia/agentes) e no arquivo de [Reviews](/reviews).
-
-The Zero.
+Fontes: [Microsoft, permissões no VS Code](https://code.visualstudio.com/docs/agents/run/approvals) · [ANPD, segurança da informação](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-de-seguranca-para-agentes-de-tratamento-de-pequeno-porte) · [LGPD](https://legis.senado.leg.br/sdleg-getter/documento?disposition=inline&dm=7738646) · [OWASP, Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/).
