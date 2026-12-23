@@ -1,0 +1,60 @@
+---
+title: "SteamOS 3.9.10 corrige alerta de carregador lento no canal estável"
+seoTitle: "SteamOS 3.9.10: correções do canal estável e novidades da beta"
+seoDescription: "A Valve corrigiu alertas de carregador lento e controles Victrix no SteamOS estável. Compare o 3.9.10 com o que ainda está em teste na beta 3.10.3."
+excerpt: "A versão estável também corrige uma falha com certos controles Victrix. Melhorias de HDR e do modo desktop estão no canal beta separado."
+category: "jogos"
+subcategory: "consoles"
+kicker: "Steam Deck · atualização"
+coverAlt: "Steam Deck OLED preto visto de lado sobre uma superfície escura, com os analógicos acima da carcaça e um botão laranja perto da saída de ventilação."
+coverCredit: "Valve / Divulgação"
+coverSource: "https://www.steamdeck.com/en/press"
+date: "2026-12-23T01:36:00-03:00"
+updated: "2026-12-23T01:36:00-03:00"
+author: "nicholas"
+cover: "/images/posts/steamos-3-9-10-carregador-lento-beta-3-10-3/cover.jpg"
+cover_source: "real"
+format: "noticia"
+featured: false
+---
+
+**A Valve liberou o SteamOS 3.9.10 no canal estável com uma correção para avisos indevidos de carregador lento.** A atualização também resolve uma falha introduzida na versão estável 3.9.8 que afetava certos controles Victrix para Xbox. No mesmo dia, a empresa publicou o SteamOS 3.10.3 no canal beta. São atualizações diferentes: quem precisa só da correção de carregamento não precisa trocar de canal para recebê-la.
+
+A [nota do SteamOS 3.9.10](https://store.steampowered.com/news/app/1675200/view/562550611789219398) foi publicada em 21 de dezembro. A Valve cita casos em que o alerta aparecia sem necessidade, sobretudo com limite de carga configurado ou com adaptadores que forneciam potência apenas suficiente. A [cobertura do GamingOnLinux](https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades/) também separa a correção disponível no canal estável do pacote maior que entrou em testes.
+
+## O que o SteamOS estável corrige
+
+O alerta era um problema de indicação em determinadas situações. A Valve não diz que o Steam Deck agora aceita qualquer carregador nem que um adaptador fraco passou a carregar tão rápido quanto um adequado. Se o console continuar perdendo bateria mesmo conectado, trate isso como um sintoma separado. O fato de um aviso ter sumido não prova que a fonte esteja fornecendo energia suficiente para o que você está fazendo.
+
+Um teste simples é anotar em que situação o aviso aparecia antes da atualização. Compare o console nas mesmas condições depois de atualizar: mesmo carregador, mesmo cabo, mesmo limite de carga. Se ele estava ligado a um dock, compare também a conexão direta, sem mudar todas as peças de uma vez. Isso ajuda a separar uma mensagem que era indevida de um problema que aparece só em determinada combinação de fonte, cabo e acessórios. O resultado vale para a combinação que você testou, não para todos os carregadores do mesmo tipo.
+
+Para testar fora de casa, vale lembrar que carregador não é a única peça da comparação. Um cabo diferente ou um hub no caminho pode mudar o que chega ao portátil, mesmo com a mesma fonte na tomada. E testar na tela inicial não responde como ele se comporta com um jogo aberto. Se o seu caso era o aviso ao deixar o Deck parado com limite de bateria, repita esse cenário. Se o problema aparece com um jogo exigente, faça a segunda comparação nessa condição. Assim você não dá a mesma explicação para dois sintomas que podem ter origens diferentes.
+
+A outra correção do canal estável se refere a certos controles Victrix para Xbox. A Valve não enumera todos os modelos na nota do 3.9.10 e não anuncia compatibilidade nova para qualquer controle da marca. Quem vinha usando um controle que parou de responder depois do 3.9.8 pode conferir o mesmo acessório em um jogo conhecido após atualizar. Caso o problema também aconteça em outro aparelho ou com outro cabo, o sintoma já não aponta exclusivamente para a regressão descrita pela Valve.
+
+## O que ficou no canal beta
+
+A [nota do SteamOS 3.10.3 beta](https://store.steampowered.com/news/app/1675200/view/562550611789219396) inclui a correção do alerta, mas tem uma lista bem maior. No modo jogo, a Valve cita ajustes de sincronização de quadros com o limitador e VRR, a taxa de atualização variável. Menciona também uma correção para excesso de brilho em certos jogos HDR ao usar escalonamento, com Control como exemplo. Isso não equivale a melhorar HDR em qualquer tela ou corrigir toda falha de monitor externo.
+
+Há mudanças voltadas a hardware específico. A Valve informa suporte a HDR e ajuste de brilho no ASUS ROG Xbox Ally X20, suporte ao microfone integrado do MSI Claw A8 e melhora de desempenho de GPU com IOMMU ativo em alguns aparelhos com APU AMD, incluindo o Legion Go 2. São itens separados nas notas. Não use a lista para pressupor que qualquer portátil com chip AMD tem o mesmo suporte ou que todos passaram a ter desempenho igual.
+
+No modo desktop, a beta passa do Plasma 6.7.3 ao 6.8.2, segundo a Valve. A empresa cita mudanças em atalhos, no teclado em tela e no painel de Bluetooth. A [KDE descreve a série Plasma 6.8](https://kde.org/announcements/plasma/6/6.8.0/), mas o que costuma importar para quem usa o Deck é a versão integrada ao SteamOS, não a lista de novidades que chegou antes a outras distribuições.
+
+| Canal | O que a Valve publicou |
+| --- | --- |
+| Estável 3.9.10 | Correção de alertas indevidos de carregador lento, da regressão com certos Victrix e ajustes de segurança e estabilidade |
+| Beta 3.10.3 | Correção de carregador mais mudanças de VRR, HDR, Plasma e suporte pontual a outros portáteis |
+
+## O que fazer no Brasil
+
+Para quem já usa o Steam Deck no Brasil, a principal decisão não é de compra: é saber se precisa trocar de canal para resolver um problema. Não precisa para a correção do alerta de carregamento. Se usa um carregador vendido à parte ou um dock comprado de outro vendedor, compare o comportamento antes e depois com a mesma montagem. Se realmente há perda de carga ou desligamentos e isso continua no canal estável, vale checar a especificação e o suporte do acessório em vez de mudar para uma beta esperando uma solução que a Valve não anunciou.
+
+No modo jogo, o caminho descrito pelo [guia de canais do Itechguides](https://www.itechguides.com/switch-steam-deck-update-channels-stable-beta-or-preview/) passa por Steam, Configurações e Sistema. Confira o canal e a versão que aparecem ali. Selecionar um canal diferente não altera a versão instalada por si só: a atualização oferecida precisa ser aplicada e o aparelho reiniciado. Quem já está no estável deve procurar a atualização ali mesmo, sem escolher Beta ou Preview.
+
+Considere a beta se uma mudança específica da lista resolve um problema que você precisa testar e tiver tempo para conferir se o uso normal continua funcionando. Por exemplo, depois de testar um monitor com VRR, vale verificar também áudio, suspensão e retorno ao modo jogo. Se estiver prestes a viajar ou depender do portátil para uma sessão, trocar de canal só pelo número mais alto traz uma incerteza que a correção estável já evita no caso do aviso de carregamento.
+
+Ao relatar uma falha depois da atualização, inclua a versão do sistema, o canal, o modelo do controle ou da fonte e em que momento o comportamento aparece. Isso é mais útil do que descrever todos os problemas como efeito da última versão.
+
+Para decidir se vale trocar o sistema de um portátil, o [guia de Windows e SteamOS em PCs portáteis](/noticia/windows-no-handheld-vs-steamos) é um ponto de partida. Ele trata das diferenças entre sistemas, enquanto estas notas resolvem uma pergunta menor e mais imediata: se o seu modelo já está rodando SteamOS, veja em que canal está o ajuste de que você precisa antes de alterar a instalação.
+
+Fontes: [Valve, SteamOS 3.9.10](https://store.steampowered.com/news/app/1675200/view/562550611789219398), [Valve, SteamOS 3.10.3 beta](https://store.steampowered.com/news/app/1675200/view/562550611789219396) e [GamingOnLinux](https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades/).
