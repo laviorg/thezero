@@ -5081,6 +5081,17 @@
       "updated_at": "2026-12-23T11:22:44Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhSgqFfFWjQ",
       "story": "https://www.instagram.com/stories/hello.the.zero/4058449950019147603"
+    },
+    "withering-state-demo-2-steam-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/withering-state-demo-2-steam-brasil",
+      "pr": 989,
+      "commit": "cb487baa27fa8ccc8df610acc6e48c594dcc6bf2",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/withering-state-demo-2-steam-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/withering-state-demo-2-steam-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/withering-state-demo-2-steam-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhStFfYpT0-/",
+      "slug": "withering-state-demo-2-steam-brasil",
+      "updated_at": "2026-12-23T13:11:09Z"
     }
   }
 }
