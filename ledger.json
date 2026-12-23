@@ -5068,6 +5068,17 @@
       "updated_at": "2026-12-23T08:17:55Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhSLgPKlvQI",
       "story": "https://www.instagram.com/stories/hello.the.zero/4058356912462887260"
+    },
+    "steamos-3-9-10-carregador-lento-beta-3-10-3": {
+      "article_url": "https://www.thezero.com.br/noticia/steamos-3-9-10-carregador-lento-beta-3-10-3",
+      "pr": 987,
+      "commit": "c52bebf0b7a49f3a68c28b376d860d8d97d27bd4",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/steamos-3-9-10-carregador-lento-beta-3-10-3.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/steamos-3-9-10-carregador-lento-beta-3-10-3.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/steamos-3-9-10-carregador-lento-beta-3-10-3-story.jpg",
+      "ig": "https://www.instagram.com/p/DhSgojfDfBf/",
+      "slug": "steamos-3-9-10-carregador-lento-beta-3-10-3",
+      "updated_at": "2026-12-23T11:22:21Z"
     }
   }
 }
