@@ -5110,6 +5110,17 @@
       "updated_at": "2026-12-24T05:40:20Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhUeRDwG68B",
       "story": "https://www.instagram.com/stories/hello.the.zero/4059002394248053145"
+    },
+    "lost-in-socks-steam-brasil-demo-coop": {
+      "article_url": "https://www.thezero.com.br/noticia/lost-in-socks-steam-brasil-demo-coop",
+      "pr": 993,
+      "commit": "fc637ebd03521fcf940548437ddfb150b425ae50",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/lost-in-socks-steam-brasil-demo-coop.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/lost-in-socks-steam-brasil-demo-coop.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/lost-in-socks-steam-brasil-demo-coop-story.jpg",
+      "ig": "https://www.instagram.com/p/DhUnIkElOQN/",
+      "slug": "lost-in-socks-steam-brasil-demo-coop",
+      "updated_at": "2026-12-24T06:57:38Z"
     }
   }
 }
