@@ -5149,6 +5149,17 @@
       "updated_at": "2026-12-24T09:48:58Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhU6uHem-rI",
       "story": "https://www.instagram.com/stories/hello.the.zero/4059127529680331337"
+    },
+    "back-in-time-operation-amber-demo-steam-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/back-in-time-operation-amber-demo-steam-brasil",
+      "pr": 996,
+      "commit": "c7d4288fc334fc382a6e5caeb1cf165626d0ba46",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/back-in-time-operation-amber-demo-steam-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/back-in-time-operation-amber-demo-steam-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/back-in-time-operation-amber-demo-steam-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhVFGq6Dxnh/",
+      "slug": "back-in-time-operation-amber-demo-steam-brasil",
+      "updated_at": "2026-12-24T11:19:33Z"
     }
   }
 }
