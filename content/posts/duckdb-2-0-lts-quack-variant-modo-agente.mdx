@@ -1,50 +1,51 @@
 ---
-title: "DuckDB 2.0 LTS vira servidor, ganha modo agente e lê arquivos em segundo plano"
-seoTitle: "DuckDB 2.0 LTS: servidor, modo agente e I/O assíncrono"
-seoDescription: "DuckDB 2.0.0 LTS chega com modo cliente-servidor via protocolo Quack, I/O assíncrono, tipo VARIANT, triggers e modo agente na CLI. Suporte até outubro de 2027."
-excerpt: 'Maior leva de novidades do banco analítico: quase 20 mil commits desde a versão 1.5. Como LTS, o 2.0 tem suporte garantido até pelo menos outubro de 2027.'
+title: "DuckDB 2.0 LTS ganha modo servidor e modo agente: o que muda na migração"
+seoTitle: "DuckDB 2.0 LTS: modo servidor, agente e migração"
+seoDescription: "Veja como a linha DuckDB 2.0 trata arquivos antigos, consultas Parquet e modo servidor, e o que o primeiro patch muda para quem vai migrar."
+excerpt: "A linha 2.0 mantém o banco local, melhora a leitura de arquivos e amplia o uso em rede. O patch 2.0.1 corrigiu problemas relevantes para bases antigas."
 category: tecnologia
 subcategory: infraestrutura
 format: noticia
 date: "2026-10-24T08:10:04-03:00"
+updated: "2026-12-24T09:28:00-03:00"
 featured: false
 kicker: "Tecnologia · banco de dados"
 author: "nicholas"
 cover: "/images/posts/duckdb-2-0-lts-quack-variant-modo-agente/cover.jpg"
-coverAlt: "Pato cinnamon teal macho, de plumagem marrom-avermelhada, sobre uma pedra em área alagada. Imagem ilustrativa: a versão 2.0 do DuckDB leva o nome da espécie"
-coverCredit: "USFWS Pacific Region / Flickr (domínio público)"
+coverAlt: "Pato cinnamon teal, espécie que dá nome ao DuckDB 2.0, com plumagem avermelhada e penas azuis e verdes sobre a água."
+coverCredit: "Tom Koerner / USFWS (domínio público)."
+coverSource: "https://www.fws.gov/media/cinnamon-teal-1"
+cover_source: "real"
 ---
 
-O **DuckDB**, banco de dados analítico que roda dentro do próprio programa, sem servidor separado, ganhou no dia 21 de outubro sua versão **2.0.0 LTS**, batizada de **Cinnamon Teal** em homenagem a uma espécie de pato das Américas. Segundo o [anúncio oficial](https://duckdb.org/2026/10/21/announcing-duckdb-200), é a maior leva de novidades da história do projeto: quase 20 mil commits desde a versão 1.5. Por ser LTS, o 2.0 terá suporte até pelo menos **outubro de 2027**.
+O **DuckDB 2.0.0 LTS** saiu em 21 de outubro de 2026 com leitura assíncrona, melhorias para o uso como servidor e um modo de terminal pensado para agentes de código. O [anúncio da versão](https://duckdb.org/2026/10/21/announcing-duckdb-200) a chama de **Cinnamon Teal**, o nome comum do pato *Spatula cyanoptera*. O [registro da versão no GitHub](https://github.com/duckdb/duckdb/releases/tag/v2.0.0) usa o nome **Cyanoptera** para a mesma espécie. O projeto promete suporte à linha 2.0 até pelo menos outubro de 2027. Desde a publicação original desta matéria, a equipe também lançou o primeiro patch da série, o 2.0.1.
 
-## De embutido a servidor
+Na prática, a decisão não é trocar o modo local por um servidor. A novidade é poder manter o banco embutido onde funciona bem e testar outro arranjo onde compartilhar os dados é mais importante. Para quem já guarda arquivos no formato do DuckDB, a pergunta anterior a qualquer teste de desempenho é outra: quais versões precisam continuar abrindo esses arquivos?
 
-Desde o primeiro commit, em 2018, o DuckDB sempre foi um banco em processo: ele roda dentro do aplicativo que o chama. O 2.0 consolida o **protocolo Quack**, que permite rodar o DuckDB num esquema tradicional de cliente-servidor, e estreia o comando `CONNECT`, que aponta a sessão para um banco remoto em uma linha. O comando também funciona com PostgreSQL e MySQL, e um novo otimizador empurra a consulta para o servidor remoto em vez de puxar as tabelas pela rede. Na CLI, os atalhos `-serve` e `-connect` sobem um par servidor-cliente direto do terminal.
+## Quack não torna o servidor obrigatório
 
-## Leitura em segundo plano e JSON turbinado
+Quando usado localmente, o DuckDB roda dentro do processo que o chama. Um script de análise pode abrir o banco ou consultar arquivos sem manter um servidor separado. O [protocolo Quack](https://duckdb.org/2026/10/21/announcing-duckdb-200) surgiu na versão 1.5.3; na 2.0, o projeto relata melhorias de desempenho e estabilidade na comunicação entre clientes e servidores. O comando `CONNECT` foi introduzido para conectar e mudar a sessão para um banco remoto, com suporte também a integrações como PostgreSQL e MySQL. O [Heise](https://www.heise.de/en/news/DuckDB-2-0-0-New-LTS-release-boosts-performance-and-detects-AI-agents-11501761.html) descreve a versão como um avanço do modo servidor, não como o fim do banco embutido.
 
-O 2.0 introduz **I/O assíncrono** na leitura de arquivos Parquet, CSV e do formato nativo. A camada de leitura passa a escalar de forma independente do processamento da consulta, com várias requisições em voo ao mesmo tempo, o que acelera de forma sensível consultas sobre armazenamento de objetos, como `s3://`.
+Uma equipe que distribui cópias do mesmo arquivo pode comparar dois fluxos: manter a geração local e compartilhar apenas a saída, ou manter uma base central e permitir consultas remotas. Com o primeiro, cada analista decide quando importar seu próximo lote. Com o segundo, a equipe precisa combinar quem administra os acessos e quando os dados mudam. O protocolo facilita a conexão, mas isso não cria uma política de permissões nem substitui rotinas de cópia e recuperação.
 
-O tipo **VARIANT**, que guarda dados semiestruturados como JSON sem virar texto puro, vira cidadão de primeira classe. Introduzido na versão 1.5, ele agora detecta a estrutura comum dos dados e a fragmenta para comprimir bem e executar rápido, de ponta a ponta, inclusive na leitura e escrita de Parquet.
+## O que muda na leitura, no JSON e no terminal
 
-## Modo agente na CLI
+A leitura assíncrona permite que o motor mantenha várias operações de entrada em andamento enquanto processa a consulta. Isso vale para Parquet, CSV sem compressão em UTF-8 e o formato nativo, segundo a publicação do lançamento. É especialmente relevante com armazenamento de objetos, onde o tempo de resposta de cada leitura pode pesar. Em um notebook com arquivos locais pequenos, não se deve assumir o mesmo ganho. O primeiro teste útil é repetir a consulta em um conjunto real, comparar tempo, uso de memória e espaço temporário e conferir se o resultado é o mesmo.
 
-Agentes de código como Claude Code, Codex e Cursor já dirigem a CLI do DuckDB no lugar do usuário. A CLI do 2.0 percebe quando está sendo operada por um agente e troca para o **modo agente**: tabelas em Markdown compacto, aviso claro de resultado truncado, consultas desgovernadas interrompidas mais cedo e erros em JSON. Consultas longas informam o custo previsto antes de rodar. Nos testes da equipe com o benchmark TPC-H, o modo agente cortou em 59% o volume de saída que o modelo precisava ler.
+O tipo `VARIANT` já existia na linha 1.5. A versão 2.0 amplia a integração para trabalhar com dados de estrutura variável, inclusive na leitura e escrita do tipo em Parquet. Um uso é guardar eventos de origens diferentes que têm alguns campos em comum e outros opcionais. Isso não torna o tipo uma escolha automática para campos estáveis: se todos os registros devem ter data, valor e um identificador, colunas com tipos definidos ainda deixam esse contrato mais claro para quem vai analisar a base.
 
-## SQL novo por dentro e por fora
+No terminal, o modo agente usa tabelas compactas em Markdown, indica quando a saída foi cortada e devolve erros em JSON. No teste TPC-H da própria equipe, o modelo precisou ler 59% menos conteúdo da saída, conforme reproduzido pelo [Heise](https://www.heise.de/en/news/DuckDB-2-0-0-New-LTS-release-boosts-performance-and-detects-AI-agents-11501761.html). Isso não significa que toda consulta rode 59% mais rápido. O indicador compara o volume enviado ao modelo. A linha 2.0 também traz triggers e adota como padrão o novo analisador de SQL, mudanças que vale conferir se o fluxo tem extensões ou sintaxe herdada de outra versão.
 
-O parser herdado do PostgreSQL, presente desde 2018, sai de cena. O novo parser **PEG**, estreado como opção na 1.5, vira o padrão e permite que extensões pendurem sintaxe nova na gramática, com mensagens de erro que indicam a posição exata do problema. Extensões também ganham a **C API v2** e a possibilidade de repositórios próprios: uma organização pode hospedar e assinar suas extensões com chaves RSA e instalá-las como se fossem oficiais.
+## O patch de novembro muda a decisão de migração
 
-No SQL em si, chegam **triggers** com `BEFORE` e `AFTER`, por linha ou por instrução, com tabelas de transição e `MERGE` no corpo, úteis para auditoria e para manter visões materializadas de forma incremental. A leva inclui ainda `NEAREST` para buscas de similaridade por vetor, CTEs que modificam dados, esquemas aninhados e funções de mutação de JSON.
+O [DuckDB 2.0.1](https://duckdb.org/2026/11/20/announcing-duckdb-201) saiu em 20 de novembro de 2026. Entre as correções, o projeto relata que a 2.0.0 podia deixar de retornar linhas com `NULL` ao filtrar certas tabelas gravadas na série 1.x. O patch também ajusta o comportamento de `MERGE` e `UPDATE ... FROM` em consultas com várias correspondências. Para quem tem consultas usadas em relatórios, esses pontos valem mais do que abrir o arquivo e verificar que a aplicação iniciou. Compare totais, contagens de registros nulos e resultados de junções com a versão que você já usa. Se uma atualização puder encontrar mais de uma origem por linha, revise essa consulta em vez de confiar que as versões escolhem o mesmo valor.
 
-## Migração pede cuidado
-
-A equipe lista quebras de compatibilidade pequenas, mas reais. A principal é o **formato de armazenamento**: arquivos criados pelo 2.0 não abrem em versões anteriores, embora o 2.0 leia e escreva arquivos antigos sem apagá-los para as versões velhas. Quem tem produção crítica deve testar num sistema paralelo e pode preferir esperar o primeiro patch, previsto para novembro. A sintaxe antiga de lambda com seta simples sai do padrão, o build passa a exigir compilador **C++17** e o macOS em Intel começa um desligamento gradual. As linhas antigas seguem vivas na transição: o 1.4 tem suporte até 17 de novembro de 2026 e o 1.5 foi estendido até março de 2027.
+A direção da compatibilidade importa. A equipe diz que a 2.0 lê e escreve arquivos existentes, mas versões anteriores à 2.0 não abrem arquivos criados no novo formato. Para poder voltar, mantenha uma cópia intacta e verifique se ela abre no ambiente anterior. Confira também o [calendário oficial](https://duckdb.org/release%5Fcalendar): o suporte da 1.4 terminou em novembro de 2026, enquanto a 1.5 foi estendida até março de 2027. São prazos de manutenção, não datas em que os arquivos deixam de funcionar.
 
 ## O que isso significa no Brasil
 
-O DuckDB é gratuito, de código aberto e virou ferramenta corriqueira de analistas e cientistas de dados por rodar no próprio notebook, sem servidor nem conta de nuvem. Para times brasileiros que cruzam planilhas e arquivos Parquet localmente, o 2.0 melhora exatamente os dois pontos que pesam no dia a dia: leitura mais rápida de arquivos grandes e um caminho simples para compartilhar o banco em rede quando a equipe cresce. Como o processamento acontece na sua máquina, memória é o primeiro gargalo. O guia [16 GB ou 32 GB de RAM em 2026: o que muda de verdade](https://www.thezero.com.br/noticia/ram-16-ou-32-gb-2026) mostra onde cada configuração começa a sufocar.
+Quem trabalha com dados públicos, planilhas de vendas ou arquivos Parquet pode continuar com o [motor de código aberto no próprio computador](https://duckdb.org/why_duckdb), sem pagar licença nem contratar servidor para rodar a primeira consulta. Isso não torna toda operação gratuita: manter arquivos grandes em armazenamento remoto ou servir várias pessoas traz custos e trabalho de administração. Antes de mudar a arquitetura, escolha uma carga que a equipe reconhece, como uma consolidação de planilhas mensais, e compare a saída com a que já usa para tomar decisões.
 
-<Rule>
-O DuckDB 2.0.0 LTS Cinnamon Teal chegou em 21/10 com protocolo Quack para modo cliente-servidor, I/O assíncrono, tipo VARIANT integrado, modo agente na CLI, triggers e um novo parser SQL extensível. O suporte vai até pelo menos outubro de 2027; arquivos criados no 2.0 não abrem em versões anteriores.
-</Rule>
+Se o teste for com dados de outra equipe, combine também o que pode ser copiado para o notebook. Usar o DuckDB localmente evita mandar consultas a um servidor por padrão, mas não altera as regras de acesso aos dados nem dispensa cuidado com arquivos temporários.
+
+O [guia de desempenho do DuckDB](https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads) explica que o motor pode usar disco para etapas que não cabem na memória, embora nem todas as consultas se comportem da mesma forma. Nos testes da equipe, vale observar memória e espaço livre juntos. Nosso [guia sobre 16 GB ou 32 GB de RAM](/noticia/ram-16-ou-32-gb-2026) ajuda a dimensionar a máquina. Se o fluxo atual já roda bem no notebook, o modo servidor pode esperar. Se sua maior dor é conciliar arquivos diferentes circulando em cada área, vale testar o acesso central em paralelo, sem abandonar a cópia que mantém o trabalho andando.
