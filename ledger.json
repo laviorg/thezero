@@ -5217,6 +5217,17 @@
       "updated_at": "2026-12-25T09:38:43Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhXeVJvkbYd",
       "story": "https://www.instagram.com/stories/hello.the.zero/4059847116949142203"
+    },
+    "liedoku-demo-steam-navegador-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/liedoku-demo-steam-navegador-brasil",
+      "pr": 1005,
+      "commit": "0cd20f16c8baa005665f930ec255377569d6d357",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/liedoku-demo-steam-navegador-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/liedoku-demo-steam-navegador-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/liedoku-demo-steam-navegador-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhXpX1AlimZ/",
+      "slug": "liedoku-demo-steam-navegador-brasil",
+      "updated_at": "2026-12-25T11:14:52Z"
     }
   }
 }
