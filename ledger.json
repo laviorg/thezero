@@ -5178,6 +5178,17 @@
       "updated_at": "2026-12-25T05:33:41Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhXCSysEV_i",
       "story": "https://www.instagram.com/stories/hello.the.zero/4059723797608365370"
+    },
+    "raiden-fighters-remix-collection-steam-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/raiden-fighters-remix-collection-steam-brasil",
+      "pr": 1002,
+      "commit": "79064d29d148ffc78ec45204ed7e56d220736ce1",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/raiden-fighters-remix-collection-steam-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/raiden-fighters-remix-collection-steam-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/raiden-fighters-remix-collection-steam-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhXLhq9m6-B/",
+      "slug": "raiden-fighters-remix-collection-steam-brasil",
+      "updated_at": "2026-12-25T06:54:07Z"
     }
   }
 }
