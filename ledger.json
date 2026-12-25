@@ -5191,6 +5191,17 @@
       "updated_at": "2026-12-25T06:54:30Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhXLjTAFpt1",
       "story": "https://www.instagram.com/stories/hello.the.zero/4059764492515123078"
+    },
+    "short-fuse-demo-steam-brasil": {
+      "article_url": "https://www.thezero.com.br/noticia/short-fuse-demo-steam-brasil",
+      "pr": 1003,
+      "commit": "e66446a22f28d8eac3b900c874b955d013e3b2ef",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/short-fuse-demo-steam-brasil.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/short-fuse-demo-steam-brasil.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/short-fuse-demo-steam-brasil-story.jpg",
+      "ig": "https://www.instagram.com/p/DhXVFbQHYuL/",
+      "slug": "short-fuse-demo-steam-brasil",
+      "updated_at": "2026-12-25T08:17:40Z"
     }
   }
 }
