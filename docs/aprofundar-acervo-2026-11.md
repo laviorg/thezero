@@ -346,7 +346,7 @@ O corpo já cumpre o padrão (800+ palavras, 2+ fontes, ângulo BR). Falta um li
 | 44 | `meta-enterprise-platform-desai-mongodb` | noticia | 1053 | 5 | não | 0 | 2026-09-28 | sem link para guia | pendente |
 | 45 | `bill-gates-acordo-ia-nuclear-kill-switch` | noticia | 1368 | 5 | não | 0 | 2026-09-27 | sem link para guia | pendente |
 | 46 | `china-rtx-pro-5500-alibaba-bytedance` | noticia | 974 | 4 | não | 0 | 2026-09-27 | sem link para guia | pendente |
-| 47 | `muse-charm-5g-sem-preco-v0` | noticia | 1306 | 6 | não | 0 | 2026-09-24 | sem link para guia | pendente |
+| 47 | `muse-charm-5g-sem-preco-v0` | noticia | 1175 | 6 | sim | 0 | 2026-09-24 | 1306 palavras (excede 1200); sem link para guia | feito; PR #1024 |
 | 48 | `ray-ban-meta-audio-sem-camera-us-349` | noticia | 929 | 5 | não | 0 | 2026-09-24 | sem link para guia | pendente |
 | 49 | `tiktok-tira-79-mi-videos-eca-digital` | noticia | 1354 | 8 | não | 0 | 2026-09-23 | sem link para guia | pendente |
 | 50 | `microsoft-desmonta-eviltokens` | noticia | 1142 | 6 | não | 0 | 2026-09-22 | sem link para guia | pendente |
