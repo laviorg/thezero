@@ -1,0 +1,63 @@
+---
+title: "LibreOffice 26.8.4 corrige PDF com fontes duplicadas e falhas de impressão"
+seoTitle: "LibreOffice 26.8.4 corrige exportação de PDF e impressão"
+seoDescription: "A versão corrige 37 bugs, incluindo PDFs maiores por fontes duplicadas. Veja como atualizar o LibreOffice e conferir seus arquivos."
+excerpt: "A atualização corrige 37 bugs. Dois deles afetavam o PDF: fontes embutidas duas vezes e o sumiço da caixa de caractere sem fonte."
+category: aplicativos
+subcategory: produtividade
+kicker: "Software · Escritório"
+author: "nicholas"
+format: noticia
+featured: false
+date: "2026-12-27T00:12:00-03:00"
+updated: "2026-12-27T00:12:00-03:00"
+cover: "/images/posts/libreoffice-26-8-4-pdf-fontes-duplicadas-impressao/cover.jpg"
+coverAlt: "Capturas das barras de ferramentas de Writer, Calc, Impress e Draw, nas cores azul, verde, laranja e amarelo"
+coverCredit: "The Document Foundation · CC BY-SA 3.0 · arquivo"
+coverSource: "https://blog.documentfoundation.org/blog/2026/08/26/libreoffice-26-8/"
+cover_source: real
+---
+
+A The Document Foundation liberou o **LibreOffice 26.8.4** com 37 correções em relação à versão 26.8.3. Uma delas resolve um erro que fazia certos PDFs exportados pelo programa ocuparem perto do dobro do espaço esperado pela equipe. A causa, segundo a fundação, era a inclusão das mesmas fontes duas vezes no arquivo. Outra correção faz voltar a caixa que identifica um caractere quando nenhuma fonte instalada consegue exibi-lo.
+
+A [nota oficial](https://blog.documentfoundation.org/blog/2026/12/22/libreoffice-26-8-4/) saiu em 22 de dezembro e recomenda que todos os usuários atualizem. O [Linuxiac](https://linuxiac.com/libreoffice-26-8-4-released-with-37-bug-fixes-pdf-export-improvements/) também destaca as duas regressões de PDF e problemas na impressão. A imagem de capa é uma captura de divulgação da família 26.8, com as barras de ferramentas de quatro aplicativos. Ela mostra a interface da série, não o resultado do conserto de dezembro.
+
+## Por que o mesmo documento podia sair como um PDF maior
+
+Um arquivo do Writer e o PDF que sai dele não guardam as mesmas informações do mesmo jeito. No documento editável, o aplicativo organiza estilos, referências a fontes e o conteúdo das páginas para permitir mudanças depois. O PDF é uma saída destinada à leitura ou impressão. Na exportação, incluir os dados das fontes ajuda a manter a aparência do documento no computador de outra pessoa, mesmo que ela não tenha todas as fontes instaladas.
+
+O problema não era a existência dessas fontes no PDF. O [registro de mudanças da versão](https://whatsnew.libreoffice.org/26.8.4/) identifica uma duplicação na hora de embuti-las. Duas cópias não fazem uma letra aparecer duas vezes na página, mas ocupam espaço. A regressão podia passar despercebida se a pessoa olhasse apenas a primeira página e não comparasse o tamanho do arquivo com o de uma exportação anterior.
+
+Não trate o dobro citado pela fundação como promessa de reduzir qualquer PDF pela metade. Um relatório com muitas imagens pode continuar grande depois da atualização, pois o erro em questão é sobre fontes. Para testar o efeito no seu caso, exporte o mesmo documento sem mudar imagens ou opções de qualidade e compare os dois tamanhos. Não altere o arquivo de origem só para conseguir um número menor. Abra o PDF novo num leitor separado, confira se o número de páginas continua como esperado e olhe as partes em que uma mudança visual custaria tempo, como tabelas que atravessam páginas.
+
+## A caixa de caractere ausente volta a aparecer
+
+Quando nenhuma fonte instalada consegue desenhar determinado caractere, uma caixa no lugar dele sinaliza que falta algo. Na regressão da série 26.8, esse contorno podia sumir no PDF. Onde deveria haver uma caixa, a pessoa que recebe o arquivo pode interpretar o espaço vazio como parte do texto. O 26.8.4 volta a desenhar o marcador na exportação.
+
+A atualização não instala automaticamente a fonte de que o documento precisa, nem recupera por conta própria o símbolo pretendido. Se a caixa aparecer na exportação nova, confira o trecho no documento original e veja se a fonte escolhida realmente tem o caractere. Isso importa, por exemplo, em uma lista que combina nomes em alfabetos diferentes ou em fórmulas que misturam letras e símbolos. Troque a fonte do trecho por uma que tenha os caracteres necessários antes de enviar o PDF, em vez de apagar um sinal que pode fazer parte do conteúdo.
+
+## Impressão e exportação exigem conferências diferentes
+
+Entre os itens da lista oficial estão um erro do Draw que imprimia todos os objetos em vez de limitar a saída à seleção e outro em que o tamanho do papel retornava ao valor anterior depois de abrir as propriedades da impressora. São correções distintas daquelas feitas no arquivo PDF. Um PDF visualmente correto não prova que o aplicativo selecionou a bandeja, as páginas ou os objetos esperados quando se imprime diretamente.
+
+Para um trabalho em papel A4, confira o tamanho e as páginas na janela de impressão antes de mandar o lote. Se buscava só a seleção de um desenho, teste a seleção numa única folha antes de repetir o processo. Para entregar um PDF por e-mail, priorize a revisão no leitor. Aquilo que importa é o arquivo que a outra pessoa vai abrir, e não apenas a aparência do documento original na sua tela.
+
+## Como atualizar e o que fazer com os PDFs antigos
+
+A [página de download em português do Brasil](https://pt-br.libreoffice.org/baixe-ja/libreoffice-novo/) lista a versão para Windows, macOS e Linux. No Windows, a família 26.8 exige Windows 10 ou mais recente. No macOS, escolha o pacote de acordo com o processador do Mac. No Linux, se você recebe o LibreOffice pelo sistema, confira a versão na fonte de pacotes que já usa. O lançamento da fundação não prova que todos os repositórios ofereceram o pacote na mesma hora. Segundo a fundação, a família 26.2 encerrou o suporte em 30 de novembro; a 26.8 é a única família com suporte nesta data.
+
+Os PDFs que você já enviou não são reescritos pelo instalador. Se um arquivo antigo saiu grande demais ou não mostra um caractere importante, volte ao original, exporte uma cópia nova e revise antes de substituir a que foi compartilhada. Se o documento antigo já tinha saído correto e atende ao limite de tamanho de quem o recebe, não há motivo para reexportar o arquivo só porque o editor mudou de versão.
+
+Em trabalho de equipe, é útil separar a cópia que ainda será editada da versão que já saiu como PDF. Se for usar nuvem para passar o arquivo a alguém, nosso [guia de Drive, OneDrive e iCloud](/noticia/nuvem-gratis-drive-onedrive-icloud) compara espaço e compartilhamento. A atualização muda como o PDF será gerado daqui em diante. Preservar o original dá a você a opção de reproduzir a entrega, se precisar corrigir uma fonte ou fazer outra exportação.
+
+## Antes de trocar o programa em um computador de trabalho
+
+Se o computador é gerenciado pela empresa ou escola, a página em português continua útil para conferir a versão atual, mas a troca depende de como aquele equipamento recebe software. Dá para separar a verificação da instalação: abra o menu de ajuda do LibreOffice e veja qual versão está em uso. Se o documento precisa sair antes que seja possível atualizar, teste a exportação e confirme o limite de tamanho com o destino. Fazer uma cópia reduzida antes de conferir o resultado pode trocar um problema de tamanho por outro de legibilidade. Gráficos e tabelas são os primeiros lugares em que esse custo aparece.
+
+## Fontes
+
+- [The Document Foundation: lançamento do LibreOffice 26.8.4](https://blog.documentfoundation.org/blog/2026/12/22/libreoffice-26-8-4/)
+- [LibreOffice: lista de mudanças da versão](https://whatsnew.libreoffice.org/26.8.4/)
+- [LibreOffice: página de download no Brasil](https://pt-br.libreoffice.org/baixe-ja/libreoffice-novo/)
+- [Linuxiac: cobertura das correções de impressão e PDF](https://linuxiac.com/libreoffice-26-8-4-released-with-37-bug-fixes-pdf-export-improvements/)
+- [The Document Foundation: captura publicada no lançamento da série 26.8, CC BY-SA 3.0](https://blog.documentfoundation.org/blog/2026/08/26/libreoffice-26-8/). Capa redimensionada e convertida de PNG para JPEG, disponível sob a [mesma licença](https://creativecommons.org/licenses/by-sa/3.0/).
