@@ -5357,6 +5357,17 @@
       "updated_at": "2026-12-27T08:28:47Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dhcf68rlWwQ",
       "story": "https://www.instagram.com/stories/hello.the.zero/4061261474399363020"
+    },
+    "solar-orbiter-venus-inclinacao-polos-sol": {
+      "article_url": "https://www.thezero.com.br/noticia/solar-orbiter-venus-inclinacao-polos-sol",
+      "pr": 1020,
+      "commit": "3efda597cc99895f5e84fb4908086b70fdd00090",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/solar-orbiter-venus-inclinacao-polos-sol.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/solar-orbiter-venus-inclinacao-polos-sol.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/solar-orbiter-venus-inclinacao-polos-sol-story.jpg",
+      "ig": "https://www.instagram.com/p/DhcqybBngBv/",
+      "slug": "solar-orbiter-venus-inclinacao-polos-sol",
+      "updated_at": "2026-12-27T10:03:28Z"
     }
   }
 }
