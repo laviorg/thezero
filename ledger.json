@@ -5331,6 +5331,17 @@
       "updated_at": "2026-12-27T05:36:07Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhcMKzdFn5B",
       "story": "https://www.instagram.com/stories/hello.the.zero/4061174588981247741"
+    },
+    "libreoffice-26-8-4-pdf-fontes-duplicadas-impressao": {
+      "article_url": "https://www.thezero.com.br/noticia/libreoffice-26-8-4-pdf-fontes-duplicadas-impressao",
+      "pr": 1018,
+      "commit": "26145ace74247645080aee0fd122f841b00daa5e",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/libreoffice-26-8-4-pdf-fontes-duplicadas-impressao.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/libreoffice-26-8-4-pdf-fontes-duplicadas-impressao.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/libreoffice-26-8-4-pdf-fontes-duplicadas-impressao-story.jpg",
+      "ig": "https://www.instagram.com/p/DhcWGiIjovP/",
+      "slug": "libreoffice-26-8-4-pdf-fontes-duplicadas-impressao",
+      "updated_at": "2026-12-27T07:02:41Z"
     }
   }
 }
