@@ -310,7 +310,7 @@ O corpo já cumpre o padrão (800+ palavras, 2+ fontes, ângulo BR). Falta um li
 | 8 | `epic-games-launcher-ia-linux` | noticia | 809 | 2 | não | 7 | 2026-10-14 | sem link para guia | pendente |
 | 9 | `pinball-fx-vr-chega-steam` | noticia | 812 | 4 | não | 7 | 2026-10-14 | sem link para guia | pendente |
 | 10 | `amazon-kindle-2026-tela-plana-aluminio` | noticia | 1038 | 5 | não | 5 | 2026-10-01 | sem link para guia | pendente |
-| 11 | `asus-googlebook-14-analise-hardware-software` | noticia | 1355 | 6 | não | 4 | 2026-10-15 | sem link para guia | pendente |
+| 11 | `asus-googlebook-14-analise-hardware-software` | noticia | 1161 | 5 | sim | 4 | 2026-10-15 | 1355 palavras (excede 1200) | feito; PR #1023 |
 | 12 | `qualcomm-vence-arm-processo-usd-2-indenizacao` | noticia | 817 | 3 | não | 3 | 2026-10-14 | sem link para guia | pendente |
 | 13 | `ace-combat-8-hoje` | noticia | 819 | 8 | não | 3 | 2026-10-02 | sem link para guia | pendente |
 | 14 | `reddit-encerra-rss-bloqueia-old-reddit` | noticia | 849 | 5 | não | 3 | 2026-09-30 | sem link para guia | pendente |
