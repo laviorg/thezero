@@ -1,7 +1,7 @@
 ---
-title: "O Reddit marca o fim dos feeds RSS para 13 de novembro e restringe o Old Reddit a contas ativas nos últimos seis meses"
-seoTitle: "Reddit encerra feeds RSS e restringe Old Reddit a contas ativas"
-excerpt: "O Reddit encerra suporte a feeds RSS em 13 de novembro, fecha a API pública até março de 2027 e barra novos usuários no Old Reddit contra scraping de IA."
+title: "O Reddit desligou o RSS em 13 de novembro: o que parou de funcionar"
+seoTitle: "Reddit desligou o RSS; Old Reddit exige login e API fecha em 2027"
+excerpt: "Os feeds .rss do Reddit passaram a responder 404 depois de 13 de novembro. Old Reddit exige login e novas chaves de API fecharam em outubro."
 category: aplicativos
 subcategory: servicos-digitais
 date: "2026-09-30T18:08:00-03:00"
@@ -13,55 +13,64 @@ coverAlt: "Ícone do aplicativo Reddit exibido em tela de smartphone com pixels 
 coverCredit: "Brett Jordan / Unsplash"
 ---
 
-O Reddit marca o fim dos feeds RSS para 13 de novembro e restringe o Old Reddit a contas ativas nos últimos seis meses.
+O Reddit desligou os feeds RSS em **13 de novembro de 2026**, como havia anunciado em setembro, e a mudança já aparece em qualquer teste: a URL `https://www.reddit.com/r/brasil/.rss` responde **404** nesta consulta de 27 de dezembro, com um arquivo Atom de erro no lugar do feed, cujo título é "Not Found". O **Old Reddit** também deixou de abrir para quem não tem conta. Para quem acompanhava comunidades em leitor de notícias, a alternativa que a própria empresa indicou é a interface padrão ou o aplicativo.
 
-O anúncio oficial foi divulgado nesta quarta-feira (30 de setembro de 2026) nas comunidades [r/modnews](https://www.reddit.com/r/modnews/) e [r/redditdev](https://www.reddit.com/r/redditdev/), com ampla repercussão em veículos de tecnologia como [TechCrunch](https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/), [The Verge](https://www.theverge.com/tech/1002788/old-reddit-ai-scraping) e [Engadget](https://www.engadget.com/2273661/reddit-imposes-new-restrictions-on-old-reddit/). A plataforma justificou as medidas como uma blindagem necessária contra raspagem em larga escala (*scraping*) e tráfego automatizado de robôs de inteligência artificial.
+O anúncio foi divulgado em 30 de setembro de 2026 nas comunidades [r/modnews](https://www.reddit.com/r/modnews/) e [r/redditdev](https://www.reddit.com/r/redditdev/), com repercussão em veículos como [TechCrunch](https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/), [The Verge](https://www.theverge.com/tech/1002788/old-reddit-ai-scraping) e [Engadget](https://www.engadget.com/2273661/reddit-imposes-new-restrictions-on-old-reddit/). A justificativa foi a raspagem em larga escala e o tráfego automatizado de robôs de inteligência artificial.
 
 ![Ícone do aplicativo Reddit exibido em tela de smartphone com pixels visíveis, destacando a cabeça branca do mascote Snoo sobre círculo vermelho-alaranjado dentro de quadrado branco de cantos arredondados, distintivo de notificação vermelho com o número 2 no canto superior direito e a palavra Reddit em letras brancas logo abaixo](/images/posts/reddit-encerra-rss-bloqueia-old-reddit/cover.jpg)
 
 *Brett Jordan / Unsplash. Fotografia em close da tela de um celular exibindo o ícone oficial do aplicativo do Reddit com balão de notificação pendente.*
 
-<Verdict overrated="achar que as mudanças atingem apenas desenvolvedores de bots comerciais" underrated="o encerramento definitivo dos feeds RSS abertos, que deixa leitores de notícias e usuários comuns sem qualquer alternativa oficial fora da interface da plataforma" />
+<Verdict overrated="tratar o fim do RSS como assunto encerrado de setembro" underrated="o efeito prático de perder a última porta aberta para acompanhar comunidades sem conta" />
 
-## O fim do RSS e a ausência de substituto
+## O que já aconteceu, com data
 
-A desativação dos feeds RSS (Really Simple Syndication) está agendada para o dia **13 de novembro de 2026**. Até então, qualquer usuário podia assinar atualizações de subreddits, perfis e discussões adicionando a extensão `.rss` ao final das URLs em leitores como Feedly, Inoreader ou NetNewsWire.
-
-Na mensagem enviada aos moderadores, o Reddit afirmou que o formato virou uma "superfície comum para raspagem em larga escala e abusos automatizados". A empresa reconheceu o valor histórico do protocolo aberto, mas admitiu taxativamente a falta de alternativa para quem consome conteúdo fora das ferramentas de moderação:
+A empresa reconheceu o valor histórico do protocolo e foi direta sobre a falta de substituto para quem consumia conteúdo fora das ferramentas de moderação:
 
 > "Sabemos que o RSS foi uma parte querida da web aberta por muito tempo, e somos gratos a todos que o usaram para se manter conectados ao Reddit. Se você usa RSS para feeds fora de uma comunidade que modera, não há substituto."
 
-Para equipes de moderação que utilizavam canais RSS para receber alertas de novos tópicos ou denúncias, a companhia recomendou a migração para o aplicativo oficial Discord Relay, integrado à sua plataforma interna Devvit.
-
-| Mudança | Data / Prazo | Impacto |
+| Mudança | Data | Situação em 27 de dezembro de 2026 |
 | --- | --- | --- |
-| Fim dos feeds RSS | **13 de novembro de 2026** | Encerramento total de feeds `.rss` e `.atom` em todo o site |
-| Bloqueio a novos pedidos da Data API | **31 de outubro de 2026** | Nenhuma nova chave pública de API será emitida |
-| Remoção de apps não registrados | **12 de janeiro de 2027** | Bloqueio de ferramentas que não responderam ao contato |
-| Encerramento da Data API pública | **Março de 2027** | Fechamento definitivo em favor da Developer Platform (Devvit) |
-| Filtro de acesso ao Old Reddit | Próximos meses | Exige login e uso nos últimos 6 meses (moderadores isentos) |
+| Fim dos feeds RSS | **13 de novembro de 2026** | Feito. Endereços `.rss` respondem 404 |
+| Bloqueio a novas chaves da API pública | **31 de outubro de 2026** | Feito. Não há emissão de chave nova |
+| Programa de migração para o Devvit | **30 de novembro de 2026** | Prazo encerrado |
+| Revogação de apps não registrados | **12 de janeiro de 2027** | Ainda não |
+| Encerramento da API pública legada | **Março de 2027** | Ainda não |
+| Old Reddit só para conta com uso recente | "próximos meses", anunciado em setembro | Login já obrigatório; a exigência de uso nos últimos seis meses entra depois |
 
-## O cerco ao Old Reddit
+Para equipes de moderação que usavam canais RSS como alerta, a recomendação foi migrar para o aplicativo oficial Discord Relay, ligado à plataforma interna Devvit. Moderadores com login ficam isentos da exigência de uso recente do Old Reddit.
 
-Além de extinguir o RSS, o Reddit anunciou que fechará ainda mais o acesso ao **Old Reddit** (`old.reddit.com`), a versão clássica da interface desktop preservada desde os primeiros anos da rede.
+## O que ainda responde
 
-Depois de ter tornado o login obrigatório para navegar na interface antiga no meio do ano, a empresa determinou que, nos próximos meses, apenas contas autenticadas que tenham acessado o Old Reddit nos últimos seis meses poderão continuar utilizando o visual tradicional. Contas recém-criadas ou usuários cadastrados que passarem mais de 180 dias sem abrir a interface antiga perderão o acesso em definitivo. Moderadores ativos com login efetuado ficam isentos dessa exigência de uso recente.
+Um levantamento independente que testa as portas de acesso do Reddit sem conta, atualizado em [27 de dezembro](https://quarralabs.com/reddit-data-access/), encontrou o mesmo resultado em 26 leituras: nenhuma rota oficial devolveu posts. JSON, `api.reddit.com`, Old Reddit e a página normal falharam em todas as tentativas, e os feeds RSS responderam 404. O teste foi feito de duas conexões diferentes, uma residencial e outra de servidor, para separar bloqueio de rede de bloqueio de plataforma.
 
-Segundo comunicado aos moderadores, o acesso aberto e simplificado do Old Reddit facilitava a extração massiva de dados por bots sem carregar scripts pesados de telemetria ou anúncios da interface moderna.
+O que sobrou são arquivos de terceiros. O PullPush respondeu em 22 das 26 leituras, quase sempre com mais de um dia de atraso, e o Arctic Shift em 18, com parte das respostas também defasada. Para acompanhar uma conversa que está acontecendo agora, nenhum dos dois substitui o feed que existia antes.
 
-## Cronograma para desligamento da API pública
+O caminho oficial para automação passou a ser o **Devvit**, ambiente hospedado pela própria Reddit. Ele serve a quem desenvolve dentro da plataforma. Não devolve a um leitor de notícias comum o que o RSS entregava em uma linha de configuração.
 
-O pacote de anúncios estabelece também as datas finais para o ciclo da API pública legada (*Data API*). A transição faz parte do plano da empresa de concentrar toda a automação permitida dentro da **Developer Platform (Devvit)**, um ambiente hospedado pela própria companhia:
+## O que muda para quem lê do Brasil
 
-1. **31 de outubro de 2026**: A empresa deixará de aceitar novas solicitações de acesso à Data API pública.
-2. **30 de novembro de 2026**: Prazo final para inscrição no programa de migração de US$ 1 milhão, que oferece incentivos financeiros de US$ 1.000 para desenvolvedores adaptarem bots essenciais ao Devvit.
-3. **12 de janeiro de 2027**: O Reddit começará a revogar as chaves de acesso de aplicativos e robôs que não foram registrados ou cujos responsáveis não responderam às notificações.
-4. **Março de 2027**: Encerramento formal e desligamento completo da Data API pública legada.
+Quem usava Feedly, Inoreader ou NetNewsWire para seguir subreddits precisa agora de conta e da interface da plataforma. Para jornalistas que monitoravam comunidades como fonte, o custo aparece na rotina: sem feed, o acompanhamento vira visita manual, e a busca por assunto dentro do Reddit depende da página que exige JavaScript.
 
-## O contexto comercial dos dados e o impacto para o usuário
+Para quem modera, o anúncio reservou uma saída: o Discord Relay, ligado ao Devvit, foi indicado como substituto dos alertas que chegavam por RSS. A isenção da exigência de uso recente do Old Reddit vale para moderador com login, não para quem só lê.
 
-As decisões consolidam uma postura cada vez mais protecionista do Reddit em relação ao acervo produzido por seus usuários. Desde sua oferta pública inicial (IPO) e a explosão de grandes modelos de linguagem (LLMs), a rede social transformou seu banco de conversas em ativo comercial valioso, assinando acordos de licenciamento multimilionários com gigantes de inteligência artificial como Google e OpenAI.
+A mudança também encarece a pesquisa acadêmica e o trabalho de quem mantém pequenos projetos. Sem chave nova de API desde outubro e com as antigas caindo até março de 2027, qualquer ferramenta que lia o Reddit por conta própria precisa de contrato comercial ou de um caminho dentro do Devvit.
 
-No balanço financeiro referente ao segundo trimestre, o Reddit registrou um salto de 24% em outras receitas (categoria que inclui o licenciamento de dados para treinamento de modelos), somando US$ 43 milhões no período. Ao cortar acessos abertos via RSS, dificultar a visualização da interface leve e fechar a API pública para agentes externos, a empresa busca forçar agregadores, pesquisadores e concorrentes de IA a contratar feeds comerciais pagos.
+Do lado da empresa, o movimento faz parte de uma estratégia comercial. Desde a abertura de capital e a corrida dos modelos de linguagem, o acervo de conversas virou ativo licenciado para gigantes de inteligência artificial. No balanço do segundo trimestre, a categoria de outras receitas, que inclui licenciamento de dados, cresceu 24% e somou US$ 43 milhões no período, [segundo a CNBC](https://www.cnbc.com/2026/07/30/reddit-rddt-q2-2026-earnings-report.html), com OpenAI e Google como maiores compradores. Fechar as portas gratuitas empurra agregadores e pesquisadores para os feeds pagos.
 
-Para o usuário comum no Brasil e no exterior, o movimento sinaliza mais uma perda sensível na interoperabilidade da internet aberta: quem acompanhava comunidades por leitores de notícias pessoais terá de recorrer à navegação na interface padrão ou aos aplicativos oficiais.
+## O que isso significa
+
+O fim do RSS não é uma notícia de setembro que ficou velha: é uma perda que já está em vigor e que quase ninguém percebeu no dia em que aconteceu. A web aberta perdeu uma dessas facilidades que ninguém valoriza até sumir, o endereço com três letras no fim que transformava qualquer comunidade em uma lista de leituras. Para o leitor brasileiro, o efeito é pequeno no dia a dia e real para quem trabalhava com isso: monitoramento de pauta, pesquisa e projetos pequenos passaram a depender de conta, de interface pesada ou de arquivo de terceiro com atraso.
+
+Vale acompanhar as duas datas que faltam, 12 de janeiro e março de 2027, porque são elas que fecham o cerco para quem ainda usa alguma ferramenta antiga. Quem tem integração com a API pública deve tratar a migração como prazo de calendário, não como possibilidade distante.
+
+*Atualização de 27 de dezembro de 2026: o texto foi reescrito depois que os prazos de setembro venceram. Confirmamos que os feeds `.rss` respondem 404 e incorporamos os testes independentes de acesso sem conta.*
+
+## Fontes
+
+- [TechCrunch: Reddit encerra feeds RSS e acesso à API pública, setembro de 2026](https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots/).
+- [The Verge: as restrições ao Old Reddit, setembro de 2026](https://www.theverge.com/tech/1002788/old-reddit-ai-scraping).
+- [Engadget: novas restrições ao Old Reddit, setembro de 2026](https://www.engadget.com/2273661/reddit-imposes-new-restrictions-on-old-reddit/).
+- [Quarra: o que ainda funciona no Reddit, leituras até 27 de dezembro de 2026](https://quarralabs.com/reddit-data-access/).
+- [CNBC: balanço do segundo trimestre de 2026, receita de licenciamento de US$ 43 milhões](https://www.cnbc.com/2026/07/30/reddit-rddt-q2-2026-earnings-report.html).
+- [Reddit: anúncio aos moderadores em r/modnews](https://www.reddit.com/r/modnews/).
