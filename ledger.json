@@ -5344,6 +5344,17 @@
       "updated_at": "2026-12-27T07:03:03Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhcWHvOnArU",
       "story": "https://www.instagram.com/stories/hello.the.zero/4061218351820432514"
+    },
+    "openttd-16-trens-re-camera-simulacao": {
+      "article_url": "https://www.thezero.com.br/noticia/openttd-16-trens-re-camera-simulacao",
+      "pr": 1019,
+      "commit": "1e8d1b26a2eee74ddca1c105a8178e0d4fe87e81",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openttd-16-trens-re-camera-simulacao.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openttd-16-trens-re-camera-simulacao.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openttd-16-trens-re-camera-simulacao-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhcf5bBjRzS/",
+      "slug": "openttd-16-trens-re-camera-simulacao",
+      "updated_at": "2026-12-27T08:28:20Z"
     }
   }
 }
