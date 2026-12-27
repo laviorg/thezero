@@ -115,7 +115,7 @@ Pedido do Nicholas em 28/11/2026. Objetivo: levar as matérias **indexadas** que
 | 47 | `dune-awakening-ps5-xbox-hoje` | noticia | 737 | 6 | não | 0 | 2026-09-22 | 737 palavras (faltam 63+); sem link para guia | pendente |
 | 48 | `importar-ayaneo-ou-ayn-brasil` | guia | 1087 | 11 | sim | 51 | 2026-09-26 | sem ângulo Brasil/R$ | feito; PR #1021 |
 | 49 | `armazenamento-128-ou-256-gb-celular` | guia | 785 | 3 | sim | 10 | 2026-09-14 | 785 palavras (faltam 15+) | pendente |
-| 50 | `o-que-nao-colar-no-chat-de-ia` | guia | 729 | 3 | sim | 9 | 2026-09-11 | 729 palavras (faltam 71+) | pendente |
+| 50 | `o-que-nao-colar-no-chat-de-ia` | guia | 890 | 5 | sim | 9 | 2026-09-11 | 729 palavras (faltam 71+) | feito; PR #1022 |
 
 
 ### Lote 6 — 03/12/2026
