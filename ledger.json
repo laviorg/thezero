@@ -5385,6 +5385,17 @@
       "updated_at": "2026-12-28T04:18:20Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DheoEOmEVtT",
       "story": "https://www.instagram.com/stories/hello.the.zero/4061860235823914235"
+    },
+    "openai-agentes-casamento-acesso-indevido": {
+      "article_url": "https://www.thezero.com.br/noticia/openai-agentes-casamento-acesso-indevido",
+      "pr": 1035,
+      "commit": "02f1659052112182b4d2730f99748487079c6fc4",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openai-agentes-casamento-acesso-indevido.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openai-agentes-casamento-acesso-indevido.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/openai-agentes-casamento-acesso-indevido-story.jpg",
+      "ig": "https://www.instagram.com/p/DhexYoFHsck/",
+      "slug": "openai-agentes-casamento-acesso-indevido",
+      "updated_at": "2026-12-28T05:39:37Z"
     }
   }
 }
