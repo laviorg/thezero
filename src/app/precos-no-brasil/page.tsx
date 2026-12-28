@@ -110,17 +110,17 @@ export default function BrazilPricesPage() {
 
         <h2>O que chama atenção nesta semana</h2>
         <p>
-          Na loja da Samsung, o Galaxy S26 Ultra de 512 GB está em promoção a R$ 13.099, abaixo do preço de tabela de
-          R$ 13.599, mas acima do modelo de 256 GB, que segue sem desconto a R$ 11.999. O Galaxy S26 de 512 GB continua
-          em promoção (R$ 6.998,89), mais barato que o de 256 GB, a R$ 7.799. O Galaxy S25 de 256 GB está no preço de
-          tabela, a R$ 7.299.
+          Na loja da Samsung, os preços ficaram iguais aos da checagem anterior. O Galaxy S26 Ultra de 512 GB segue em
+          promoção a R$ 13.099, abaixo do preço de tabela de R$ 13.599, mas acima do modelo de 256 GB, que segue sem
+          desconto a R$ 11.999. O Galaxy S26 de 512 GB continua em promoção a R$ 6.998,89, mais barato que o de 256 GB,
+          a R$ 7.799. O Galaxy S25 de 256 GB está no preço de tabela, a R$ 7.299.
         </p>
         <p>
-          Na KaBuM, o PlayStation 5 com leitor de discos voltou ao estoque e entra de novo na tabela, a R$ 5.099 à vista
-          no Pix. O PlayStation 5 Pro continua esgotado e fica de fora. O Switch 2 passou de R$ 4.199 para R$ 4.499, e o
-          Legion Go S com SteamOS, vendido pela Lenovo dentro da KaBuM, passou de R$ 4.995,74 para R$ 6.499. O ROG Xbox
-          Ally X continua vindo da Loja Asus dentro da KaBuM, a R$ 8.499,15. A GeForce RTX 5060 Ti de 16 GB estava
-          esgotada e saiu da tabela. A GeForce RTX 5070 de 12 GB voltou ao estoque e entra a R$ 7.999,99.
+          Na KaBuM, o PlayStation 5 com leitor de discos segue a R$ 5.099 à vista no Pix, e a edição digital segue a
+          R$ 4.599. O Switch 2 continua a R$ 4.499. O ROG Xbox Ally X continua vindo da Loja Asus dentro da KaBuM, a
+          R$ 8.499,15. O Legion Go S com SteamOS estava esgotado e saiu da tabela. A GeForce RTX 5070 de 12 GB passou de
+          R$ 7.999,99 para R$ 7.899,99, e a GeForce RTX 5060 de 8 GB passou de R$ 3.999,99 para R$ 4.199,99, as duas à
+          vista no Pix.
         </p>
 
         <h2>Para ir além</h2>
