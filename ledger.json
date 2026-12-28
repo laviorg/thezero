@@ -5398,6 +5398,17 @@
       "updated_at": "2026-12-28T05:40:02Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhexaKHDr9R",
       "story": "https://www.instagram.com/stories/hello.the.zero/4061901324904443692"
+    },
+    "anatel-pesquisa-satisfacao-chamada-identificada": {
+      "article_url": "https://www.thezero.com.br/noticia/anatel-pesquisa-satisfacao-chamada-identificada",
+      "pr": 1036,
+      "commit": "6a24d8f0fe95542bb7445045c5f9afb8bdc2a4de",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anatel-pesquisa-satisfacao-chamada-identificada.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anatel-pesquisa-satisfacao-chamada-identificada.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anatel-pesquisa-satisfacao-chamada-identificada-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhe-ndCmwRn/",
+      "slug": "anatel-pesquisa-satisfacao-chamada-identificada",
+      "updated_at": "2026-12-28T07:35:13Z"
     }
   }
 }
