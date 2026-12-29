@@ -5495,6 +5495,17 @@
       "updated_at": "2026-12-29T09:29:20Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhhwcrqlaXY",
       "story": "https://www.instagram.com/stories/hello.the.zero/4062741530314404821"
+    },
+    "windows-11-driver-nativo-nvme-ssd": {
+      "article_url": "https://www.thezero.com.br/noticia/windows-11-driver-nativo-nvme-ssd",
+      "pr": 1052,
+      "commit": "65294c2b5c134d877fd5c7ec6ffde68f25fefa44",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/windows-11-driver-nativo-nvme-ssd.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/windows-11-driver-nativo-nvme-ssd.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/windows-11-driver-nativo-nvme-ssd-story.jpg",
+      "ig": "https://www.instagram.com/p/DhiSGWVh1nk/",
+      "slug": "windows-11-driver-nativo-nvme-ssd",
+      "updated_at": "2026-12-29T14:23:10Z"
     }
   }
 }
