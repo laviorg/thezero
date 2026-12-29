@@ -16,24 +16,56 @@ coverCredit: "Coolcaesar / Wikimedia Commons (CC BY-SA 4.0)"
 noindex: true
 ---
 
-A **Nvidia** usou o **GTC Berlin**, evento da empresa na Alemanha, para mostrar sua linha de IA local. O destaque prático é o **DGX Spark de 64 GB**, que começa a chegar às lojas dos parceiros **nesta sexta (23)**, segundo o [blog da Nvidia](https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/). A página do anúncio não traz preços.
+A **Nvidia** usou o **GTC Berlin** para mostrar a linha de IA local. O destaque é o **DGX Spark de 64 GB**, que começou a chegar às lojas dos parceiros em **23 de outubro**, segundo o [blog da Nvidia](https://blogs.nvidia.com/blog/local-ai-gtc-rtx-dgx-spark-station-sync/). O anúncio não trouxe preços — e é justamente aí que a história ficou interessante nas semanas seguintes.
 
 ## DGX Spark: mais memória e clusters
 
-O DGX Spark é a máquina compacta da Nvidia para desenvolvedores que rodam modelos de IA no próprio computador, em Linux. A versão de **64 GB** roda modelos como o Nemotron 3.5 Bolt 74B (24 GB), o Qwen3.8 27B e o Gemma 4 26B-A4B, de acordo com a empresa. Os parceiros que vendem o Spark são Acer, ASUS, Dell, GIGABYTE, HP, Lenovo, MSI e a própria Nvidia.
+O DGX Spark é a máquina compacta da Nvidia para quem roda modelos de IA no próprio computador, em Linux. A versão de **64 GB** roda modelos como o Nemotron 3.5 Bolt 74B (24 GB), o Qwen3.8 27B e o Gemma 4 26B-A4B, segundo a empresa. Os parceiros que vendem o Spark são Acer, ASUS, Dell, GIGABYTE, HP, Lenovo, MSI e a própria Nvidia.
 
-Quando uma máquina não basta, dá para ligar várias pela rede ConnectX-7 e pelo **Nvidia Sync**. Agora o Spark aceita **clusters de até oito unidades** em configuração manual, o que soma **1 TB de memória unificada**, o suficiente, segundo a Nvidia, para modelos como o GLM 5.3. O **Model Launcher**, que baixa o modelo e o contêiner certos para a configuração com poucos cliques, chega ainda em outubro. A atualização de software de outubro traz um assistente de Wi-Fi.
+Quando uma máquina não basta, dá para ligar várias pela rede ConnectX-7 e pelo **Nvidia Sync**. O Spark passou a aceitar **clusters de até oito unidades** em configuração manual, o que soma **1 TB de memória unificada** — suficiente, segundo a Nvidia, para modelos como o GLM 5.3. O **Model Launcher**, que baixa o modelo e o contêiner certos para a configuração, chegou ainda em outubro, junto com um assistente de Wi-Fi.
+
+## O preço subiu antes de o produto chegar
+
+O anúncio não falava de dinheiro porque a Nvidia não vende hardware barato — mas o mercado tratou de definir o número, e ele piorou. Segundo o [XDA Developers](https://www.xda-developers.com/nvidias-64gb-dgx-spark-costs-more-for-half-the-ram-heres-who-its-still-for/), que checou preços na Nvidia Marketplace em **13 de dezembro**, a tabela ficou assim:
+
+- **DGX Spark Founders Edition (128 GB, 4 TB):** US$ 6.950
+- **Asus Ascent GX10 (64 GB, 1 TB):** US$ 5.599
+- **Asus Ascent GX10 (128 GB, 1 TB):** US$ 5.999
+- **Asus Ascent GX10 (128 GB, 4 TB):** US$ 7.999
+- **MSI EdgeXpert (64 GB, 2 TB):** US$ 6.379, em pedido especial
+
+A explicação está na escassez de memória e SSD. O DGX Spark de 128 GB começou a vida em **US$ 3.999**, passou a US$ 4.699 e chegou aos **US$ 6.950** em dezembro. O modelo de 64 GB tem preço sugerido de **US$ 4.999**, mas não há edição Founders: quem monta o produto é o parceiro, e cada um põe o seu adicional.
+
+O efeito prático é contraintuitivo. A versão com metade da memória custa, na prática, mais do que custava a versão completa no lançamento. E a diferença real entre o Spark de 64 GB e o de 128 GB ficou em torno de **US$ 400** nas configurações equivalentes, não nos US$ 2 mil que a diferença de memória sugere.
+
+## Para quem essa máquina ainda faz sentido
+
+O Spark não é um PC com placa de vídeo grande. Ele é um servidor pequeno e silencioso, com memória unificada que a GPU enxerga inteira — o que permite carregar modelos que não cabem numa GPU de consumidor. Quem ajusta modelos abertos, roda inferência com dados que não podem sair do prédio ou testa agentes locais ganha algo que a nuvem não entrega: controle e previsibilidade de custo.
+
+Quem só quer usar um chatbot, por outro lado, não precisa disso. Um notebook com RTX Spark roda modelos menores, custa menos e serve para o dia a dia. A decisão entre os dois é a mesma de sempre: tamanho do modelo e sensibilidade do dado definem o hardware, não o contrário.
+
+A escassez de memória também mudou o cálculo de tempo. Como a DRAM e o SSD subiram de preço por causa da demanda de data centers, esperar "o preço cair" deixou de ser estratégia óbvia: o mercado de componentes está pressionado para cima, e o equipamento que hoje custa US$ 5.599 pode custar mais em três meses.
 
 ## DGX Station e RTX Spark
 
-O **DGX Station**, voltado a equipes, tem **748 GB** de memória e até 20 petaflops de desempenho de IA, e a Nvidia diz que ele atende mais de 30 pessoas com velocidade comparável à de modelos em nuvem. A versão **para Windows** deve sair em **dezembro**, com apoio a aplicativos industriais de empresas como Siemens, Dassault Systèmes e MathWorks. O Station já é vendido por ASUS, Dell, GIGABYTE, HP, MSI, Supermicro e Exxact.
+O **DGX Station**, voltado a equipes, tem **748 GB** de memória e até 20 petaflops de desempenho de IA. A Nvidia diz que ele atende mais de 30 pessoas com velocidade comparável à de modelos em nuvem. A versão **para Windows** estava prevista para **dezembro**, com apoio a aplicativos industriais de Siemens, Dassault Systèmes e MathWorks. O Station já é vendido por ASUS, Dell, GIGABYTE, HP, MSI, Supermicro e Exxact.
 
-O **RTX Spark**, plataforma de notebooks lançada em 16 de outubro, também recebeu novidades, como o aplicativo de agente local Underdog, que roda modelos no próprio aparelho. A Nvidia ainda anunciou o **Recursive Flint**, modelo de código aberto para programar localmente, com pesos publicados no Hugging Face sob licença Apache 2.0.
+O **RTX Spark**, plataforma de notebooks lançada em 16 de outubro, recebeu o aplicativo de agente local **Underdog**, que roda modelos no próprio aparelho. A Nvidia também anunciou o **Recursive Flint**, modelo de código aberto para programar localmente, com pesos no Hugging Face sob licença Apache 2.0.
 
-## O que isso significa no Brasil
+## Por que isso importa no Brasil
 
-O comunicado não cita preço nem venda no Brasil. Para a maioria, o recado é outro: rodar IA localmente significa que os dados ficam na sua máquina, e é por isso que a Nvidia vende a ideia a equipes que lidam com informação sensível. Quem usa IA em nuvem no dia a dia pode começar pelo básico. O guia [O que não colar no chat de IA: senha, documento e dado de cliente](https://www.thezero.com.br/noticia/o-que-nao-colar-no-chat-de-ia) lista o que não deve sair do seu computador, com ou sem hardware novo.
+Nada no anúncio cita preço em reais nem venda no Brasil, e a alta do dólar e a escassez de memória tornam a importação ainda mais cara do que a tabela americana sugere — sem contar imposto e garantia.
+
+Para quem trabalha com dados sensíveis, o argumento da IA local continua de pé: o modelo roda na sua máquina, e nada sai da rede. Mas o custo de entrada subiu justamente quando a proposta ficou mais atraente. Quem não precisa treinar modelo nem rodar 70 bilhões de parâmetros em casa tem alternativas mais baratas — inclusive usar a nuvem com cuidado. O guia [O que não colar no chat de IA: senha, documento e dado de cliente](https://www.thezero.com.br/noticia/o-que-nao-colar-no-chat-de-ia) lista o que não deve sair do seu computador, com ou sem hardware novo.
+
+## O que observar
+
+Três pontos definem se o Spark de 64 GB faz sentido para alguém fora do laboratório. O primeiro é o preço real praticado pelos parceiros, que hoje varia mais de 20% entre configurações parecidas. O segundo é a chegada do DGX Station para Windows, que interessa a quem precisa de muita memória e não quer administrar Linux. O terceiro é o mercado de memória: enquanto DRAM e SSD seguirem escassos, nenhum desses equipamentos vai ficar mais barato.
+
+Nossa leitura: o hardware é bom e o momento é ruim. Quem compra agora paga o preço da escassez, não o preço da tecnologia.
+
+Para quem já trabalha com IA local, o caminho mais sensato é dimensionar pelo modelo que precisa rodar, não pelo número na caixa. Se o seu caso cabe em 64 GB, a versão maior é dinheiro parado; se não cabe, cluster de duas ou três unidades resolve antes de pensar em oito — e o custo de energia e de espaço também entra na conta, coisa que a tabela do dólar não mostra.
 
 <Rule>
-No GTC Berlin, a Nvidia anunciou o DGX Spark de 64 GB, que começa a chegar em 23/10, clusters de até oito unidades com 1 TB de memória, o Model Launcher ainda em outubro e o DGX Station para Windows em dezembro. O anúncio não informa preços nem venda no Brasil.
+No GTC Berlin, a Nvidia anunciou o DGX Spark de 64 GB, que começou a chegar em 23/10, clusters de até oito unidades com 1 TB de memória, o Model Launcher em outubro e o DGX Station para Windows previsto para dezembro. Em dezembro, a versão de 128 GB aparecia por US$ 6.950 e a de 64 GB a partir de US$ 5.599 nos parceiros, por causa da escassez de memória.
 </Rule>
