@@ -1,0 +1,76 @@
+---
+title: "Windows 11 terá driver nativo de NVMe; teste da Microsoft deu 34% mais leituras"
+seoTitle: "Windows 11: driver nativo de NVMe e o ganho de 34%"
+seoDescription: "Microsoft leva suporte nativo a NVMe ao Windows 11 e mediu 34% mais leituras aleatórias no servidor. Veja o que muda, quando chega e o que não esperar."
+excerpt: "A Microsoft vai levar ao Windows 11 o suporte nativo a NVMe que rendeu 34% mais leituras aleatórias no servidor. Veja o que muda e quando chega."
+category: aplicativos
+subcategory: sistemas-operacionais
+format: noticia
+date: "2026-12-29T06:00:00-03:00"
+featured: false
+kicker: "Windows · armazenamento"
+author: "nicholas"
+cover: "/images/posts/windows-11-driver-nativo-nvme-ssd/cover.jpg"
+coverAlt: "Close de um SSD NVMe M.2 instalado sobre uma placa, com o chip controlador em destaque"
+coverCredit: "Foto de Kindel Media / Pexels, imagem ilustrativa"
+cover_source: real
+---
+
+O Windows 11 vai ganhar **suporte nativo a SSDs NVMe**, sem a camada de tradução que existe hoje. A mudança foi confirmada por um engenheiro da Microsoft na conferência **Future of Memory and Storage**, em agosto, e a apresentação só ganhou repercussão em dezembro, quando foi publicada no YouTube. No teste que a empresa usa como referência, o ganho foi de **34% em leituras aleatórias**.
+
+A novidade já existe no **Windows Server 2025** desde dezembro de 2025. A Microsoft diz que levará "o mesmo código, a mesma funcionalidade" para os PCs. Ainda não há data para a versão estável do Windows 11.
+
+## O que muda no caminho dos dados
+
+O Windows tem driver para SSDs NVMe desde o **Windows 8.1**, de 2013. O problema não é o driver existir, e sim o que ele faz no meio do caminho: o sistema ainda usa instruções do padrão **SCSI**, herdado da época dos HDs mecânicos, e o driver precisa traduzir cada comando para o protocolo NVMe antes de entregá-lo à unidade.
+
+Com o suporte nativo, essa tradução deixa de existir. O Windows passa a enviar os comandos direto ao SSD e, de quebra, cada núcleo do processador ganha sua própria fila de pedidos — vários pedidos de leitura e gravação podem andar em paralelo, em vez de disputar a mesma fila. Na arquitetura nova, entram um driver de classe chamado **NVMe Disk** e o **StoreMQ**, a função de múltiplas filas do Storeport.
+
+## De onde vem o número de 34%
+
+O teste da Microsoft usou quatro SSDs corporativos Solidigm D7-PS1010, 128 GB de memória e 16 threads lendo blocos de 4 KB espalhados pelo disco — o cenário que mais castiga o armazenamento. Sem o suporte nativo, o Windows Server 2025 fazia cerca de **10 milhões** de leituras aleatórias por segundo; com ele, **13,4 milhões**. O tempo médio de cada leitura caiu de **0,203 ms para 0,152 ms**, redução de 25%.
+
+Números divulgados pela própria Microsoft em 2025 comparavam o Server 2025 com o Server 2022 e falavam em até 80% mais operações por segundo e cerca de 45% menos ciclos de processador por operação. São medições diferentes, e o próprio material da empresa ressalta que o ganho de CPU foi medido por leitura, não no uso total do processador.
+
+Vale a ressalva óbvia: são SSDs corporativos e um servidor. Um PC doméstico com um NVMe de entrada não vai reproduzir 34% em qualquer tarefa. O ganho tende a aparecer mais em carga de muitos acessos pequenos e simultâneos do que em abrir um jogo ou copiar uma pasta grande.
+
+## Quando chega ao Windows 11
+
+A Microsoft mirava as compilações do canal **Canary** do programa Windows Insider com número acima de **29500** ainda em 2026. O ano terminou sem que o recurso aparecesse: a última compilação de testes de 2026 saiu em 21 de dezembro, sem a novidade. Segundo o [Windows Latest](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/), a chegada aos testes deve acontecer em janeiro de 2027, ou em fevereiro se houver atraso.
+
+Não existe previsão para o recurso chegar a todos os usuários. Pelo histórico do Windows, recursos que passam pelo Canary costumam levar meses até a versão estável, e às vezes são adiados por problemas de compatibilidade.
+
+## O que mais está no forno
+
+A Microsoft também estuda formas de usar melhor o **cache SLC** dos SSDs. Esse espaço reservado grava em velocidade alta e, quando acaba, a gravação desacelera — é o motivo de uma cópia grande começar rápida e perder ritmo no meio. A ideia é avisar o SSD com que frequência o sistema pretende acessar cada bloco de dados, o que pode melhorar o desempenho e reduzir desgaste.
+
+Há um trabalho de bastidor importante: a empresa está em contato com desenvolvedores de drivers de terceiros para validar a compatibilidade com o StoreMQ. Isso inclui programas que se penduram no acesso ao disco, como antivírus, ferramentas de backup e softwares de criptografia. Se um desses drivers não estiver pronto, o ganho pode não aparecer — ou, no pior caso, causar instabilidade.
+
+## Por que isso importa no Brasil
+
+O Windows é o sistema da maioria dos PCs no país, e boa parte das máquinas vendidas nos últimos anos saiu de fábrica com SSD NVMe. Um ganho de armazenamento que chega por atualização é relevante para quem tem notebook intermediário: é desempenho que não exige comprar hardware novo.
+
+Também é o tipo de mudança que exige paciência. Quando o suporte nativo chegou ao Windows Server, usuários descobriram um ajuste no registro para habilitá-lo no Windows comum; meses depois, a Microsoft bloqueou o atalho. Quem instala esse tipo de gambiarra fica sem suporte e corre risco de instabilidade em um componente onde erro significa perder arquivo.
+
+Para quem está pensando em trocar de SSD, a decisão não muda agora. O [guia de compra de SSD](https://www.thezero.com.br/noticia/antes-de-comprar-ssd-black-friday-2026) trata do que importa na hora de escolher: interface, capacidade e o que a placa aceita. O driver novo é software, não motivo para adiar a compra.
+
+## O que fazer agora
+
+Três coisas ajudam a se preparar. Primeiro, confirmar que o disco é NVMe de verdade: no Gerenciador de Dispositivos, a unidade aparece como "Dispositivo de armazenamento NVMe" ou similar; se aparecer como SATA, o ganho não se aplica. Segundo, manter o Windows atualizado e acompanhar as notas do Windows Insider, que é onde o recurso vai aparecer primeiro. Terceiro, não instalar ajuste de registro encontrado em fórum para "ativar" o suporte nativo: a Microsoft já fechou esse caminho uma vez.
+
+Antes de qualquer mudança que mexa em driver de disco, o backup deixa de ser recomendação de manual e passa a ser etapa do processo. Um driver de armazenamento com problema não estraga só o Windows: ele pode tornar os arquivos inacessíveis na hora em que você mais precisa deles. Ter uma cópia em outro disco ou na nuvem custa menos do que recuperar dados depois.
+
+## O que isso significa
+
+Depois de mais de uma década traduzindo comandos que o SSD entende nativamente, o Windows finalmente vai falar a língua do disco. O ganho real para o usuário doméstico ainda é desconhecido, porque os 34% saíram de um teste de servidor com hardware corporativo.
+
+Nossa leitura: é uma melhoria de plataforma que vale acompanhar, não uma promessa de PC novo. Quem tem NVMe sai ganhando sem gastar nada quando o recurso chegar; quem tem SSD SATA continua igual.
+
+## Fontes
+
+- [Windows Latest: Windows 11 to get a free SSD speed boost with a Native NVMe driver (24/12/2026)](https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/).
+- [Tom's Hardware: Microsoft to bring native NVMe driver to Windows 11 (24/12/2026)](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders).
+- [Neowin: Windows 11 27H2 getting native NVMe and more SSD features](https://www.neowin.net/news/windows-11-27h2-getting-native-nvme-and-more-ssd-features-bringing-big-performance-benefits/).
+- [Tecnoblog: Microsoft quer deixar seu SSD 34% mais rápido no Windows (28/12/2026)](https://tecnoblog.net/noticias/microsoft-quer-deixar-seu-ssd-34-mais-rapido-no-windows/).
+- [VideoCardz: Microsoft confirms Native NVMe driver for Windows 11](https://videocardz.com/newz/microsoft-confirms-native-nvme-driver-for-windows-11).
+- [Pexels: foto de SSD NVMe, por Kindel Media](https://www.pexels.com/photo/close-up-of-lexar-nvme-ssd-on-circuit-board-35984425/).
