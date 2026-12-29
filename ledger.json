@@ -5481,6 +5481,17 @@
       "updated_at": "2026-12-29T07:28:38Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhhipJaFQbL",
       "story": "https://www.instagram.com/stories/hello.the.zero/4062680801263128549"
+    },
+    "5g-brasil-25-por-cento-acessos-moveis": {
+      "article_url": "https://www.thezero.com.br/noticia/5g-brasil-25-por-cento-acessos-moveis",
+      "pr": 1051,
+      "commit": "6e55975b99065b7e4386efeaf96a9dc4c3fcc4e2",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/5g-brasil-25-por-cento-acessos-moveis.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/5g-brasil-25-por-cento-acessos-moveis.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/5g-brasil-25-por-cento-acessos-moveis-story.jpg",
+      "ig": "https://www.instagram.com/p/DhhwbftnUgx/",
+      "slug": "5g-brasil-25-por-cento-acessos-moveis",
+      "updated_at": "2026-12-29T09:28:57Z"
     }
   }
 }
