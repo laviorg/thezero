@@ -2,7 +2,7 @@
 title: "Playport roda jogos de PC no iPhone sem jailbreak, mas exige iOS 26, controle e instalação fora da App Store"
 seoTitle: "Playport: jogos de Windows rodam direto no iPhone"
 seoDescription: "Playport roda jogos de Windows no iPhone sem jailbreak nem streaming: Portal 2 a 60 fps. Exige iOS 26, sideload, controle e reassinar o app a cada 7 dias."
-excerpt: 'App de código aberto roda jogos de Steam, GOG e Epic no próprio iPhone. Portal 2 chega a cerca de 60 fps em 720p. Instalação é fora da App Store e exige controle.'
+excerpt: 'App de código aberto roda jogos de Steam, GOG, Epic e Battle.net no próprio iPhone. Instalação é fora da App Store e exige reassinatura semanal.'
 category: jogos
 subcategory: lojas-e-assinaturas
 format: noticia
@@ -16,31 +16,67 @@ coverCredit: "Radom1967 / Wikimedia Commons (CC BY-SA 4.0); imagem ilustrativa d
 noindex: true
 ---
 
-O **Playport** é um app que roda jogos de Windows, de 64 e de 32 bits, em um **iPhone sem jailbreak**. O jogo usa a CPU e a GPU do próprio aparelho: [segundo o projeto](https://github.com/playportdev/playport), não há PC, nuvem nem streaming. O projeto é de código aberto, sob licença GPL-3.0, e foi criado em 1º de outubro.
+O **Playport** roda jogos de Windows de 64 e de 32 bits em um **iPhone sem jailbreak**, usando a CPU e a GPU do próprio aparelho — sem PC, nuvem ou streaming. O projeto é de código aberto, sob licença GPL-3.0, e nasceu em 1º de outubro. Em pouco mais de um mês, saiu de "roda Portal 2" para "roda World of Warcraft".
 
-## O que já funciona
+## O que roda hoje
 
-A versão 0.4.0, de 8 de outubro, trouxe suporte a **GOG** e **Epic Games** ao lado da Steam, de acordo com as [notas da versão](https://github.com/playportdev/playport/releases). Também dá para adicionar um jogo sem DRM, escolhendo a pasta ou um arquivo ZIP no app Arquivos. O Playport não executa instaladores, e jogos com anti-cheat ou launcher de terceiros são recusados antes da instalação.
+A versão **0.5.0**, de 2 de novembro, foi a virada. Segundo as [notas da versão](https://github.com/playportdev/playport/releases), o app ganhou a **Battle.net** como loja, ao lado de Steam, GOG e Epic Games, e passou a instalar o **World of Warcraft** direto dos servidores da Blizzard — sem o aplicativo da Battle.net e sem login dentro do Playport.
 
-Nos testes, o **Portal 2** roda a cerca de **60 fps em 720p**, e o **The Witcher 3** chega a cerca de **36 fps**, segundo o [VGTimes](https://vgtimes.com/gaming-news/171957-playport-brings-local-windows-gaming-to-iphone-without-jailbreaking.html). O [Windows Central](https://www.windowscentral.com/gaming/pc-gaming/windows-pc-games-running-natively-on-iphone) também cita o Hollow Knight e conta que cada jogo de 32 bits recebe uma janela própria de 4 GB de memória. Os desenvolvedores dizem que o projeto está em fase inicial e que os testes foram feitos em um iPhone com chip **A19 Pro**.
+Os números divulgados pelo projeto: o WoW chega à tela de login em cerca de **45 segundos** após apertar Play e roda no mundo a **55–60 FPS**. O **Red Dead Redemption 2** abre pelo launcher da Rockstar, que faz o login e sai da frente; o **The Witcher 3 Remastered** (build 4.x) passou a funcionar depois que o projeto resolveu duas barreiras técnicas — instruções AVX que o celular não oferecia e memória acima do que um app de iPhone recebe. A build clássica 1.32 continua rodando como antes.
 
-## O que você precisa para usar
+A versão 0.5.0 também trouxe **Vulkan para todos os jogos**, uma biblioteca redesenhada e uma sobreposição de desempenho para acompanhar quadros por segundo.
 
-Não é um app de loja. O Playport não está na App Store e precisa ser instalado por **sideload**, a partir de um arquivo IPA, com o seu próprio Apple ID. Os requisitos, de acordo com o VGTimes e o Windows Central:
+## Sem controle também dá
 
-- **iOS 26.0** ou mais novo.
-- **Modo Desenvolvedor** ligado e **JIT** ativo.
-- Um **controle** conectado.
-- Com Apple ID gratuito, a assinatura vale **sete dias**, e o app precisa ser reassinado toda semana. Os jogos e os saves ficam no aparelho.
+Até a 0.4.0, o Playport exigia um controle conectado. A 0.5.0 resolveu isso com **controles na tela**: três layouts (gamepad, teclado e mouse, e um modo simplificado), editor de layout completo, teclado na tela, mapeamento de controle e mira por giroscópio.
+
+O comportamento é automático: se você conectar um controle, os botões na tela saem do caminho; se desconectar, voltam. Dá para fixar um dos modos nas configurações.
+
+## Como instalar
+
+Não é um app de loja. O Playport não está na App Store e precisa ser instalado por **sideload**, a partir do arquivo IPA, com o seu próprio Apple ID. Os requisitos, segundo o projeto e as notas de versão:
+
+- **iOS 26.0** ou mais novo (a 0.3.2 baixou a exigência, que antes era iOS 26.5).
+- **Modo Desenvolvedor** ligado e **JIT** ativo — o app traz um ajudante próprio, mas também aceita JIT de ferramentas como StikDebug e LiveContainer.
+- Com **Apple ID gratuito**, a assinatura vale **sete dias**, e o app precisa ser reassinado toda semana. Jogos e saves ficam no aparelho.
+- Controle deixou de ser obrigatório na 0.5.0, mas continua sendo a melhor experiência.
+
+## O caminho até aqui
+
+A linha do tempo ajuda a entender o ritmo do projeto. Em 1º de outubro o repositório foi criado. A 0.3.2, no dia 5, passou a instalar em qualquer versão do iOS 26. A 0.4.0, em 8 de outubro, abriu GOG e Epic Games e permitiu adicionar jogos sem DRM direto do app Arquivos. A 0.5.0, em 2 de novembro, trouxe Battle.net, os três jogos pesados e os controles na tela.
+
+No GitHub, o repositório tem hoje cerca de **945 estrelas**, 76 forks e **208 issues abertas**, com o último envio de código em 13 de novembro. É um projeto ativo, mas pequeno: o volume de issues abertas mostra que a experiência ainda é de versão inicial.
+
+## O que está por baixo
+
+O Playport não é um Windows inteiro rodando no celular. Ele carrega o cliente do jogo e traduz as chamadas que o programa faz ao sistema e à placa gráfica para o que o iPhone entende — o projeto descreve exatamente isso ao explicar que roda "o próprio cliente Windows da Blizzard" pelo seu tradutor. Na 0.5.0, o Vulkan passou a valer para todos os jogos, e o Witcher 3 Remastered roda no renderizador Direct3D 12 do próprio jogo.
+
+Essa abordagem explica os resultados irregulares: cada jogo usa um conjunto diferente de recursos do Windows, e o que funciona em um pode travar em outro. Por isso o projeto publica correções jogo a jogo, como o ajuste para títulos de 32 bits que descompactam o próprio código ao iniciar.
 
 ## Antes de se empolgar
 
-Os números vêm do próprio projeto e de testes de sites, não de uma medição independente em vários aparelhos. As fontes citam testes só no A19 Pro, então o desempenho em outros iPhones não está confirmado. O Windows Central também avalia que a instalação não é simples.
+Quatro ressalvas valem antes de instalar.
+
+A primeira é o suporte. O próprio Playport avisa, antes do primeiro Play, que **a Blizzard não suporta** o uso do jogo por esse caminho. O app roda o cliente oficial do Windows por tradução, sem alterar arquivos do jogo, mas isso não transforma a instalação em suportada.
+
+A segunda é o desempenho. Os números de WoW, RDR2 e Witcher 3 são do projeto, medidos em aparelho de teste — não há medição independente em vários modelos de iPhone. Em aparelhos mais antigos, o resultado tende a ser bem pior.
+
+A terceira é a compatibilidade. Jogos com anti-cheat ou launcher de terceiros são recusados antes da instalação, e cada jogo de 32 bits recebe uma janela própria de 4 GB de memória.
+
+A quarta é o atrito. Sideload, Modo Desenvolvedor, JIT e reassinatura semanal são etapas que muita gente não vai querer repetir — e, no iPhone, quem não renova perde o app até reassinar.
 
 ## O que isso significa no Brasil
 
-O Playport é gratuito e global, então não depende de lançamento nacional, mas a barreira é a instalação e o controle. Quem tentar vai entrar na conta da Steam, da GOG ou da Epic em um app de terceiros e fora da loja oficial. Vale usar uma senha única e o autenticador de cada loja. O guia [Gerenciador de senhas grátis ou pago no Brasil](https://www.thezero.com.br/noticia/gerenciador-de-senhas-gratis-vs-pago) ajuda a organizar isso antes de testar qualquer app fora da App Store.
+O Playport é gratuito e não depende de lançamento nacional, então a barreira aqui não é preço do app: é hardware e paciência. Os testes públicos foram feitos em um iPhone com chip **A19 Pro**, o que no Brasil significa aparelho de alto padrão.
+
+Há também a questão da conta. Para jogar, você entra com Steam, GOG, Epic ou Battle.net **dentro de um app de terceiros, instalado fora da loja oficial**. Vale usar senha única e autenticador em cada loja, e não reaproveitar a senha do e-mail principal. O guia [Gerenciador de senhas grátis ou pago](https://www.thezero.com.br/noticia/gerenciador-de-senhas-gratis-vs-pago) ajuda a organizar isso antes de testar qualquer app fora da App Store.
+
+## O que isso significa
+
+Rodar Red Dead Redemption 2 e World of Warcraft num telefone, sem nuvem, era coisa de demonstração técnica. Virou app instalável, com controles na tela e atualizações a cada poucas semanas — em um projeto mantido por doações, com aviso claro de que o fabricante do jogo não dá suporte.
+
+Nossa leitura: é a prova de conceito mais interessante do ano para quem gosta de hardware no limite, e ainda não é um jeito recomendável de jogar para a maioria. Quem quiser testar deve encarar como experimento, com backup dos saves e sem apostar a biblioteca inteira.
 
 <Rule>
-O Playport roda jogos de Windows direto no iPhone, sem jailbreak. Exige iOS 26, sideload, modo Desenvolvedor, JIT e controle, e o app precisa ser reassinado a cada sete dias com Apple ID gratuito. O Portal 2 chega a cerca de 60 fps em 720p, segundo os testes.
+O Playport roda jogos de Windows direto no iPhone, sem jailbreak. A versão 0.5.0 trouxe Battle.net, World of Warcraft a 55–60 FPS, Red Dead Redemption 2, The Witcher 3 Remastered e controles na tela. Exige iOS 26, sideload, Modo Desenvolvedor e JIT, com reassinatura semanal em Apple ID gratuito.
 </Rule>
