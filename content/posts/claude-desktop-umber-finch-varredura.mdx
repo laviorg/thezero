@@ -1,0 +1,86 @@
+---
+title: "Claude Desktop tinha módulo oculto que varria o PC; Anthropic desativou"
+seoTitle: "Umber Finch: módulo oculto do Claude Desktop"
+seoDescription: "Módulo Umber Finch fazia 153 consultas ao sistema e gerava relatório de 136 campos no Claude Desktop. Anthropic diz que era teste e desativou."
+excerpt: "O componente Umber Finch rodava no Claude Desktop para Windows e macOS e coletava dados de hardware, rede e segurança. A Anthropic diz que era um teste."
+category: ia
+subcategory: seguranca
+format: noticia
+date: "2026-12-29T01:10:00-03:00"
+featured: false
+kicker: "IA · privacidade"
+author: "nicholas"
+cover: "/images/posts/claude-desktop-umber-finch-varredura/cover.jpg"
+coverAlt: "Logotipo do Claude, com a marca em forma de estrela laranja e o nome em preto, sobre fundo bege"
+coverCredit: "Logotipo do Claude / Anthropic, domínio público (formas geométricas simples)"
+cover_source: real
+---
+
+Um módulo não documentado do **Claude Desktop** consultava informações do computador do usuário sem aviso. Batizado de **Umber Finch**, o componente existia nas versões para Windows e macOS e foi encontrado por um desenvolvedor que fez engenharia reversa do aplicativo. A Anthropic confirmou a existência do recurso, afirmou que ele não lia as conversas dos usuários e disse que o teste está **desativado**.
+
+A descoberta foi publicada no fim de semana pelo desenvolvedor identificado no X como **@WildVariable01**, também conhecido como LiteLoaderCC, a partir da análise do Claude Desktop versão **20.3155.1** para Windows. O componente ficava no arquivo `resources/umber-finch.bin` e executava **153 consultas nativas ao sistema**, montando um relatório com **136 campos**.
+
+## O que o módulo consultava
+
+Em um teste offline, o levantamento identificou consultas que vão muito além da telemetria comum de aplicativo. O [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/) agrupou o que o módulo conseguia ler:
+
+| Categoria | Exemplos do que era consultado |
+| --- | --- |
+| Identificação da máquina | Identificadores únicos do dispositivo, chaves públicas de TPM, especificações de hardware e firmware |
+| Sistema | Idioma, região, fuso horário, versão do Windows e situação da licença |
+| Rede | Endereços IP, portas em escuta, configurações de DNS e proxy, anomalias de certificado, alterações no arquivo hosts |
+| Atividade | Contagem de interações com teclado e mouse, tempo ocioso, estado de bloqueio de tela |
+| Conta | Nome de usuário, privilégios, grupos e variáveis de ambiente |
+| Segurança | Antivírus ativo, criptografia de disco, Secure Boot, configurações de acesso remoto |
+| Ambiente | Indicadores de máquina virtual, sandbox e nuvem, além de DLLs carregadas e sinais de depuração ou injeção de código |
+
+O ponto que mais chamou atenção foi o contador de teclado e mouse. Segundo a análise técnica, ele contava interações na janela do Claude em intervalos de cinco segundos, sem registrar quais teclas eram pressionadas nem as coordenadas do cursor. Ainda assim, é um dado de comportamento que o usuário não sabia estar sendo medido.
+
+Em uma sessão monitorada com o aplicativo conectado à internet, os servidores da Anthropic solicitaram **26 verificações**. O teste offline mostra o que o módulo era capaz de consultar, mas não revela o que de fato saiu do computador em cada caso.
+
+O relatório técnico publicado no GitHub descreve o funcionamento: o arquivo é um bloco cifrado de cerca de 250 KB, sem a chave dentro do aplicativo. Cerca de 30 segundos depois do login, o cliente pede um token de verificação ao servidor, recebe a chave que abre o módulo e envia de volta um relatório cifrado. Segundo essa análise, o processo rodava só em contas primárias, no máximo uma vez por dia, sem ajuste nem aviso na interface.
+
+## Por que uma empresa de IA olha para o seu PC
+
+O alvo declarado do teste ajuda a entender o resto. Revenda de acesso é um problema concreto para quem vende assinatura de modelo: alguém compra um plano, divide a conta entre dezenas de pessoas ou revende o acesso, e a empresa perde receita e controle sobre o uso. Fazendas de contas vão além e servem para treinar modelos concorrentes com as respostas do serviço.
+
+Detectar esse tipo de operação exige olhar para o dispositivo: vários perfis usados na mesma máquina, ambiente virtual, automação de teclado e mouse, ferramentas de depuração. É por isso que o módulo ia tão fundo — e é por isso que o escopo chama atenção.
+
+## O que a Anthropic diz
+
+**Addy Osmani**, integrante da equipe técnica da Anthropic que trabalha no Claude Code, confirmou o módulo no X no domingo (27). Segundo ele, o Umber Finch **"não lia suas conversas"** e servia para identificar "fazendas de contas e pessoas que revendem acesso ao Claude". Ele descreveu o recurso como um **teste em algumas contas** do Claude Desktop e afirmou que ele está desligado.
+
+Osmani disse também que a empresa divulgará mais detalhes caso o módulo passe a fazer parte do sistema de prevenção a abuso. A Anthropic não publicou comunicado oficial sobre o caso até a publicação desta matéria.
+
+A política de privacidade da empresa já prevê a coleta de informações sobre dispositivos e cita a prevenção a fraudes entre as finalidades. Em fevereiro, a Anthropic acusou três empresas chinesas de usar cerca de **24 mil contas fraudulentas** para treinar modelos concorrentes com respostas do Claude. Antes disso, a empresa já havia usado código oculto para identificar usuários que acessavam o serviço a partir da China.
+
+## O que continua em aberto
+
+Quatro perguntas seguem sem resposta oficial. Quantas contas participaram do teste. Quais informações chegaram aos servidores da empresa. Por quanto tempo esses dados ficam armazenados. E se o mesmo conjunto de verificações rodava no macOS, já que a análise aprofundada foi feita na versão para Windows.
+
+O desenvolvedor também relatou ter encontrado ferramentas de telemetria semelhantes no aplicativo para macOS e no **Claude Code CLI**, a versão de linha de comando. Um [pedido aberto no repositório do Claude Code](https://github.com/anthropics/claude-code/issues/121066) cobra justamente essa prestação de contas: o que foi coletado, em quantas contas, por quanto tempo e quais controles o usuário tem.
+
+## Por que isso importa no Brasil
+
+Para quem usa o Claude Desktop em máquina da empresa, o episódio toca a LGPD em dois pontos. O primeiro é a **minimização**: dados de dispositivo e de segurança podem ser coletados para prevenção a fraude, mas precisam ser adequados e necessários à finalidade declarada. Um relatório com 136 campos, incluindo contagem de teclado e lista de DLLs carregadas, é difícil de justificar como mínimo necessário para barrar revenda de conta.
+
+O segundo é a **transparência**. A LGPD exige que o titular saiba o que é coletado e para quê. Um módulo sem documentação, encontrado por engenharia reversa, não passa nesse teste — ainda que a finalidade declarada depois seja legítima.
+
+Antes de liberar qualquer assistente no computador da empresa, o [guia sobre permissões de agentes de IA](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) detalha o que negar e como revisar o acesso depois.
+
+Na prática, três providências cabem a quem administra máquinas com o Claude Desktop instalado. Inventariar quais ferramentas de IA estão nos computadores da equipe, conferir se o contrato com o fornecedor cobre esse tipo de telemetria e checar se a versão instalada é a mais recente. Para o usuário comum, o caminho é atualizar o aplicativo pelas lojas oficiais e, se quiser conferir, procurar o arquivo `umber-finch.bin` na pasta de recursos da instalação.
+
+## O que isso significa
+
+O caso do Umber Finch é o terceiro episódio em que a Anthropic é pega usando telemetria não divulgada para controlar quem usa o serviço. A lógica é defensável: revenda de acesso e fazendas de contas custam caro e distorcem o uso do modelo. O problema é o método — coletar dados do computador inteiro, sem aviso, para resolver um problema de contrato.
+
+Nossa leitura: o teste está desligado, mas a pergunta que fica é de desenho de produto. Se a prevenção a abuso exige esse nível de informação, ela precisa vir com aviso, escopo limitado e controle do usuário. Se não exige, o módulo não deveria ter existido.
+
+## Fontes
+
+- [BleepingComputer: Anthropic removes Claude app system scanner after privacy backlash (28/12/2026)](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/).
+- [Tom's Hardware: Anthropic disables hidden Claude Desktop device-inspection test (28/12/2026)](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse).
+- [Tecnoblog: Claude fazia varreduras secretas no PC dos usuários (28/12/2026)](https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/).
+- [GitHub: relatório técnico do Umber Finch (LiteLoaderCC/claude-risk-control-report)](https://github.com/LiteLoaderCC/claude-risk-control-report).
+- [GitHub: pedido de transparência sobre o Umber Finch no repositório do Claude Code (issue 121066)](https://github.com/anthropics/claude-code/issues/121066).
+- [Wikimedia Commons: logotipo do Claude, domínio público](https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg).
