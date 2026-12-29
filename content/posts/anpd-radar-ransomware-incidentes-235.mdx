@@ -1,0 +1,91 @@
+---
+title: "ANPD publica radar sobre ransomware após incidentes comunicados crescerem 235%"
+seoTitle: "ANPD: ransomware em 26% dos incidentes e alta de 235%"
+seoDescription: "Radar Tecnológico da ANPD mostra 1.236 comunicados de incidentes em 2026 contra 395 em 2025. Ransomware respondeu por 26% dos casos desde 2021."
+excerpt: "Comunicados de incidentes saltaram de 395 para 1.236 de 2025 para 2026. O radar da ANPD detalha o ransomware, o caso do BRB e o prazo de três dias úteis."
+category: tecnologia
+subcategory: negocios
+format: noticia
+date: "2026-12-29T00:45:00-03:00"
+featured: false
+kicker: "Segurança · LGPD"
+author: "nicholas"
+cover: "/images/posts/anpd-radar-ransomware-incidentes-235/cover.jpg"
+coverAlt: "Teclas brancas de teclado formando a palavra PASSWORD sobre fundo coral. Imagem ilustrativa"
+coverCredit: "Miguel Á. Padriñán / Pexels, imagem ilustrativa"
+cover_source: real
+---
+
+Os comunicados de incidentes de segurança recebidos pela **Autoridade Nacional de Proteção de Dados (ANPD)** passaram de **395 em 2025 para 1.236 em 2026**, alta de **235%**. O número foi divulgado nesta segunda-feira (28) junto com a sétima edição do **Radar Tecnológico**, série técnica da agência, dedicada nesta vez ao ransomware.
+
+O documento tem 60 páginas e analisa o ataque sob duas óticas: a técnica, de como o sequestro de dados funciona hoje, e a jurídica, de como a Lei Geral de Proteção de Dados (LGPD) trata o episódio e as obrigações de quem é atacado. A publicação foi feita pela Coordenação-Geral de Estudos e Pesquisas da Superintendência de Inovação Tecnológica (Sitec).
+
+## O que os dados da própria ANPD mostram
+
+O Radar usa a base do sistema de Comunicação de Incidente de Segurança (CIS) para traçar o retrato do período entre janeiro de 2021 e setembro de 2026. Foram **2.028 comunicados** de incidentes com risco ou dano significativo a titulares de dados.
+
+Desses, **526 foram casos de ransomware**, o equivalente a **cerca de 26%** de tudo o que chegou à agência. A divisão interna importa: 314 foram sequestros de dados sem transferência de informações e 212 vieram acompanhados de exfiltração ou publicação do material — a chamada dupla extorsão, em que o criminoso cobra para liberar o acesso e cobra de novo para não vazar o que copiou.
+
+Os seis tipos de incidente mais comunicados no período:
+
+| Tipo de incidente | Registros |
+| --- | --- |
+| Exploração de vulnerabilidade em sistemas de informação | 347 |
+| Sequestro de dados (ransomware) sem transferência | 314 |
+| Roubo de credenciais ou engenharia social | 289 |
+| Sequestro de dados com transferência e/ou publicação | 212 |
+| Acesso não autorizado a sistemas de informação | 176 |
+| Divulgação indevida de dados pessoais | 149 |
+
+Ler a tabela em linha reta ajuda a entender o modelo de ataque: a exploração de vulnerabilidade aparece em primeiro lugar, e o roubo de credenciais em terceiro. Na prática, o ransomware raramente entra por uma falha exótica. Ele entra por uma porta que já estava aberta e por uma senha que já circulava.
+
+## O caso do BRB, contado em detalhe
+
+O Radar dedica uma seção ao ataque ao Banco de Brasília, em 2022, como exemplo brasileiro de incidente complexo. A operação durou de 17 de setembro a 13 de outubro daquele ano e começou por uma falha crítica no VMware Workspace ONE Access, usado pelo banco como infraestrutura de desktop virtual. A vulnerabilidade, catalogada como **CVE-2022-22954**, permitia execução remota de código nos servidores.
+
+A partir daí, os invasores coletaram credenciais de **cerca de 210 funcionários**. O banco usava autenticação de dois fatores, mas o grupo contornou o mecanismo cadastrando linhas telefônicas próprias nas contas comprometidas: os códigos de confirmação passaram a chegar aos criminosos.
+
+Antes de bloquear os sistemas, foram exfiltrados **751 arquivos**, cerca de **1,43 GB**, com comunicações internas e informações de clientes. Só então o grupo implantou o ransomware **LockBit** e exigiu **50 bitcoins**, aproximadamente **R$ 5,2 milhões** na época, para não publicar o material. O banco recusou a negociação, suspendeu os sistemas por quase 24 horas para higienização e o caso terminou em condenação em primeira instância, apresentada pelo Ministério Público do Distrito Federal e dos Territórios como inédita no país.
+
+O detalhe do 2FA vale para qualquer organização: ter o segundo fator configurado não resolve nada se o invasor consegue alterar o número de telefone associado à conta. Autenticação em dois fatores por aplicativo ou chave física, com cadastro de novo dispositivo exigindo confirmação presencial ou por outro canal, fecha essa porta.
+
+## O prazo que a maioria esquece
+
+Quem sofre um incidente com risco relevante aos titulares tem obrigação de comunicar a ANPD. O Regulamento de Comunicação de Incidente de Segurança fixa o prazo em **três dias úteis**, contados do conhecimento do incidente pela organização. Se faltar informação, a comunicação pode ser complementada em até **vinte dias úteis**.
+
+O Radar reforça que a comunicação não é opcional nem depende de o ataque ter virado notícia. E lembra as sanções administrativas previstas na LGPD para quem falha em proteger ou em comunicar:
+
+| Sanção | O que prevê |
+| --- | --- |
+| Multa simples | Até 2% do faturamento da empresa no Brasil no último exercício, limitada a R$ 50 milhões por infração |
+| Multa diária | Para forçar o cumprimento de determinação, com o mesmo teto |
+| Publicização da infração | Divulgação pública da ocorrência depois de apurada e confirmada |
+| Bloqueio ou suspensão | Dos dados envolvidos, ou da atividade, por até seis meses |
+
+## A IA dos dois lados
+
+O documento dedica uma seção ao papel da inteligência artificial. Do lado da defesa, cita estudos que mostram aprendizado de máquina como eficaz para identificar padrões e detectar anomalias em grandes volumes de dados, o que ajuda a localizar um ataque em andamento.
+
+Do lado do ataque, dois riscos aparecem. O primeiro é o **BYOAI** (bring your own AI): colaboradores que usam ferramentas de IA generativa não homologadas pela empresa. O Radar cita pesquisa da Microsoft e do LinkedIn com 31 mil trabalhadores em 31 países segundo a qual **78% dos usuários de IA no trabalho escolheram a ferramenta por conta própria**. Cada planilha de clientes colada numa ferramenta desconhecida é uma cópia de dados pessoais fora do controle da organização.
+
+O segundo é o **PromptLock**, descrito pela ESET como o primeiro ransomware internacional operado com apoio de IA generativa, capaz de gerar scripts maliciosos durante o próprio ataque. O Radar também cita projeção do Fórum Econômico Mundial, repetida pela Fortinet, de que o custo anual do cibercrime no mundo passe de **US$ 23 trilhões até 2027**.
+
+## O que a ANPD recomenda
+
+As recomendações são as de sempre, o que não as torna menos ignoradas: autenticação multifator, gestão contínua de vulnerabilidades, backups seguros e testados periodicamente, mantidos fora da rede principal, segmentação de rede separando estações, servidores críticos e acesso de visitantes, e equipe especializada de resposta a incidentes, como um CSIRT.
+
+O documento cita ainda o projeto internacional No More Ransom, que reúne chaves de descriptografia conhecidas, e aponta tendências para os próximos anos: mais automação nos ataques, análise dinâmica de comportamento e IA explicável como ferramenta de defesa.
+
+## O que isso significa
+
+O dado de 235% precisa de contexto: ele mede **comunicados** recebidos pela ANPD, não o total de ataques. Parte do salto pode vir de mais notificação — empresas que passaram a cumprir a regra dos três dias úteis —, e não só de mais incidentes. Ainda assim, 1.236 comunicações em um ano, com ransomware em um quarto da série histórica, descreve um problema que já chegou ao regulador.
+
+Para quem toca um negócio pequeno, o Radar tem uma leitura prática: qualquer empresa que guarda formulário de cadastro, base de e-mails, CRM ou loja virtual tem exatamente o tipo de dado que o ransomware tenta sequestrar. Não é preciso ser banco para entrar na estatística. E a parte mais cara costuma vir depois do resgate: a parada da operação, o vazamento e a conta com a ANPD. O [caso do grupo Storm-0940](/noticia/microsoft-storm-0940-artex-ia-agentica-ataques), que a Microsoft ligou ao uso de agentes de IA num ataque à ConnectWise, mostra como a automação entrou no repertório dessas operações.
+
+## Fontes
+
+- [ANPD: anúncio do Radar Tecnológico sobre ataques cibernéticos (28/12/2026)](https://www.gov.br/anpd/pt-br/assuntos/noticias/em-meio-ao-aumento-de-incidentes-de-seguranca-anpd-publica-radar-tecnologico-sobre-ataques-ciberneticos).
+- [ANPD: Radar Tecnológico nº 7 — Ransomware (PDF, 24/12/2026)](https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos/radar_tecnologico_ransomware-web.pdf).
+- [ConnectWeek: ANPD lança Radar Tecnológico sobre ransomware (28/12/2026)](https://www.connectweek.com.br/noticia/anpd-radar-tecnologico-ransomware-2026).
+- [Voh!: ANPD publica radar técnico sobre ransomware (28/12/2026)](https://www.voh.com.br/noticias/anpd-publica-radar-tecnologico-sobre-ransomware/).
+- Foto: [Miguel Á. Padriñán / Pexels](https://www.pexels.com/photo/close-up-shot-of-keyboard-buttons-2882630/), sob [licença Pexels](https://www.pexels.com/license/), ilustrativa.
