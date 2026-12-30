@@ -5551,6 +5551,17 @@
       "updated_at": "2026-12-30T09:25:22Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhkUyK6GxmX",
       "story": "https://www.instagram.com/stories/hello.the.zero/4063464298591436292"
+    },
+    "gemini-modo-offline-gemma-4-android": {
+      "article_url": "https://www.thezero.com.br/noticia/gemini-modo-offline-gemma-4-android",
+      "pr": 1068,
+      "commit": "2bd6b4ebb08577edef0aa415fd0bd6ee9bd5d164",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-modo-offline-gemma-4-android.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-modo-offline-gemma-4-android.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/gemini-modo-offline-gemma-4-android-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhkjq--Nrn0/",
+      "slug": "gemini-modo-offline-gemma-4-android",
+      "updated_at": "2026-12-30T11:35:11Z"
     }
   }
 }
