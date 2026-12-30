@@ -1,8 +1,8 @@
 ---
-title: "WhatsApp prepara filtro que atende ligações de desconhecidos por você no Android"
-seoTitle: "WhatsApp testa filtro de ligações de spam no Android"
-seoDescription: "Novo filtro do WhatsApp para Android terá opção de atender chamadas de números desconhecidos e transcrever o motivo da ligação — tudo no aparelho, sem sair da criptografia."
-excerpt: "Recurso do beta 2.26.41.4 do WhatsApp para Android deixa o app atender ligações de fora da agenda e transcrever o motivo antes de você decidir atender."
+title: "WhatsApp começa a liberar a triagem de ligações de desconhecidos no Android, com transcrição em português do Brasil"
+seoTitle: "WhatsApp libera triagem de chamadas no Android em beta"
+seoDescription: "WhatsApp libera a triagem de chamadas para beta no Android: o app pergunta o motivo, transcreve no aparelho e o português do Brasil está entre os idiomas."
+excerpt: "Triagem de chamadas do WhatsApp saiu do código e chegou aos testadores beta do Android: três opções, transcrição no aparelho e português do Brasil na lista."
 category: aplicativos
 subcategory: comunicacao
 format: noticia
@@ -16,34 +16,76 @@ coverCredit: "WhatsApp/Divulgação"
 noindex: true
 ---
 
-WhatsApp prepara filtro que atende ligações de desconhecidos por você no Android.
+O **WhatsApp** começou a liberar para testadores beta do Android a **triagem de chamadas** de números desconhecidos, com transcrição do motivo da ligação gerada no próprio aparelho. Em outubro, o recurso existia só como código desativado no aplicativo; agora ele aparece nas configurações de privacidade e já funciona para parte dos testadores, segundo o [WABetaInfo](https://wabetainfo.com/whatsapp-is-rolling-out-a-call-screening-update-on-android/).
 
-O **WhatsApp** está desenvolvendo um **filtro de chamadas** para o Android que identifica ligações de números desconhecidos antes de você decidir se atende. A novidade, encontrada pelo [WABetaInfo](https://wabetainfo.com/whatsapp-is-developing-a-call-filtering-feature-for-the-android-app/) no beta **2.26.41.4** do aplicativo, inclui uma opção em que o próprio mensageiro atende a ligação e pergunta o motivo do contato — a resposta vira uma transcrição privada que você lê em tempo real.
+O achado foi confirmado em duas versões beta: a **2.26.49.7**, citada pelo WABetaInfo, e a **2.27.1.6**, verificada pelo [Estadão/TecMundo](https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-comeca-a-testar-filtro-de-ligacoes-de-numeros-desconhecidos/). O caminho no app é **Privacidade > Ligações**, onde a opção aparece como "Filtrar ligações".
 
-## Como o filtro vai funcionar
+## Três comportamentos, não um botão
 
-O recurso vai ficar na seção de **privacidade** do WhatsApp, com três opções, segundo o [Canaltech](https://canaltech.com.br/apps/whatsapp-testa-recurso-para-filtrar-e-barrar-ligacoes-de-spam-no-android/):
+A mudança em relação ao recurso que já existia é de controle. Antes, o WhatsApp oferecia apenas o **silenciamento** de chamadas de números fora da agenda: a ligação não tocava, mas continuava registrada na aba Chamadas.
 
-- **Nunca**: desativa o filtro, e todas as chamadas tocam normalmente;
-- **Silenciar desconhecidos**: ligações de números fora da agenda não tocam, mas continuam registradas na aba Chamadas e nas notificações;
-- **Triagem com transcrição**: o WhatsApp atende a ligação, pergunta ao interlocutor por que ele está ligando e gera uma transcrição privada da resposta, que você lê antes de decidir se atende.
+Agora a mesma tela passa a oferecer três escolhas:
 
-A transcrição é gerada **no próprio aparelho**, usando pacotes de idioma, a mesma tecnologia já usada para transcrever mensagens de voz e traduzir mensagens. O áudio não sai do celular, o que preserva a **criptografia de ponta a ponta** — e dá para escolher o idioma da transcrição.
+- **Tocar normalmente**, com o aviso de chamada comum.
+- **Filtrar a chamada**, em que o WhatsApp atende e pede à pessoa que explique por que está ligando.
+- **Silenciar**, mantendo a chamada no histórico para consulta posterior.
 
-## Uma evolução do silenciador de 2023
+Com o filtro ativo, a resposta de quem liga é transcrita e mostrada na tela antes de você decidir atender. É a diferença entre desligar o telefone para o mundo e saber que é o entregador na portaria.
 
-O filtro é uma evolução direta do recurso de **silenciar chamadas de desconhecidos**, lançado em 2023. A versão atual trata todo número fora da agenda da mesma forma: silencia e pronto. O problema é que, junto com o spam, o usuário perdia ligações legítimas de médicos, entregadores ou qualquer contato novo.
+## A transcrição não sai do celular
 
-Com a triagem, quem liga de um número desconhecido ganha a chance de se explicar. A abordagem é praticamente igual à da **triagem de chamadas do iOS 26**, que a Apple lançou no iPhone: o sistema atende, pergunta o motivo e transcreve a resposta para o dono do aparelho decidir na hora.
+O texto é gerado **no próprio aparelho**, com pacotes de reconhecimento de voz — a mesma tecnologia que o WhatsApp usa para transcrever mensagens de voz e traduzir conversas. Como nada do áudio sai do telefone para essa etapa, a **criptografia de ponta a ponta** da chamada é preservada.
 
-## Quando chega
+O idioma da transcrição é escolhido na tela do filtro. A versão em teste traz seis pacotes: inglês dos Estados Unidos, da Austrália e do Canadá, espanhol dos Estados Unidos, francês do Canadá e **português do Brasil**. O português de Portugal ainda não está na lista.
 
-Ainda não há previsão de lançamento. O recurso está em desenvolvimento e **nem os testadores beta têm acesso** — a menção à ferramenta apareceu no código da versão de testes, mas desativada. O caminho esperado é o de sempre: liberação para um grupo de testadores numa atualização futura do app para Android antes do lançamento geral. Não há informação sobre versão para iPhone.
+Há uma limitação importante: a triagem vale para **chamadas de voz individuais**. Videochamadas e chamadas em grupo ficam de fora.
+
+## Como o recurso evoluiu
+
+Em outubro, o WABetaInfo encontrou a primeira menção à triagem na beta **2.26.41.4**, ainda em desenvolvimento e sem interface acessível. A ideia era clara, mas o recurso não funcionava: existia só no código, como acontece com boa parte do que aparece em análise de APK.
+
+Dois meses depois, a triagem virou interface de verdade, com distribuição para testadores. O intervalo mostra o ritmo típico do WhatsApp: o recurso é descoberto no código, some por semanas, volta como opção de configuração e só então é liberado aos poucos.
+
+Na mesma semana de dezembro, o aplicativo também passou a distribuir integração com **Google Calendar e Outlook** para plug-ins de chamadas, um recurso separado, segundo o [techenet](https://www.techenet.com/2026/12/whatsapp-filtro-chamadas-desconhecidos-android/).
+
+## Como ativar, se você for testador
+
+O caminho é curto: atualize o WhatsApp pelo programa beta do Google Play, abra **Configurações > Privacidade > Ligações** e escolha o comportamento para números desconhecidos. Se a opção não aparecer, não há truque que force a liberação — a distribuição é feita por conta, do lado do servidor.
+
+Vale testar antes de confiar: peça a alguém fora da sua agenda para ligar e confira se a transcrição aparece em português e se o áudio realmente não sai do aparelho.
+
+## Por que isso resolve um problema real
+
+O silenciador de 2023 tratava todo número desconhecido da mesma forma. Na prática, isso custava ligações legítimas — médico, entregador, oficina, cliente novo — que eram silenciadas junto com o spam.
+
+A triagem devolve a chance de o desconhecido se explicar. Quem liga diz o motivo; quem recebe lê antes de atender. É a mesma lógica da triagem de chamadas que a Apple introduziu no iPhone, e que o Android passou a oferecer em versões recentes do sistema.
+
+## O que ainda não está resolvido
+
+O recurso está em **distribuição gradual** para testadores beta. Ter a versão mais nova instalada é requisito, e a opção pode demorar a aparecer mesmo para quem participa do programa. O WhatsApp não anunciou data para a versão estável do Android, nem falou de uma versão para iPhone.
+
+Também não há informação sobre o consumo de bateria da transcrição local nem sobre o tamanho dos pacotes de idioma baixados — detalhes que costumam pesar em aparelhos mais simples.
 
 ## O que isso significa no Brasil
 
-O Brasil é um dos países campeões mundiais em ligações de spam, e o WhatsApp é o principal canal de contato de pequenos negócios por aqui — justamente quem mais sofre com ligação silenciada, porque cliente, entregador e fornecedor quase nunca estão salvos na agenda. Um filtro que transcreve o motivo da chamada resolve os dois lados sem desligar o telefone do mundo. Se você usa o app para trabalhar, o guia [WhatsApp Business ou app pessoal: o que muda de verdade](https://www.thezero.com.br/noticia/whatsapp-business-vs-app-pessoal) ajuda a decidir se vale migrar de conta.
+O Brasil é um dos países que mais recebem ligações de spam, e o WhatsApp é o principal canal de contato de pequenos negócios por aqui. Quem vende, entrega ou atende por telefone vive o dilema oposto: silenciar desconhecidos resolve o incômodo e corta o cliente.
+
+Um filtro que transcreve o motivo da chamada ataca exatamente esse ponto, e o fato de o **português do Brasil** estar entre os primeiros idiomas é raro em lançamentos assim — normalmente o recurso chega em inglês e a expansão leva meses.
+
+Se você usa o app para trabalhar, vale separar as contas antes de mexer nas configurações de privacidade: o guia [WhatsApp Business ou app pessoal: o que muda de verdade](https://www.thezero.com.br/noticia/whatsapp-business-vs-app-pessoal) explica a diferença.
+
+## O que muda no dia a dia de quem trabalha
+
+Três cenários mostram a diferença. Um entregador ligando da portaria: a transcrição diz o motivo e você atende sem hesitar. Uma cobrança automática: a transcrição revela o robô e você ignora. Um número novo de cliente: você lê o nome da empresa e responde na hora.
+
+Nenhum desses casos funcionava com o silenciador antigo, que tratava todos igualmente. E nenhum deles exige que o interlocutor tenha o aplicativo: a triagem funciona com qualquer telefone que ligue para o seu WhatsApp.
+
+## O que isso significa
+
+A triagem de chamadas saiu do papel: está no app, funciona para parte dos testadores e fala português do Brasil. Falta o passo mais importante, que é chegar à versão estável sem quebrar a experiência de quem depende do telefone para trabalhar.
+
+Nossa leitura: é o tipo de recurso que muda pouco para quem recebe poucas ligações e muda muito para quem recebe muitas. Se você já silencia desconhecidos hoje, a triagem é uma troca claramente vantajosa.
 
 <Rule>
-O WhatsApp desenvolve um filtro de chamadas para Android (beta 2.26.41.4) com três modos, incluindo triagem em que o app atende ligações de desconhecidos e transcreve o motivo no próprio aparelho, mantendo a criptografia de ponta a ponta. Sem previsão de lançamento.
+O WhatsApp começou a liberar para testadores beta do Android a triagem de chamadas de números desconhecidos, com três opções (tocar, filtrar e silenciar), transcrição gerada no próprio aparelho e português do Brasil entre os seis idiomas disponíveis. A triagem vale só para chamadas de voz individuais, não cobre videochamadas nem grupos, e não tem data para a versão estável.
 </Rule>
