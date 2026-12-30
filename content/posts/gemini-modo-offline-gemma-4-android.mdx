@@ -1,0 +1,79 @@
+---
+title: "Gemini prepara modo offline com o Gemma 4 baixado no celular, e o download tem cerca de 2,6 GB"
+seoTitle: "Gemini terá chat offline com Gemma 4 de 2,6 GB"
+seoDescription: "Código do app do Google mostra opção de chat offline no Gemini, com download do Gemma 4 de 2,6 GB e troca de modelo na mesma conversa. Sem data de lançamento."
+excerpt: "Código do app do Google revela opção de chat offline no Gemini: baixa o Gemma 4, cerca de 2,6 GB, e mantém a conversa ao alternar entre modelos."
+category: ia
+subcategory: ferramentas
+format: noticia
+date: "2026-12-30T02:30:00-03:00"
+featured: false
+kicker: "IA · ferramentas"
+author: "nicholas"
+cover: "/images/posts/gemini-modo-offline-gemma-4-android/cover.jpg"
+coverAlt: "Gráfico de benchmarks do Gemma 4 12B comparando-o ao Gemma 3 27B e ao Gemma 4 26B, em imagem de divulgação do Google"
+coverCredit: "Google / Divulgação"
+noindex: true
+---
+
+O **Google** trabalha num modo **offline** para o **Gemini** no Android, em que as respostas passam a ser geradas por um modelo instalado no próprio celular: o **Gemma 4**. O recurso foi encontrado no código da versão **17.88.13.sa.arm64** do aplicativo do Google para Android, segundo o [Android Authority](https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/), que conseguiu destravar a interface do recurso.
+
+A opção aparece no seletor de modelos do Gemini com o nome **"Chat offline"**. Ao escolhê-la, o app pede o download do Gemma 4, com cerca de **2,6 GB** — valor fixo no código, segundo a publicação. A ideia é que a conversa continue a mesma: dá para começar a planejar uma viagem em casa com o modelo na nuvem, seguir o roteiro durante um voo sem Wi-Fi e voltar ao modelo anterior depois de pousar.
+
+## O que o código mostra
+
+Além do seletor, o Android Authority encontrou textos que indicam como o recurso deve se comportar quando a conexão cai. São mensagens como "Você está offline" e "Troque para o Gemma 4 para continuar conversando no seu aparelho", com um botão para usar o modelo local.
+
+O código também traz preparações para **download em segundo plano**, verificação do arquivo baixado e nova tentativa em caso de falha — o tipo de engenharia que só aparece quando o recurso está perto de virar produto.
+
+O [Canaltech](https://canaltech.com.br/inteligencia-artificial/google-testa-modo-offline-no-gemini-para-conversar-com-ia-sem-internet/) detalha o mesmo achado em português e lembra que o Google já avisa, na documentação técnica do Gemma 4, que o modelo pode gerar respostas incorretas ou desatualizadas.
+
+## O que ainda não se sabe
+
+O próprio Android Authority faz a ressalva que vale para qualquer achado em código: é trabalho em andamento e o recurso **pode não ser lançado**. A publicação não conseguiu baixar o modelo nem testar respostas offline.
+
+Ficam em aberto perguntas práticas. Não se sabe **quais celulares** serão compatíveis, qual variante do Gemma 4 será usada, quanto de memória RAM o modelo vai exigir para rodar e quando o recurso chega. Também não está claro se o modo offline do Gemini Live, já flagrado antes, vai usar a mesma tecnologia.
+
+## IA no aparelho não é novidade
+
+O Google já permite rodar modelos localmente pelo **AI Edge Gallery**, disponível para Android e iOS, em que o usuário baixa um modelo e conversa sem conexão depois da instalação. A diferença aqui é a integração: em vez de um app separado, o modo offline ficaria dentro do Gemini, no mesmo fio de conversa.
+
+A empresa também vinha preparando outros recursos nessa direção, como acesso a conversas recentes e imagens sem internet e o envio de comandos de voz na fila, para processar quando a conexão voltar.
+
+## Qual Gemma 4 cabe no bolso
+
+O Gemma 4 é uma família, não um modelo único. Nos benchmarks que o Google divulgou para a versão de 12 bilhões de parâmetros, a empresa compara três tamanhos: Gemma 3 27B, Gemma 4 12B e Gemma 4 26B, em provas de raciocínio (GPQA Diamond), matemática (BBEH), conhecimento multimodal (MMLU Pro), código (LiveCodeBench), leitura de documentos (DocVQA) e contexto longo.
+
+Quanto menor o modelo, mais barato fica rodá-lo — e mais erro ele comete. Um modelo de 12 bilhões de parâmetros em formato comprimido ocupa poucos gigabytes, que é a faixa do download de 2,6 GB visto no app. Um modelo maior exigiria mais memória e um celular mais caro.
+
+É por isso que a escolha do tamanho importa: o Google precisa equilibrar qualidade de resposta, consumo de bateria e compatibilidade com aparelhos intermediários, que são a maioria no Brasil.
+
+## O que já existe hoje
+
+Quem quiser testar IA sem internet agora não precisa esperar o Gemini. O **AI Edge Gallery**, do próprio Google, está disponível para Android e iOS e permite baixar modelos abertos e conversar offline depois da instalação. É a mesma matéria-prima — Gemma — em um app separado e sem integração com o assistente.
+
+A diferença de integração parece pequena, mas muda o uso. No Gemini, o modelo local entra no mesmo fio de conversa, com o histórico preservado, e o app pode sugerir a troca sozinho quando detecta perda de conexão. Em um app separado, o usuário precisa lembrar de abrir outro programa e reconstruir o contexto.
+
+## Por que isso importa no Brasil
+
+Um assistente que funciona sem internet resolve um problema concreto em um país onde a cobertura ainda falha em trechos de rodovia, no interior e dentro de prédios com sinal ruim. Hoje, sem conexão, o Gemini simplesmente não responde.
+
+Há dois custos embutidos. O primeiro é o **download de 2,6 GB**, que pesa no plano de dados de quem usa internet móvel pré-paga — e ocupa espaço num aparelho de 128 GB que já vive cheio. O segundo é a **qualidade da resposta**: um modelo pequeno, rodando no celular, erra mais do que o modelo grande na nuvem, e o próprio Google alerta para informações desatualizadas.
+
+Vale também lembrar o que um modelo local não faz: previsão do tempo, preço de ingresso, status de voo e qualquer coisa que dependa de dados atuais continuam exigindo conexão. O ganho está em tarefas que dependem só do que o modelo aprendeu e do que você digitou.
+
+Se o seu problema é espaço no celular, o guia [128 GB ou 256 GB: o que muda no celular](https://www.thezero.com.br/noticia/armazenamento-128-ou-256-gb-celular) ajuda a decidir antes de baixar mais um modelo de vários gigabytes.
+
+## O que isso significa
+
+Um detalhe técnico explica por que o recurso demora a chegar. Modelo local consome **RAM e bateria** de forma constante, e o Android precisa decidir quando liberar memória para o assistente sem travar o resto do sistema. É uma disputa de recursos que não existe quando o trabalho acontece no servidor.
+
+Some a isso a atualização: um modelo na nuvem melhora sem o usuário fazer nada; um modelo baixado no celular precisa de novo download para cada versão. O Google terá de convencer o usuário a gastar mais alguns gigabytes de tempos em tempos.
+
+O Gemini offline é o movimento mais óbvio que faltava: o Google tem o modelo (Gemma 4), tem o app e tem a base instalada do Android. Juntar os três numa conversa única transforma o assistente em algo que funciona no avião, no metrô e na estrada sem sinal.
+
+Nossa leitura: o anúncio, quando vier, vale mais pelo que destrava do que pela potência. Um modelo de bolso não substitui a nuvem — mas cobre justamente os momentos em que a nuvem não está lá.
+
+<Rule>
+O código do app do Google para Android (versão 17.88.13.sa.arm64) mostra uma opção de chat offline no Gemini que baixa o Gemma 4, com cerca de 2,6 GB, e mantém a mesma conversa ao alternar entre modelo local e na nuvem. O recurso é trabalho em andamento, sem data de lançamento, e o Android Authority não conseguiu testar respostas offline.
+</Rule>
