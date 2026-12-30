@@ -1,8 +1,8 @@
 ---
 title: "Codex Cloud passa a mostrar prévia de app de iPhone direto no celular, sem precisar de Xcode"
 seoTitle: "Codex Cloud: prévia de app de iPhone sem Mac nem Xcode"
-seoDescription: "OpenAI adiciona prévia ao vivo de apps de iPhone e iPad ao Codex Cloud: descreva no ChatGPT, teste no navegador e itere. Instalar ainda exige Mac com Xcode."
-excerpt: "Codex Cloud agora mostra prévia ao vivo de apps de iPhone e iPad no navegador, sem Xcode. Publicar e instalar de verdade continua exigindo um Mac."
+seoDescription: "OpenAI adiciona prévia ao vivo de apps de iPhone e iPad ao Codex Cloud: descreva no ChatGPT, teste no navegador e itere. Publicar exige as ferramentas da Apple."
+excerpt: "Codex Cloud mostra prévia ao vivo de apps de iPhone e iPad no navegador, sem Xcode. Publicar ainda exige as ferramentas da Apple e o programa de US$ 99/ano."
 category: ia
 subcategory: ferramentas
 format: noticia
@@ -28,11 +28,11 @@ O exemplo usado na demonstração é um jogo de snowboard chamado **Powderline**
 
 O recurso está disponível para assinantes de **ChatGPT Plus, Pro e Business** com acesso ao Codex Cloud. Para usar, é preciso entrar com a conta que é dona do ambiente de nuvem e abrir o link privado que aparece no chat.
 
-## O que ainda exige um Mac
+## O que a prévia não faz
 
 A prévia não é o app instalado. Segundo a documentação da OpenAI, ela roda no **navegador** e cobre um **subconjunto do SwiftUI**, o framework de interface da Apple. Abrir o link privado no celular não instala nada no aparelho.
 
-Para compilar, assinar e instalar o app nativo de verdade, o caminho continua sendo um **Mac com Xcode**. Ou seja: o Codex Cloud encurta a fase de protótipo e de iteração, mas não elimina a máquina da Apple da etapa final.
+Ela também não substitui as ferramentas de build, assinatura e distribuição da Apple. O binário que chega ao **App Store Connect** é produzido pela cadeia da Apple: pelo **Xcode** no Mac ou pelo **Xcode Cloud**, o serviço de integração e entrega contínua que compila e envia builds na nuvem. O [suporte da Apple](https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/) lista ainda Swift Playground, `altool` e Transporter como formas de enviar um build.
 
 Há também limites de plataforma. O recurso cobre iPhone e iPad; **Apple Watch e Android ficam de fora** da prévia, segundo o [Gadgets360](https://www.gadgets360.com/ai/news/openai-codex-cloud-build-preview-ai-iphone-apps-without-xcode-setup-12525244).
 
@@ -46,7 +46,7 @@ Segundo a [documentação do Codex Cloud](https://developers.openai.com/codex/cl
 
 Vale ajustar a expectativa. Uma prévia no navegador mostra a interface e a lógica do app rodando, mas não substitui o teste no aparelho: sensores, câmera, notificações, desempenho em hardware real e integrações do sistema ficam de fora do que um navegador consegue simular.
 
-Também não é um atalho para a App Store. A Apple exige que o binário seja compilado e assinado com as ferramentas dela, o que hoje significa Xcode em um Mac. O Codex Cloud encurta a ideação, não a certificação.
+Também não é um atalho para a App Store. A distribuição passa pelas ferramentas e pelas regras da Apple, e o Codex Cloud encurta a ideação, não a certificação.
 
 ## Por que isso importa para quem desenvolve
 
@@ -58,7 +58,7 @@ A OpenAI não está sozinha nesse movimento. O Codex chegou ao ChatGPT no iPhone
 
 Para quem desenvolve no Brasil, o gargalo nunca foi a vontade: foi o hardware. Um Mac capaz de rodar Xcode é caro no país, e muita gente começa a programar em Windows ou Linux. Poder prototipar e testar a interface de um app de iPhone direto do celular, com o Codex fazendo o trabalho pesado na nuvem, reduz uma barreira real.
 
-Mas a barreira não desaparece. Para publicar na App Store, ainda é preciso compilar e assinar o app com Xcode e manter uma assinatura do **Apple Developer Program**, que a [Apple cobra 99 dólares por ano](https://developer.apple.com/programs/enroll/) — com isenção possível para organizações sem fins lucrativos, instituições de ensino credenciadas e entidades governamentais.
+Mas a barreira não desaparece. Para publicar na App Store, o app precisa passar pelas ferramentas de build e assinatura da Apple — Xcode no Mac ou Xcode Cloud — e o desenvolvedor precisa manter uma assinatura do **Apple Developer Program**, que a [Apple cobra 99 dólares por ano](https://developer.apple.com/programs/enroll/) — com isenção possível para organizações sem fins lucrativos, instituições de ensino credenciadas e entidades governamentais.
 
 O que muda é a etapa anterior: validar a ideia, testar o fluxo de telas e mostrar um protótipo funcional para alguém. Isso agora cabe num iPhone com assinatura do ChatGPT.
 
@@ -68,8 +68,8 @@ Antes de dar ao Codex acesso ao seu repositório e às suas credenciais, vale re
 
 A OpenAI transformou o Codex Cloud num ambiente de desenvolvimento de iOS sem Mac — para protótipo, não para entrega. É uma mudança de conveniência que atinge em cheio quem não tem hardware da Apple e quer testar uma ideia antes de investir.
 
-Nossa leitura: o anúncio é mais importante pelo que destrava do que pelo que promete. A prévia no navegador resolve o começo do caminho; o fim dele continua passando por um Mac, pelo Xcode e pelos 99 dólares anuais da Apple.
+Nossa leitura: o anúncio é mais importante pelo que destrava do que pelo que promete. A prévia no navegador resolve o começo do caminho; o fim dele continua passando pelas ferramentas de build da Apple e pelos 99 dólares anuais do programa de desenvolvedor.
 
 <Rule>
-A OpenAI adicionou prévia ao vivo de apps de iPhone e iPad ao Codex Cloud em 28 de dezembro: o usuário descreve o app no ChatGPT, testa no navegador ao lado da conversa e pede ajustes, sem instalar Xcode. A prévia cobre um subconjunto do SwiftUI, exige ChatGPT Plus, Pro ou Business, não instala o app no aparelho e não cobre Apple Watch ou Android. Compilar, assinar e instalar continua exigindo um Mac com Xcode.
+A OpenAI adicionou prévia ao vivo de apps de iPhone e iPad ao Codex Cloud em 28 de dezembro: o usuário descreve o app no ChatGPT, testa no navegador ao lado da conversa e pede ajustes, sem instalar Xcode. A prévia cobre um subconjunto do SwiftUI, exige ChatGPT Plus, Pro ou Business, não instala o app no aparelho e não cobre Apple Watch ou Android. Ela não substitui as ferramentas de build, assinatura e distribuição da Apple: o build enviado ao App Store Connect sai do Xcode no Mac ou do Xcode Cloud.
 </Rule>
