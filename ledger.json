@@ -5512,6 +5512,17 @@
       "threads": "https://www.threads.com/@hello.the.zero/post/DhiSHqeEb0H",
       "story": "https://www.instagram.com/stories/hello.the.zero/4062889640263659978",
       "reel": "https://www.instagram.com/reel/DhizS-GOAF2/"
+    },
+    "google-invasao-codigo-gemini-4-hydrogen-carbon": {
+      "article_url": "https://www.thezero.com.br/noticia/google-invasao-codigo-gemini-4-hydrogen-carbon",
+      "pr": 1065,
+      "commit": "7211a0cbeccdefabbd958004949b334dfc7e7071",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-invasao-codigo-gemini-4-hydrogen-carbon.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-invasao-codigo-gemini-4-hydrogen-carbon.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/google-invasao-codigo-gemini-4-hydrogen-carbon-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhj19agld5O/",
+      "slug": "google-invasao-codigo-gemini-4-hydrogen-carbon",
+      "updated_at": "2026-12-30T04:55:45Z"
     }
   }
 }
