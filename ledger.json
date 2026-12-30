@@ -5538,6 +5538,17 @@
       "updated_at": "2026-12-30T07:09:58Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhkFStUkegK",
       "story": "https://www.instagram.com/stories/hello.the.zero/4063396166544879036"
+    },
+    "ant-group-ling-3-3-flash-aberto-mit": {
+      "article_url": "https://www.thezero.com.br/noticia/ant-group-ling-3-3-flash-aberto-mit",
+      "pr": 1067,
+      "commit": "975ea65200b68f91ce45ffda1bdbc0c60dd3fb59",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ant-group-ling-3-3-flash-aberto-mit.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ant-group-ling-3-3-flash-aberto-mit.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/ant-group-ling-3-3-flash-aberto-mit-story.jpg",
+      "ig": "https://www.instagram.com/p/DhkUwrCha9Y/",
+      "slug": "ant-group-ling-3-3-flash-aberto-mit",
+      "updated_at": "2026-12-30T09:24:56Z"
     }
   }
 }
