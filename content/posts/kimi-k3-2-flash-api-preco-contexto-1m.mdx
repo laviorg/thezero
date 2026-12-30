@@ -1,0 +1,89 @@
+---
+title: "Kimi K3.2 Flash: contexto de 1 milhão de tokens por US$ 0,30 o milhão de entrada"
+seoTitle: "Kimi K3.2 Flash: 1M de contexto e preço baixo na API"
+seoDescription: "Moonshot abre a API do Kimi K3.2 Flash: contexto de 1 milhão de tokens, imagem e vídeo, US$ 0,30 por milhão de entrada e US$ 1,20 de saída."
+excerpt: "Kimi K3.2 Flash chega à API com 1 milhão de tokens de contexto, entrada de imagem e vídeo e preço de US$ 0,30 por milhão de tokens de entrada."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2026-12-30T04:30:00-03:00"
+featured: false
+kicker: "IA · modelos"
+author: "nicholas"
+cover: "/images/posts/kimi-k3-2-flash-api-preco-contexto-1m/cover.jpg"
+coverAlt: "Tabela de benchmarks do Kimi K3.2 Flash comparado ao DeepSeek-V4.1-Flash, MiniMax M4, GPT 6.2 Sol e Claude Opus 5.5, em imagem de divulgação da Moonshot AI"
+coverCredit: "Moonshot AI / Divulgação"
+noindex: true
+---
+
+A **Moonshot AI** abriu a API do **Kimi K3.2 Flash**, seu primeiro modelo da linha "Flash", feito para volume e velocidade. O modelo tem janela de **1.048.576 tokens** de contexto, aceita **imagem e vídeo** na entrada e custa **US$ 0,30 por milhão de tokens de entrada** e **US$ 1,20 por milhão de saída**, com entrada em cache a **US$ 0,006 por milhão** — 98% menos que a entrada normal.
+
+Os números estão no [blog técnico do lançamento](https://www.kimi.ai/blog/kimi-k3-2-flash) e na [documentação da plataforma](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart), que já lista o modelo com o identificador `kimi-k3.2-flash`.
+
+## O que é, e para quem é
+
+O K3.2 Flash não substitui o topo de linha da casa. A própria Moonshot diz que o **K3.1 Pro continua mais forte** em tarefas exigentes, como planejamento complexo e revisão de código, e admite que ainda existe distância entre o Flash e os modelos de fronteira.
+
+O posicionamento é outro: trabalho de **alto volume e baixa latência**. Processar documentos, extrair informação, classificar, atender em tempo real e rodar agentes que navegam na web. A empresa também sugere o uso em dupla: o K3.1 Pro como orquestrador e vários K3.2 Flash como executores em paralelo, cada um explorando ou testando uma parte do código.
+
+A janela de 1 milhão de tokens é a mesma do K3.1 Pro, mas a um preço bem menor: **US$ 2 por milhão de entrada** e **US$ 10 por milhão de saída** no Pro, ou US$ 4 e US$ 20 na variante "highspeed".
+
+## O preço, em detalhe
+
+A cobrança é linear em toda a janela: não existe tarifa maior para contextos longos. A tabela divulgada pela Moonshot:
+
+- **Entrada:** US$ 0,30 por milhão de tokens.
+- **Saída:** US$ 1,20 por milhão.
+- **Entrada em cache:** US$ 0,006 por milhão.
+- **Escrita de cache:** US$ 0,30 por milhão (TTL de 5 minutos) ou US$ 0,60 (TTL de 1 hora).
+
+O cache é automático: quando um trecho inicial da conversa já está gravado, os hits passam a ser cobrados como entrada em cache. Para quem repete o mesmo documento em várias chamadas, é a diferença entre pagar US$ 0,30 e US$ 0,006 por milhão.
+
+## Como ele se comporta nos testes
+
+A Moonshot publicou uma tabela comparando o K3.2 Flash com DeepSeek-V4.1-Flash, MiniMax M4, GPT 6.2 Sol e Claude Opus 5.5. Os números que a empresa destaca:
+
+- **APEX-Agents:** 76,2, à frente dos comparados.
+- **AutomationBench-AA:** 76,0, também na liderança do recorte.
+- **GDP.pdf v1.1:** 49,0, o melhor da tabela.
+- **GPQA-Diamond:** 93,2, atrás do GPT 6.2 Sol (96,2).
+- **MMMU-Pro:** 83,9, atrás de GPT 6.2 Sol (87,6) e Claude Opus 5.5 (87,7).
+- **OSWorld v2.1:** 82,1, atrás do MiniMax M4 (83,3).
+
+A leitura honesta: em tarefas de agente e automação o modelo se sai bem para o preço; em conhecimento bruto e multimodal, os modelos maiores ainda ganham. E os benchmarks são os da própria empresa, o que sempre pede cautela.
+
+## Roda em chip chinês
+
+Um detalhe do anúncio diz muito sobre o momento. A Moonshot afirma que o K3.2 Flash foi **adaptado e otimizado** para vários chips, citando especificamente o **Huawei Ascend 950DT** e o **T-Head Zhenwu M890**, com a promessa de gerar tokens com eficiência "sem perda de qualidade do modelo".
+
+Ou seja: o modelo foi desenhado para funcionar bem fora das GPUs da Nvidia, num momento em que a oferta dessas placas segue restrita na China. Para quem serve o modelo por conta própria, isso amplia as opções de infraestrutura — e reduz a dependência de um único fornecedor.
+
+## O que ainda falta
+
+Dois itens importantes não estão prontos. O primeiro são os **pesos abertos**: o blog diz que a Moonshot vai abrir o modelo "nas próximas semanas", sem data. Até lá, o K3.2 Flash é acessível só pelos produtos da empresa e pela API.
+
+O segundo é a disponibilidade: o modelo entrou primeiro no Kimi Work, no Kimi Code, no kimi.ai e no app, com a empresa avisando que a distribuição pode levar até 12 horas para chegar a todos os usuários.
+
+## Como começar a usar
+
+A chamada é compatível com o SDK da OpenAI: basta apontar o cliente para o endereço da plataforma da Moonshot e usar o identificador do modelo. A conta precisa de saldo — o depósito mínimo é de **US$ 1** — e o total recarregado define o nível da conta e os limites de requisições por minuto e por dia.
+
+Dois parâmetros merecem atenção. O **esforço de raciocínio** aceita cinco níveis (`low`, `medium`, `high`, `xhigh` e `max`), com `max` como padrão: para tarefas simples do dia a dia, baixar esse nível reduz custo e latência. E o teto de tokens de resposta começa em **131.072** e pode chegar a **1.048.576**, o que só faz sentido em cargas específicas.
+
+## O que isso significa no Brasil
+
+Para quem desenvolve por aqui, a conta é simples: US$ 0,30 por milhão de tokens de entrada coloca o K3.2 Flash na faixa dos modelos mais baratos com contexto gigante, o que viabiliza processar lote de documentos e contratos sem estourar orçamento. É o tipo de preço que muda a economia de um produto de extração de dados.
+
+Há duas ressalvas. A primeira é que a API é operada por uma empresa chinesa: para dados pessoais de brasileiros, isso exige análise de **transferência internacional** sob a LGPD, com cláusulas contratuais e avaliação de risco. A segunda é o idioma: o material divulgado não detalha o desempenho em português, e vale testar com textos reais antes de trocar o modelo de produção.
+
+Se a ideia é colocar um modelo barato para rodar agentes sozinho, o guia [agente de IA: as permissões que você não deve dar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) ajuda a decidir o que ele pode acessar.
+
+## O que isso significa
+
+O K3.2 Flash é a aposta da Moonshot no mesmo movimento que a Ant Group fez com o Ling: modelo menor, preço agressivo e foco em uso real, não em liderar tabela. A diferença é que a Kimi abre os pesos só depois, e começa vendendo API.
+
+Nossa leitura: o número que importa não é o benchmark, é o US$ 0,006 do cache. Para aplicações repetitivas, é aí que o custo por tarefa cai de verdade — e é isso que costuma decidir a conta no fim do mês.
+
+<Rule>
+A Moonshot AI abriu a API do Kimi K3.2 Flash, seu primeiro modelo "Flash", com contexto de 1.048.576 tokens, entrada de imagem e vídeo e preço de US$ 0,30 por milhão de tokens de entrada e US$ 1,20 por milhão de saída, com cache a US$ 0,006. A empresa diz que vai abrir os pesos nas próximas semanas e que o modelo foi otimizado também para chips chineses, como Huawei Ascend 950DT e T-Head Zhenwu M890.
+</Rule>
