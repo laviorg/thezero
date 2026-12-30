@@ -1,0 +1,74 @@
+---
+title: "Ant Group abre modelo de 560 bilhões de parâmetros com licença MIT e janela de 1 milhão de tokens"
+seoTitle: "Ling-3.3-flash: modelo aberto de 560B com licença MIT"
+seoDescription: "Ant Group libera o Ling-3.3-flash sob licença MIT: 560B de parâmetros, 25B ativos, contexto de 1 milhão de tokens e 41 no índice da Artificial Analysis."
+excerpt: "Ling-3.3-flash chega com pesos abertos sob MIT, 560B de parâmetros e contexto de 1 milhão de tokens. Self-host pede 8 GPUs; API custa em yuan."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2026-12-30T02:00:00-03:00"
+featured: false
+kicker: "IA · modelos"
+author: "nicholas"
+cover: "/images/posts/ant-group-ling-3-3-flash-aberto-mit/cover.jpg"
+coverAlt: "Gráfico do índice de inteligência da Artificial Analysis comparando modelos abertos e proprietários, com destaque para o Ling-3.3-flash em 41 pontos"
+coverCredit: "Ant Group / Divulgação (gráfico: Artificial Analysis)"
+noindex: true
+---
+
+Enquanto o noticiário de tecnologia fechava o ano falando do roubo de código do Gemini, a **Ant Group** abriu os pesos de um modelo próprio. O **Ling-3.3-flash**, divulgado em 26 de dezembro e com a documentação publicada no [Hugging Face](https://huggingface.co/inclusionAI/Ling-3.3-flash), é um modelo **multimodal de mistura de especialistas** com 560 bilhões de parâmetros no total, 25 bilhões ativos por token e janela de contexto de **1 milhão de tokens** para texto, imagem e vídeo.
+
+O detalhe que interessa a quem desenvolve é a licença: **MIT**, uma das mais permissivas que existem. Na prática, isso permite usar o modelo comercialmente, modificá-lo e redistribuí-lo sem pedir autorização nem pagar royalties.
+
+## O que melhorou em relação à versão anterior
+
+O Ling-3.3-flash mantém a escala do Ling-3.2-flash e melhora nos números. Segundo o [comunicado da Ant Group](https://www.antgroup.com/en/news-media/press-releases/1798263000000), o modelo marcou **41 pontos** no índice de inteligência da Artificial Analysis (versão 5.1.1), contra 30 da geração anterior — 11 pontos a mais sem aumentar os parâmetros ativos.
+
+A empresa diz que o resultado o coloca em primeiro entre os modelos abertos da categoria "flash" e em segundo entre todos os modelos de pesos abertos. A [análise do Tao Media](https://www.tao.media/ant-group-releases-ling-3-3-flash-with-mit-licensed-weights-and-a-1m-token-context/), que acompanhou o lançamento, confirma a nota no índice e a posição na comparação.
+
+Os ganhos aparecem com mais clareza em tarefas de vários passos:
+
+- **Automação entre aplicativos:** a taxa média de conclusão de objetivo subiu de 54,5% para **78,7%**. A Ant cita um exemplo em que o modelo seleciona fotos, verifica metadados de fotógrafos e monta uma página de créditos, passando 15 de 15 checagens.
+- **Terminal e código:** no Terminal-Bench 4.1, a taxa de aprovação chegou a **61,1%**, pouco acima do GPT 6.2 Sol (60,1%) e do Claude Opus 5.5 (59,1%), ambos em esforço máximo, segundo a tabela divulgada pela empresa.
+- **Documentos:** no GDP.pdf, o modelo cumpre todos os requisitos em **38,0%** das tarefas, contra 24,8% antes.
+- **Alucinação:** no AA-Omniscience, a taxa caiu de 34,7% para **20,8%**, com acurácia subindo de 31,8% para 34,0%.
+
+A Ant Group também afirma ganho de eficiência de inferência de até **2,75 vezes** na mesma escala de modelo, o que reduz o custo por resposta para quem serve o modelo.
+
+## O que vem junto
+
+O lançamento não é só o modelo. O pacote inclui o **Ling-Harness**, um agente de programação de terminal de código aberto feito para tarefas longas, com compressão repetida de contexto e investigações em paralelo, segundo o Tao Media. A ideia é que o agente aguente sessões de horas, não de minutos.
+
+O modelo está disponível no **Hugging Face** e no **ModelScope**, com guias de execução para SGLang e vLLM. A versão publicada está em **FP8**, formato que reduz memória em troca de pequena perda de precisão — e que já vem quantizada no repositório.
+
+## O que ele faz além de código
+
+O caráter multimodal aparece nos exemplos da própria Ant. Segundo o comunicado, o modelo converte pôsteres estáticos em sites interativos, monta cenas 3D a partir de imagens de referência, gera mockups editáveis de cartazes e produz demonstrações de tipografia animada.
+
+Em um dos casos citados, o modelo analisa uma oferta de cashback do Reino Unido contra licenças da empresa e orientações regulatórias britânicas, e aponta **sete problemas de conformidade** com os trechos e citações correspondentes. É o tipo de tarefa em que acertar a referência importa mais do que escrever bonito.
+
+## O tamanho do bicho
+
+Pesos abertos não significam rodar no notebook. Segundo o próprio cartão do modelo, a execução com a janela nativa de 1 milhão de tokens pede **8 GPUs da classe de 141 GB**, como H200 ou B200, com SGLang ou vLLM.
+
+Os arquivos publicados somam cerca de **566 GB**, segundo os metadados do repositório. Para quem não tem esse hardware, o caminho é a API: **2,2 yuans por milhão de tokens de entrada** e **8,8 yuans por milhão de saída**, com entrada em cache a 0,22 yuan por milhão, segundo o comunicado.
+
+## O que isso significa no Brasil
+
+A licença MIT resolve o problema jurídico e não resolve o problema físico. Um modelo de 560 bilhões de parâmetros em FP8 ocupa centenas de gigabytes, o que coloca o self-host fora do alcance de quase todo mundo — inclusive de empresas brasileiras de médio porte, que teriam de alugar GPUs por hora em nuvem para servir o modelo.
+
+Há duas ressalvas práticas antes de apostar nele. A primeira é o idioma: o cartão do modelo lista **inglês e chinês** como línguas suportadas, sem menção a português. A segunda é a origem: usar a API significa enviar dados a uma empresa chinesa, o que, para dados pessoais de brasileiros, exige análise de transferência internacional sob a **LGPD**.
+
+Em troca, a licença MIT dá algo que os modelos fechados não dão: a possibilidade de baixar os pesos, auditar o comportamento e manter o modelo rodando mesmo se o provedor mudar de preço ou descontinuar o serviço. Para quem trabalha com dados sensíveis e tem infraestrutura, é a diferença entre alugar e ter.
+
+Se o assunto é escolher onde rodar modelos sem depender de uma única nuvem, o guia [agente de IA: as permissões que você não deve dar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) ajuda a pensar no que um agente pode acessar antes de colocar um modelo desses para trabalhar sozinho.
+
+## O que isso significa
+
+A Ant Group entregou no fim do ano um modelo aberto que compete em benchmarks de agente com os fechados de ponta, sob uma licença que não cria dúvida jurídica. É a segunda geração seguida em que a empresa chinesa melhora o resultado sem inflar o número de parâmetros ativos.
+
+Nossa leitura: o anúncio é relevante menos pelo topo da tabela e mais pelo preço e pela licença. Para o desenvolvedor brasileiro, o Ling-3.3-flash é uma opção real de API barata e um lembrete de que "aberto" hoje significa pesos baixáveis, não modelo que roda no seu computador.
+
+<Rule>
+A Ant Group abriu os pesos do Ling-3.3-flash sob licença MIT: modelo multimodal de mistura de especialistas com 560 bilhões de parâmetros totais, 25 bilhões ativos e contexto de 1 milhão de tokens. Ele marcou 41 no índice da Artificial Analysis (contra 30 da geração anterior) e a API custa 2,2 yuans por milhão de tokens de entrada e 8,8 yuans por milhão de saída. Rodar em casa exige 8 GPUs da classe de 141 GB.
+</Rule>
