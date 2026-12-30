@@ -1,8 +1,8 @@
 ---
-title: "Chrome passa a analisar o que você copia para barrar golpe do comando falso"
-seoTitle: "Chrome analisa área de transferência contra golpe ClickFix"
-seoDescription: "Chrome ganhou proteção que analisa comandos copiados de páginas suspeitas e os envia ao Google para bloquear o golpe ClickFix. Recurso exige Proteção Reforçada."
-excerpt: "Nova proteção do Chrome analisa comandos copiados de páginas suspeitas e alerta antes de você colar no terminal. Recurso combate o golpe ClickFix."
+title: "Chrome passou a analisar o que você copia contra o ClickFix — e o golpe cresceu 10 vezes desde então"
+seoTitle: "Chrome contra ClickFix: defesa nova e golpe em alta"
+seoDescription: "Chrome analisa comandos copiados para barrar o ClickFix, mas o golpe cresceu 10 vezes em novembro e mira o Brasil. Veja como a defesa funciona e o que mudou."
+excerpt: "Chrome analisa comandos copiados e alerta antes de você colar no terminal. Em novembro, o ClickFix cresceu 10 vezes e o Brasil ficou entre os mais atingidos."
 category: aplicativos
 subcategory: seguranca-digital
 format: noticia
@@ -16,30 +16,54 @@ coverCredit: "Google/Divulgação"
 noindex: true
 ---
 
-Chrome passa a analisar o que você copia para barrar golpe do comando falso.
+O **Google Chrome** passou a analisar comandos copiados em páginas suspeitas e a avisar antes de você colar o texto no terminal. A defesa, anunciada em outubro, ataca o golpe **ClickFix**, em que a própria vítima executa o ataque ao seguir instruções de uma página falsa. Só que a defesa chegou junto com uma onda: levantamento da Netskope divulgado em 8 de dezembro mostra que as campanhas de ClickFix cresceram **10 vezes** em novembro, na comparação com o mesmo mês de 2025, e o **Brasil está entre os cinco países mais atingidos**.
 
-O **Google Chrome** ganhou uma proteção que analisa **comandos copiados pelo usuário** e, em situações suspeitas, envia o conteúdo aos servidores da empresa para verificação. O objetivo é bloquear o golpe **ClickFix**, em que criminosos induzem a vítima a colar comandos maliciosos no próprio terminal. A novidade foi anunciada nesta terça (20) no [blog de segurança do Google](https://blog.google/security/our-latest-defenses-against-evolving-web-scams/) e já está disponível para quem usa a **Proteção Reforçada** do navegador.
+## O que o Chrome passou a fazer
 
-## Como é o golpe — e a defesa
+A proteção está no [blog de segurança do Google](https://blog.google/security/our-latest-defenses-against-evolving-web-scams/): quando o navegador entende que você pode ter sido induzido a copiar um comando perigoso, o conteúdo vai para o serviço de **Navegação Segura**, que confirma ou não a ameaça. Se o comando for malicioso, o alerta aparece **antes da execução**.
 
-No ClickFix, uma página exibe um aviso falso — "seu navegador precisa de atualização", "corrija este problema de segurança" — e orienta a vítima a copiar um comando e executá-lo no **PowerShell** ou **Prompt de Comando** do Windows. O truque: o texto copiado pode ser diferente do que aparece na tela, e ao executá-lo o usuário instala o malware com as próprias mãos.
+O envio não é automático para tudo. O Google diz que dados capazes de identificar o usuário são removidos antes e que a análise só entra em ação em situações específicas — não é uma varredura de tudo o que você copia.
 
-Com a nova proteção, o Chrome detecta quando você pode ter sido induzido a copiar um comando perigoso e encaminha o conteúdo ao serviço de **Navegação Segura** do Google; se o perigo for confirmado, um alerta aparece antes da execução, como explica o [Canaltech](https://canaltech.com.br/apps/google-comeca-a-ler-o-que-usuario-copia-no-chrome-entenda-o-motivo/). O Google diz que informações capazes de identificar o usuário são removidas antes do envio — e que a análise **não lê tudo** o que é copiado, só em situações específicas.
+Junto veio mais: a detecção de **falso suporte técnico**, antes feita por um modelo no próprio aparelho, passou a usar um modelo **Gemini** nos servidores do Google, capaz de reconhecer falsos antivírus e páginas que simulam atualização de navegador. Os avisos também mudaram de escala, com uma categoria intermediária para **sites suspeitos** (dá para voltar ou seguir) ao lado do alerta vermelho de tela cheia para páginas confirmadamente perigosas.
 
-## Gemini também entra na vigilância
+Segundo o [IT Security](https://www.itsecurity.pt/news/threats/google-reforca-seguranca-do-chrome-contra-clickfix-e-ligacoes-http), o Google ainda tornou padrão para todos os usuários o aviso antes de abrir sites por **HTTP sem criptografia** — antes, esse aviso era exclusivo de quem usava a Proteção Reforçada.
 
-O anúncio inclui outras mudanças. A detecção de **golpes de falso suporte técnico**, antes feita por um modelo de IA no próprio dispositivo, passa a usar um modelo Gemini mais potente nos servidores do Google — capaz de identificar também falsos antivírus e páginas que simulam atualizações de navegador. Segundo a empresa, o texto de uma página só é enviado para análise quando há indícios fortes de fraude, com processamento temporário, sem armazenamento nem uso em treinamento de IA.
+## O golpe mudou depois da defesa
 
-Os alertas também mudam: sites suspeitos, mas ainda não confirmados como maliciosos, passam a ter uma **janela de aviso intermediária** (dá para voltar ou marcar como seguro), enquanto páginas perigosas mantêm o tradicional alerta vermelho de tela cheia.
+Enquanto o Chrome fechava a porta do menu Executar do Windows, os atacantes procuraram outra. O relatório da [Netskope Threat Labs](https://threatlabs.netskope.com/blog/2026/12/clickfix_surge/) descreve três mudanças de rota:
 
-## Como ativar
+- **Win+X em vez de Win+R.** Parte das iscas agora manda abrir o menu do usuário do Windows (Win+X) e não a caixa Executar. O efeito prático é sair do registro `RunMRU` e das regras que olham a relação entre processo pai e filho.
+- **Domínios vindos de blockchain.** Em vez de deixar o endereço da segunda etapa escrito no HTML da página, campanhas resolvem o domínio a partir de contratos inteligentes na **Ethereum** e na **Polygon** — a técnica conhecida como EtherHiding, que já tinha sido vista na rede Base.
+- **Isca mais convincente.** Segundo a Huntress, a página falsa de "verifique que você é humano" passou a rodar mensagens coloridas no terminal e, em pelo menos um caso, construiu uma janela inteira de desafio do Cloudflare com barras de progresso, tudo gerado pelo comando colado.
 
-Tudo isso funciona no modo **Proteção Reforçada**: no computador, vá em Configurações > Privacidade e segurança > Segurança > Proteção reforçada. A opção compartilha mais dados de navegação com o Google do que a Proteção Padrão — o trade-off é verificação mais agressiva contra sites, downloads e extensões maliciosas.
+O volume acompanha a criatividade. Em **novembro**, a Netskope registrou campanhas de ClickFix atingindo **569 organizações e 1.053 usuários**, com concentração em Estados Unidos, Índia, **Brasil**, Austrália e Reino Unido. Os setores mais visados são serviços financeiros, bancos e tecnologia.
 
-## O que isso significa no Brasil
+A [BleepingComputer](https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/) relata ainda que a distribuição passou por anúncios pagos em buscadores — quem pesquisava o nome de um serviço jurídico e clicava no anúncio caía numa cópia do site com a isca — e por sites legítimos comprometidos, incluindo o de uma clínica odontológica cujo pop-up de consentimento abria o falso desafio.
 
-Golpes de "falso suporte" e comandos colados no terminal têm aparecido com frequência em campanhas que miram usuários brasileiros, quase sempre disfarçados de atualização urgente ou de "correção" de problema. A regra prática continua valendo para qualquer proteção: desconfie de página que pede para você copiar e executar comandos — nenhum site legítimo precisa disso. Para reforçar a defesa do PC além do navegador, o guia [antivírus no Windows em 2026: precisa pagar?](https://www.thezero.com.br/noticia/antivirus-windows-2026-precisa-pagar) mostra o que a proteção nativa já cobre.
+## O agente de IA entrou na cadeia
+
+O caso mais elaborado apareceu na análise da [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/), também de 8 de dezembro. Uma campanha mirada em usuários de criptomoedas usa falso CAPTCHA em sites de cotação para instalar uma extensão de navegador que se passa por **visualizador de PDF**.
+
+A extensão coleta cookies, tira capturas de tela e injeta JavaScript nas páginas. Em paralelo, um script em PowerShell alimenta o **OpenCode**, um agente de programação legítimo, com instruções controladas pelo atacante, executadas de tempos em tempos na máquina da vítima. A Microsoft avisa que apagar só a extensão não resolve: é preciso remover também o executor de tarefas do agente e a tarefa agendada, e depois avaliar se sessões e credenciais foram expostas.
+
+## Por que isso importa no Brasil
+
+O Brasil aparecer entre os cinco países mais atingidos não é detalhe de relatório estrangeiro. Golpes de "falso suporte" e comandos colados no terminal circulam há meses em campanhas em português, quase sempre embalados como atualização urgente do navegador ou correção de erro de segurança.
+
+Há também uma assimetria que o relatório deixa clara: a defesa do Chrome depende da **Proteção Reforçada** ligada, que compartilha mais dados de navegação com o Google do que o modo padrão. Quem não ativou continua sem a checagem do comando copiado.
+
+## Como se proteger
+
+A regra prática continua sendo a mais eficaz: **nenhum site legítimo pede para você copiar e executar um comando** para provar que é humano, atualizar o navegador ou corrigir um erro. Desconfie de CAPTCHA que manda abrir Executar, PowerShell ou Prompt de Comando, mesmo quando a página parece ser de uma marca conhecida.
+
+Para ligar a Proteção Reforçada no computador, vá em Configurações > Privacidade e segurança > Segurança > Proteção reforçada. Se você já colou um comando desses, o caminho é trocar as senhas dos sites acessados no navegador, sair das sessões ativas e rodar uma verificação completa. Para decidir o que instalar além disso, o guia [antivírus no Windows em 2026: precisa pagar?](https://www.thezero.com.br/noticia/antivirus-windows-2026-precisa-pagar) mostra o que a proteção nativa já cobre.
+
+## O que isso significa
+
+O ClickFix é o tipo de golpe que não depende de falha no software: depende de pressa e de confiança na tela. O Chrome agora desconfia do texto copiado, e isso ajuda — mas o relatório de dezembro mostra o ataque mudando de tecla, de hospedagem e de isca para continuar funcionando.
+
+Nossa leitura: a defesa vale ligar hoje, sem esperar. E vale tratar qualquer instrução de "cole este comando" como sinal de golpe, não como procedimento técnico.
 
 <Rule>
-O Google Chrome passou a analisar comandos copiados de páginas suspeitas (com envio à Navegação Segura) para bloquear o golpe ClickFix, além de ampliar o uso do Gemini na detecção de fraudes e criar um alerta intermediário para sites suspeitos. Recursos exigem a Proteção Reforçada.
+O Chrome passou a analisar comandos copiados de páginas suspeitas e a avisar antes da execução para barrar o ClickFix, além de usar Gemini na detecção de fraudes e criar alerta intermediário para sites suspeitos. Os recursos exigem a Proteção Reforçada. Em novembro, a Netskope registrou crescimento de 10 vezes nas campanhas, com o Brasil entre os cinco países mais atingidos, e o golpe migrou para Win+X, domínios em blockchain e agentes de IA.
 </Rule>
