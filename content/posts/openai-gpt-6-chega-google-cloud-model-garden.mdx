@@ -1,8 +1,8 @@
 ---
-title: "OpenAI leva GPT-6 ao Google Cloud, e Google vira a única nuvem com os três grandes modelos"
-seoTitle: "GPT-6 no Google Cloud: OpenAI entra no Model Garden"
-seoDescription: "OpenAI coloca GPT-6 Astra, GPT-6.1 Sol e GPT-6 Luna no Model Garden do Google Cloud, em prévia privada. Microsoft segue como parceira principal."
-excerpt: 'GPT-6 Astra, 6.1 Sol e 6 Luna chegam ao Model Garden em prévia privada. Cobrança passa pelo Marketplace do Google. Disponibilidade geral em semanas.'
+title: "GPT-6 na Google Cloud sai da prévia privada em modo limitado, e já existe um 6.3 Astra em disponibilidade geral"
+seoTitle: "GPT-6 na Google Cloud: Limited GA e GPT 6.3 Astra"
+seoDescription: "Documentação de 23/12 mostra modelos da OpenAI no Gemini platform em Limited GA, com acesso por solicitação. GPT 6.3 Astra já é GA; 6.0 e 6.1 seguem em prévia."
+excerpt: "Modelos da OpenAI no Google Cloud entraram em Limited GA, com acesso aprovado caso a caso. O GPT 6.3 Astra já é GA, com 1,05 milhão de tokens de contexto."
 category: ia
 subcategory: negocios-e-politica
 format: noticia
@@ -16,32 +16,73 @@ coverCredit: "Eric Dietrich / Wikimedia Commons (domínio público)"
 noindex: true
 ---
 
-A **OpenAI** e o **Google Cloud** anunciaram nesta quarta (21) uma parceria para levar os modelos de ponta da OpenAI e os fluxos de trabalho do **Codex** ao **Model Garden**, o catálogo de modelos da nuvem do Google, conforme o [comunicado da OpenAI](https://openai.com/index/openai-models-google-cloud). Os três modelos que entram são o **GPT-6 Astra**, o **GPT-6.1 Sol** e o **GPT-6 Luna**.
+A chegada dos modelos da **OpenAI** ao **Google Cloud** deixou de ser anúncio e virou documentação. Atualizada em **23 de dezembro**, a página de modelos parceiros da plataforma Gemini informa que os modelos da OpenAI estão em **Limited GA** — disponibilidade geral limitada —, com acesso **não garantido** e sujeito a aprovação da própria OpenAI.
 
-## O que chega e como funciona
+A mudança é menor do que o "disponibilidade geral em semanas" prometido em outubro, mas maior do que a prévia privada: agora existe um caminho formal de acesso, e não apenas um formulário de interesse.
 
-Segundo o [blog do Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers), cada modelo tem um papel:
+## O que mudou desde outubro
 
-- **GPT-6 Astra:** para trabalho pesado em programação, uso do computador, tarefas profissionais e pesquisa científica.
-- **GPT-6.1 Sol:** inteligência próxima à do Astra, com custo menor.
-- **GPT-6 Luna:** modelo rápido e barato para o uso diário em grande escala.
+No [anúncio de 21 de outubro](https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers), o Google Cloud apresentou três modelos no catálogo: **GPT-6 Astra**, para trabalho pesado; **GPT-6.1 Sol**, com inteligência próxima à do Astra e custo menor; e **GPT-6 Luna**, rápido e barato para uso em escala. Todos em prévia privada para clientes selecionados.
 
-Os modelos já estão em **prévia privada** para clientes corporativos selecionados. Quem quiser acesso precisa pedir por um formulário. Desde já, dá para usar os modelos por API e ligar o **Codex CLI** e o **Codex Desktop** à plataforma Gemini do Google, que faz a inferência. A OpenAI diz que a **disponibilidade geral** está prevista "nas próximas semanas".
+A [documentação atual](https://docs.cloud.google.com/gemini/platform/models/partner-models/openai) reorganiza o quadro. Os modelos parceiros da OpenAI estão em Limited GA, com uma ressalva explícita: o acesso não é automático, é preciso solicitar ao time de conta do Google Cloud, e a OpenAI avalia cada pedido.
 
-## Cobrança e dados
+Dois modelos continuam fora dessa fase: **GPT 6.0 Astra** e **GPT 6.1 Sol** seguem em **prévia privada**. E aparece um nome novo, o **GPT 6.3 Astra**, já marcado como **GA**, com lançamento em dezembro de 2026.
 
-A compra é feita pelo **Google Cloud Marketplace**. Tudo aparece numa única fatura do Google Cloud, e empresas com compromisso de gasto na nuvem podem abater o valor desse compromisso, segundo a OpenAI e o Google. O Google afirma que prompts, contexto e respostas ficam dentro do perímetro de dados do cliente e não são usados para treinar modelos. Retenção zero de dados e computação confidencial aparecem como recursos "em breve".
+## O que o GPT 6.3 Astra entrega
 
-Os modelos rodam em infraestrutura dedicada do Google Cloud. O Google diz que é agora o único provedor de nuvem de grande porte a oferecer os **três principais modelos fechados** (os da OpenAI, da Anthropic e do próprio Google), ao lado de mais de 200 modelos próprios, de terceiros e abertos.
+A ficha do modelo na plataforma lista o essencial:
 
-## E a Microsoft?
+- **Contexto de 1.050.000 tokens**, com até **922 mil** de entrada e **128 mil** de saída.
+- Entrada de **texto e imagem**, saída em texto.
+- **Esforço de raciocínio configurável**, para ajustar quantos tokens de raciocínio o modelo gera.
+- Endpoints **global** e **multi-região dos Estados Unidos**.
 
-A OpenAI faz questão de dizer que a **Microsoft continua sendo a principal parceira de nuvem**. O [Ars Technica](https://arstechnica.com/ai/2026/10/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity/) acrescenta que os modelos devem aparecer também no **Google Antigravity**, a ferramenta de programação com agentes do Google, e no Gemini Agent, mas o Google não detalhou quais modelos. O Google cita ainda o Gemini para empresas como destino, também "em breve".
+A página também diz para que ele foi feito: implementar e testar mudanças de código complexas e produzir entregáveis que seguem modelos fornecidos. É o perfil de trabalho profissional, não de conversa genérica.
+
+## O que "Limited GA" quer dizer
+
+As três fases se confundem no vocabulário de nuvem. **Prévia privada** é acesso por convite, sem compromisso de estabilidade. **GA** é o produto pronto, com suporte e disponibilidade ampla. **Limited GA** fica no meio: o modelo está liberado, mas o acesso depende de aprovação e pode não ser concedido.
+
+No caso da OpenAI dentro do Google Cloud, a aprovação é feita pela própria OpenAI, não pelo Google. Quem quer usar precisa pedir ao time de conta do Google Cloud e, se a política da organização restringir modelos, liberar aquele modelo específico na política.
+
+## A família toda
+
+A documentação cita modelos das famílias **Astra, Sol, Terra e Luna**, com o mesmo pacote de recursos: janela de 1,05 milhão de tokens, entrada de texto e imagem, esforço de raciocínio configurável e os dois endpoints.
+
+O que muda entre eles é o posicionamento — capacidade máxima no Astra, custo menor no Sol, velocidade no Luna — e o estágio de liberação. Nem todos estão no mesmo ponto: alguns estão em GA, outros em prévia privada.
+
+## O que não funciona na plataforma
+
+A lista de limitações é longa e importa para quem pensa em migrar. Segundo a documentação:
+
+- Só a **Responses API** está disponível. Chat Completions, Assistants, Decisions e Sandbox **não** funcionam.
+- Não há **execução remota de código** em sandbox.
+- Não há endpoints na **Europa nem na Ásia-Pacífico**: só global e multi-região dos EUA.
+- Modelos de imagem, voz e áudio, da linha Cyber e outros modelos especializados **não** estão disponíveis.
+- A API em si é a da OpenAI, mas a autenticação passa por **IAM e OAuth 2.0 do Google Cloud**.
+
+Na prática, quem já tem código escrito para a API direta da OpenAI vai precisar de ajustes: o endpoint muda, a autenticação muda e as ferramentas de terceiros que dependem de Chat Completions ficam de fora.
+
+## Por que o Google fez isso
+
+A aposta do Google Cloud é de catálogo. Com os modelos da OpenAI, a empresa passou a ser, segundo o próprio anúncio, a única nuvem de grande porte a oferecer os três principais modelos fechados — OpenAI, Anthropic e os próprios Gemini — ao lado de mais de 200 modelos abertos e de terceiros.
+
+Para o cliente corporativo, a vantagem é contratual: tudo na mesma fatura do Google Cloud, com a possibilidade de abater compromissos de gasto já assumidos. Para o Google, cada token da OpenAI vendido na sua plataforma é receita de infraestrutura.
 
 ## O que isso significa no Brasil
 
-Para quem usa IA no dia a dia, nada muda agora: a prévia é só para clientes corporativos selecionados e as fontes não citam preços, regiões nem data para o Brasil. O impacto prático é para empresas que já pagam o Google Cloud e poderão testar o GPT sem abrir contrato novo, na mesma fatura. Enquanto isso, vale entender qual modelo compensa em cada tarefa. O guia [Modelo menor ou Pro: quando o barato resolve](https://www.thezero.com.br/noticia/modelo-menor-ou-pro) ajuda a decidir.
+Não há região brasileira nem sul-americana na lista: o acesso passa pelo endpoint global ou pelo multi-região dos Estados Unidos, o que implica **tráfego internacional** de dados. Para empresas com dados pessoais de brasileiros, isso exige análise de transferência sob a LGPD, como em qualquer serviço sem região local.
+
+Também não há preço publicado na página do modelo — a cobrança é por pay-as-you-go padrão, com a tabela de preços em página separada. Para quem já é cliente do Google Cloud, o caminho prático é pedir acesso pelo time de conta e comparar o custo por tarefa com o Gemini 4, que roda na mesma plataforma e não exige aprovação.
+
+Se a dúvida é qual modelo usar em cada tarefa, o guia [Modelo menor ou Pro: quando o barato resolve](https://www.thezero.com.br/noticia/modelo-menor-ou-pro) ajuda a decidir antes de assinar qualquer coisa.
+
+## O que isso significa
+
+O GPT-6 no Google Cloud saiu do anúncio e entrou no catálogo, com um caminho de acesso formal e um modelo mais novo já em disponibilidade geral. Não é a abertura total prometida em outubro, mas é o passo que faltava para empresas testarem sem contrato paralelo.
+
+Nossa leitura: o detalhe que decide a adoção não é o benchmark, é a lista do que não funciona. Sem Chat Completions, sem região europeia e sem lote, o GPT 6.3 Astra na plataforma do Google serve para quem vai construir do zero — não para quem quer só trocar uma URL.
 
 <Rule>
-OpenAI e Google Cloud anunciaram em 21/10 que GPT-6 Astra, GPT-6.1 Sol e GPT-6 Luna chegam ao Model Garden, em prévia privada para clientes corporativos. A compra passa pelo Google Cloud Marketplace e pode abater compromissos de gasto. A disponibilidade geral é esperada em semanas, e a Microsoft segue como parceira principal da OpenAI. Não há preço nem data para o Brasil.
+A documentação do Google Cloud atualizada em 23/12 informa que os modelos da OpenAI na plataforma Gemini estão em Limited GA, com acesso sujeito a aprovação, enquanto GPT 6.0 Astra e GPT 6.1 Sol seguem em prévia privada. O GPT 6.3 Astra já está em GA, com contexto de 1.050.000 tokens, entrada de texto e imagem e endpoints global e multi-região dos EUA; só a Responses API é suportada, sem Europa, Ásia-Pacífico, lote ou modelos de áudio.
 </Rule>
