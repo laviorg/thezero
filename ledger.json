@@ -5608,6 +5608,17 @@
       "updated_at": "2026-12-31T06:17:16Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhmkDvYljn6",
       "story": "https://www.instagram.com/stories/hello.the.zero/4064094411221714139"
+    },
+    "relic-y2k-modelo-ia-1999": {
+      "article_url": "https://www.thezero.com.br/noticia/relic-y2k-modelo-ia-1999",
+      "pr": 1082,
+      "commit": "54804283bb98cfcbadde2a19fe3ca41b55a7ec56",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/relic-y2k-modelo-ia-1999.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/relic-y2k-modelo-ia-1999.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/relic-y2k-modelo-ia-1999-story.jpg",
+      "ig": "https://www.instagram.com/p/DhmxTqENXEp/",
+      "slug": "relic-y2k-modelo-ia-1999",
+      "updated_at": "2026-12-31T08:13:01Z"
     }
   }
 }
