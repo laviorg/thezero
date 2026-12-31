@@ -1,12 +1,13 @@
 ---
-title: "Node.js corrige falha no Brotli que permite execução remota de código; atualize"
-seoTitle: "Node.js corrige falha de execução remota no Brotli"
-seoDescription: "Node.js 22.23.4, 24.22.1 e 26.12.1 corrigem 10 falhas, entre elas CVE-2026-111497, no decodificador Brotli, de severidade alta. Veja quem precisa atualizar."
-excerpt: 'Versões 22.23.4, 24.22.1 e 26.12.1 do Node.js corrigem 10 vulnerabilidades. A mais grave está no Brotli e permite executar código remoto.'
+title: "Node2Shell entra na lista de falhas já usadas em ataque, e a correção é de outubro"
+seoTitle: "Node2Shell: falha do Node.js já é usada em ataque"
+seoDescription: "CVE-2026-111497, no decodificador Brotli do Node.js, entrou na lista americana de falhas exploradas. Correção saiu em 21/10 nas versões 22.23.4, 24.22.1 e 26.12.1."
+excerpt: "A falha do Brotli corrigida em 21/10 entrou na lista americana das já usadas em ataque. Quem roda Node.js precisa conferir versão no ar e reiniciar o serviço."
 category: aplicativos
 subcategory: seguranca-digital
 format: noticia
 date: "2026-10-22T15:07:07-03:00"
+updated: "2026-12-30T21:05:00-03:00"
 featured: false
 kicker: "Segurança · Node.js"
 author: "nicholas"
@@ -16,24 +17,64 @@ coverCredit: "Derrick Coetzee / Wikimedia Commons (CC0)"
 noindex: true
 ---
 
-O projeto **Node.js** publicou na quarta (21) versões de segurança para as linhas 26.x, 24.x e 22.x, com correção para **10 vulnerabilidades**. As versões corrigidas são **v26.12.1**, **v24.22.1** e **v22.23.4**, segundo o [aviso oficial do projeto](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases). A mais séria é a **CVE-2026-111497**, uma falha no decodificador **Brotli** que permite execução remota de código.
+A falha que o **Node.js** corrigiu em 21 de outubro ganhou um status pior em dezembro: entrou na lista americana de vulnerabilidades já usadas em ataque real. A **CVE-2026-111497**, apelidada de **Node2Shell**, é uma escrita fora dos limites no decodificador **Brotli** que permite execução remota de código, e a correção existe desde outubro nas versões **26.12.1**, **24.22.1** e **22.23.4**.
 
-## A falha do Brotli
+O problema não é a falha em si, e sim o intervalo entre corrigir e instalar. Segundo o [X-Apps](https://x-apps.com.br/node2shell-falha-critica-node-js-atualizar/), até 7 de dezembro não havia invasão confirmada em fonte pública, apenas tentativas registradas, e uma nova leva de correções estava anunciada para aquela semana. O [LinuxManaged](https://linuxmanaged.com/pt/blog/node2shell-cve-2026-111497-nodejs-brotli-rce-atualizar) detalha a parte técnica e explica por que o assunto não morre com um comunicado de atualização.
 
-O Brotli é um formato de compressão usado, entre outros lugares, em respostas de sites com `Content-Encoding: br`. O Node.js embute um decodificador Brotli, usado pelo módulo `zlib` e na leitura automática de respostas HTTP nesse formato. De acordo com a [OX Security](https://www.ox.security/blog/node-js-brotli-decoder-out-of-bounds-write-rce-cve-2026-111497/), um dado Brotli malformado faz o decodificador escrever além do fim de um buffer (a área de memória reservada para ele). Isso pode vazar memória ou executar código com os privilégios do processo.
+## O que a falha é
 
-O risco existe quando o programa descomprime Brotli vindo de fonte não confiável, como respostas HTTP buscadas na internet ou arquivos enviados por usuários. A OX Security observa que um firewall de aplicação web não barra o problema. O Node.js classifica a falha como de **severidade alta** e a atribui à dupla Khai Tran e Sylvie Mayer, do OpenAI Codex Security.
+O decodificador Brotli divide o stream em blocos e alterna entre tipos conforme lê. Em versões vulneráveis, essa troca de tipo escreve fora do espaço reservado, o que abre caminho para execução de código.
 
-## O que mais foi corrigido
+O detalhe importante: a falha não é do Node.js em si. Ela está na biblioteca C do Google que o Node empacota, e a mesma biblioteca aparece dentro do Python, do Bun, do curl com decodificação automática e de uma lista longa de projetos que carregam a própria cópia. Por isso o nome mudou três vezes em quatro dias, de Node2Shell para Python2Shell e depois HTTP2Shell, sempre apontando para a mesma CVE.
 
-O aviso lista quatro falhas de severidade alta, três médias e três baixas. Entre as altas estão duas que contornam a verificação de nome de host em certificados TLS, uma delas (CVE-2026-105483) só nas linhas 26.x e 24.x, e um erro em `dns.resolve`, que corta nomes com caractere nulo. As atualizações também trazem versões novas de c-ares, Undici e OpenSSL (nas linhas 24.x e 22.x), de SQLite (na 22.x) e o pacote de certificados confiáveis, atualizado após o comprometimento de uma autoridade certificadora intermediária da eMudhra.
+A **Imperva Red Team** conseguiu executar código em uma imagem oficial do Node.js 24.22.0 sem instrumentar o binário. A mesma entrada foi rejeitada na 24.22.1, a versão corrigida.
 
-Versões fora de suporte também são afetadas e não recebem correção. O projeto lembra que linhas encerradas ficam vulneráveis a cada novo aviso de segurança.
+## Quem precisa fazer alguma coisa
 
-## O que isso significa no Brasil
+Qualquer site, portal, API ou aplicativo que rode em Node.js e esteja exposto à internet. Na prática, isso inclui boa parte dos projetos web feitos sob encomenda na última década, além de serviços internos que recebem dados de fora.
 
-Quem desenvolve ou mantém um servidor, uma API ou uma função na nuvem com Node.js deve conferir a versão com `node -v` e subir para a **22.23.4, a 24.22.1 ou a 26.12.1**. A ação é simples: instale a versão corrigida da sua linha, reinicie os processos e confirme de novo com `node -v`. Quem usa uma linha antiga, como a 20.x ou a 23.x, precisa migrar para uma linha com suporte, já que não há correção para elas. Baixe só pelo [site oficial](https://nodejs.org), e desconfie de scripts de "correção" ou de exploits copiados de repositórios e redes sociais. Se você está começando a programar e instalou o Node.js junto com o editor, o guia [VS Code ou Cursor para quem está começando a programar](https://www.thezero.com.br/noticia/vs-code-vs-cursor-para-quem-comeca) ajuda a montar o ambiente do jeito certo.
+O que não resolve: ter a correção disponível. Node.js não se atualiza sozinho em servidor de produção. É preciso instalar a versão corrigida e reiniciar o processo, e é aí que a fila trava: em muitos casos, ninguém sabe quem é o responsável pelo servidor.
 
-<Rule>
-O Node.js lançou as versões 22.23.4, 24.22.1 e 26.12.1, que corrigem 10 vulnerabilidades. A mais grave, CVE-2026-111497, está no decodificador Brotli e permite execução remota de código ao descomprimir dados maliciosos. Quem usa Node.js em servidores ou APIs deve atualizar; linhas fora de suporte não têm correção.
-</Rule>
+Também não há patch para linha fora de suporte. Versões antigas do Node.js não receberam correção, e continuam vulneráveis enquanto estiverem no ar. O LinuxManaged trata disso como o ponto central: patch em versão EOL não existe, e migrar é a única saída.
+
+## O que a lista americana significa
+
+A lista em questão é a de vulnerabilidades exploradas conhecidas, mantida pelo órgão de cibersegurança do governo dos Estados Unidos. Entrar nela quer dizer que há evidência de uso em ataque, não apenas prova de conceito em laboratório.
+
+Para órgãos federais americanos, a entrada cria prazo obrigatório de correção. Para todo mundo, serve como sinal: se uma falha chegou ali, o exploit existe e está circulando. Não é mais questão de "se".
+
+Vale notar o que a lista não diz. Ela registra uso em ataque, sem apontar alvos. Até o início de dezembro, segundo o X-Apps, não havia invasão confirmada em fonte pública, só tentativas. Isso muda o tom, não a urgência.
+
+## Como saber se o seu site roda Node.js
+
+Quem contratou o site de uma agência raramente sabe a stack. Três caminhos resolvem a dúvida sem virar programador.
+
+O primeiro é perguntar direto, por escrito, com a pergunta específica: "o sistema roda em Node.js, e em qual versão". O segundo é olhar o painel de hospedagem: serviços como Vercel, Netlify e Render informam a runtime usada. O terceiro é pedir ao fornecedor a lista de dependências do projeto, o arquivo de configuração que descreve o que o sistema usa.
+
+## O que perguntar a quem cuida do sistema
+
+O roteiro serve para quem tem site próprio, mas não é da área técnica. São quatro perguntas objetivas, que o time de TI, a agência ou o fornecedor do software alugado conseguem responder.
+
+Primeira: algum sistema nosso roda em Node.js? Segunda: qual versão está no ar hoje, conferida no servidor que roda, não na documentação. Terceira: essa versão está entre as corrigidas, 26.12.1, 24.22.1 ou 22.23.4, ou é posterior? Quarta: o serviço foi reiniciado depois da atualização?
+
+Se a resposta para a última pergunta for "não sei", a atualização provavelmente não valeu. Instalar o pacote e deixar o processo antigo rodando é um dos erros mais comuns em manutenção de servidor.
+
+## Se não der para atualizar hoje
+
+Atualizar é a correção. Quando não dá para fazer na mesma hora, o mínimo é reduzir exposição: restringir quem alcança o serviço, colocar a aplicação atrás de um proxy que filtre requisições malformadas e acompanhar os registros de acesso em busca de padrões estranhos.
+
+Nada disso substitui a versão nova. É paliativo para ganhar alguns dias, não para conviver com a falha por meses.
+
+Para quem está em versão fora de suporte, o plano precisa ser de migração, não de remendo. Cada linha do Node.js tem janela de manutenção, e o fim dela é anunciado com antecedência. Quem perde o prazo fica sem correção de segurança, e a conta chega na forma deste tipo de CVE.
+
+## Por que isso importa para quem não é técnico
+
+A falha permite que um invasor execute comandos no servidor a partir de uma requisição especialmente construída. Em um site de notícias, isso pode significar desde desfiguração da página até acesso a banco de dados com cadastro de leitores.
+
+A boa notícia é que o caminho de defesa é conhecido e barato: manter a versão em dia, reiniciar o serviço e não deixar linha fora de suporte em produção. O [guia sobre como ler um patch day](https://www.thezero.com.br/noticia/como-ler-um-patch-day) explica como separar correção crítica de ruído em boletins de segurança.
+
+A má notícia é o tempo. Uma falha corrigida em outubro que só entra na lista de exploração em dezembro teve quase sete semanas de janela para quem não atualizou, e o custo de descobrir isso tarde é sempre maior do que o de perguntar agora.
+
+<Verdict overrated="comunicado de correção como se fosse atualização feita" underrated="reiniciar o serviço depois de instalar a versão nova" />
+
+Para quem administra servidor, a tarefa desta semana é simples e chata: conferir a versão no ar, atualizar o que estiver fora da lista corrigida, reiniciar e registrar a data. Para quem contrata, é mandar a pergunta e guardar a resposta por escrito.
