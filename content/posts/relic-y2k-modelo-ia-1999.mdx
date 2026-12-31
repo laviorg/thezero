@@ -1,8 +1,8 @@
 ---
 title: "Relic-Y2K: o modelo de IA treinado só com o mundo antes de 2000"
 seoTitle: "Relic-Y2K: IA com corte de conhecimento em 1999"
-seoDescription: "GR lançou o Relic-Y2K-20B-Chat, treinado só com textos anteriores a 2000. Pesos abertos, API a US$ 0,10 por milhão de tokens e um limite claro: o século 21 é futuro."
-excerpt: "Modelo de 20 bilhões de parâmetros tem corte de conhecimento em 31/12/1999, pesos abertos e API barata. Serve para testar previsões sem contaminação de dados."
+seoDescription: "GR lançou o Relic-Y2K-20B-Chat, pré-treinado com textos anteriores a 2000 e com testes de vazamento. Pesos abertos e API a US$ 0,10 por milhão."
+excerpt: "Modelo de 20 bilhões de parâmetros tem corte de conhecimento em 31/12/1999, pesos abertos e API barata. Serve para testar previsões com menor risco de vazamento."
 category: aplicativos
 subcategory: servicos-digitais
 format: noticia
@@ -15,13 +15,13 @@ coverAlt: "Arte oficial do Relic com a palavra RELIC e uma linha do tempo de pon
 coverCredit: "GR / General Reasoning (divulgação)"
 ---
 
-A **GR** (General Reasoning) lançou o **Relic-Y2K-20B-Chat**, um modelo de linguagem treinado apenas com textos escritos **antes de 2000**, com corte de conhecimento em **31 de dezembro de 1999**. O século 21, para ele, é futuro. Os pesos estão abertos no Hugging Face, há uma demonstração pública no ChatY2K e a API cobra **US$ 0,10 por milhão de tokens de entrada** e **US$ 0,30 por milhão de saída**.
+A **GR** (General Reasoning) lançou o **Relic-Y2K-20B-Chat**, um modelo de linguagem **pré-treinado com textos escritos antes de 2000**, com corte de conhecimento em **31 de dezembro de 1999**. Os pesos estão abertos no Hugging Face, há uma demonstração pública no ChatY2K e a API cobra **US$ 0,10 por milhão de tokens de entrada** e **US$ 0,30 por milhão de saída**.
 
 O anúncio está na [página oficial da GR](https://www.gr.inc/releases/relic) e foi detalhado pelo [The Insider](https://www.theinsider.com.br/tech/gr-lanca-relic-y2k-modelo-de-ia-treinado-apenas-com-dados-anteriores-a-2000). A ideia por trás do modelo é menos sobre nostalgia e mais sobre método: como testar a capacidade de uma IA de fazer previsões de longo prazo sem esperar dez anos?
 
 ## Para que serve um modelo preso em 1999
 
-A resposta da GR é transformar o passado em laboratório. Se o modelo só conhece o mundo até 1999, dá para perguntar a ele o que vai acontecer nos anos seguintes e depois comparar a resposta com o que de fato aconteceu, sem o risco de contaminação: um modelo atual já viu o resultado no treinamento.
+A resposta da GR é transformar o passado em laboratório. Se o modelo aprendeu o mundo a partir de um corpus fechado em 1999, dá para perguntar a ele o que vai acontecer nos anos seguintes e comparar a resposta com o que de fato aconteceu, com **menor risco de vazamento**: um modelo atual já viu o resultado no treinamento.
 
 A empresa usa o mesmo argumento para ciência. Previsões teóricas como as ondas gravitacionais, previstas em 1916 e detectadas em 2015, ou o bóson de Higgs, proposto em 1964 e encontrado em 2012, levam décadas para serem verificadas. Um modelo de época permite simular a redescoberta sem que ele saiba a resposta.
 
@@ -29,11 +29,15 @@ A empresa usa o mesmo argumento para ciência. Previsões teóricas como as onda
 
 O Relic-Y2K tem **20 bilhões de parâmetros** e foi pré-treinado com cerca de **1 trilhão de tokens** de textos anteriores a 1º de janeiro de 2000, segundo o The Insider. É um recorte enorme de livros, artigos, páginas antigas e documentos digitalizados.
 
+O corte estrito vale para a primeira etapa. A [página oficial](https://www.gr.inc/releases/relic) descreve três fases: pré-treinamento no corpus histórico, um treinamento intermediário para construir habilidades que o corpus sozinho não ensina e um pós-treinamento com aprendizado por reforço. A GR diz que pretende usar dados sintéticos como estratégia de expansão do corpus, e que vazamento foi tratado como preocupação central, com camadas de defesa: datação do texto, classificador treinado para identificar escrita posterior a 1999, busca por termos que não existiam antes de 2000 e auditoria manual.
+
 A escala importa porque define o que o modelo consegue fazer. Um modelo de 20 bilhões é pequeno para os padrões de 2026, mas suficiente para conversar, resumir e raciocinar sobre assuntos que existiam no século passado.
 
 ## O que ele não sabe
 
-O Relic não conhece smartphones, redes sociais, streaming, carros elétricos populares, a pandemia, os modelos de linguagem. Se perguntarem sobre qualquer coisa posterior a 1999, a tendência é responder com o que parecia plausível na época, e é aí que mora o risco: o modelo não vai dizer "não sei", ele vai inventar com confiança de 1999.
+O Relic não conhece smartphones, redes sociais, streaming, carros elétricos populares, a pandemia, os modelos de linguagem. A GR testou isso: em cerca de 750 perguntas sobre premiados e novos líderes nacionais de 1975 a 2025, o modelo respondeu a um quarto das de 1975–1999 e a quase nenhuma das de 2000–2025.
+
+Quando o assunto é posterior ao corte, a tendência é responder com o que parecia plausível na época, e é aí que mora o risco: o modelo não costuma dizer "não sei", ele inventa com confiança de 1999.
 
 Por isso o uso é de pesquisa, não de atendimento. Para conversar sobre o dia a dia, é inútil; para estudar como o mundo pensava antes da virada, é uma ferramenta rara.
 
@@ -71,7 +75,7 @@ O segundo é que um modelo de 1999 não sabe 1999 inteiro. Ele sabe o que estava
 
 A discussão sobre modelos de "ponto no tempo" toca num problema central da área: quase todo benchmark atual pode estar contaminado, porque os modelos viram as respostas durante o treinamento.
 
-Um modelo que nunca viu o futuro resolve isso pela raiz, ao custo de não servir para nada do presente. A [comparação entre modelos menores e maiores](https://www.thezero.com.br/noticia/modelo-menor-ou-pro) ajuda a situar: aqui, o tamanho não é o ponto, e sim o recorte do dado.
+Um modelo com corpus fechado no passado reduz esse risco pela raiz, ao custo de não servir para nada do presente. A [comparação entre modelos menores e maiores](https://www.thezero.com.br/noticia/modelo-menor-ou-pro) ajuda a situar: aqui, o tamanho não é o ponto, e sim o recorte do dado.
 
 <Verdict overrated="usar um modelo de 1999 como chatbot do dia a dia" underrated="pesos abertos para reproduzir experimentos de previsão" />
 
