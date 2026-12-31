@@ -5621,6 +5621,17 @@
       "updated_at": "2026-12-31T08:13:21Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhmxWU1FvPe",
       "story": "https://www.instagram.com/stories/hello.the.zero/4064152852212599678"
+    },
+    "seedworld-bytedance-modelo-mundo-programavel": {
+      "article_url": "https://www.thezero.com.br/noticia/seedworld-bytedance-modelo-mundo-programavel",
+      "pr": 1083,
+      "commit": "3c0158e3c282e90f46286af809bacd714da00b32",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/seedworld-bytedance-modelo-mundo-programavel.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/seedworld-bytedance-modelo-mundo-programavel.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/seedworld-bytedance-modelo-mundo-programavel-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhm62uZwkRW/",
+      "slug": "seedworld-bytedance-modelo-mundo-programavel",
+      "updated_at": "2026-12-31T09:36:14Z"
     }
   }
 }
