@@ -7,8 +7,9 @@ format: guia
 date: "2026-09-06T10:05:00-03:00"
 kicker: "Windows 11 · PC fraco"
 author: "nicholas"
-cover: "/covers/reviews/windows-11-pc-fraco-o-que-desligar.webp"
-coverAlt: "Cartaz editorial do The Zero em azul-marinho, com a marca da casa e faixa lilás de Sistemas operacionais, para o guia sobre Windows 11 em PC fraco."
+coverCredit: "Windows 11 (build 22000.71) — Wikimedia Commons, domínio público"
+cover: "/images/posts/windows-11-pc-fraco-o-que-desligar/cover.jpg"
+coverAlt: "Tela do Windows 11 com a janela Informações do Sistema aberta à esquerda, a caixa Sobre o Windows ao centro e as especificações do aparelho nos Ajustes à direita"
 ---
 
 No PC fraco, desligue primeiro os programas que sobem com o Windows. Depois esvazie o disco. Só então mexa em efeito visual. Não instale “otimizador”: ele é mais um programa no PC que já não aguenta os que tem.
@@ -17,13 +18,19 @@ Fraco, aqui, é máquina com 8 GB de RAM, ou 4 GB, muitas vezes ainda em HD. O W
 
 <Verdict overrated="script mágico de debloat" underrated="inicialização limpa e espaço em disco" />
 
+## Antes de mexer, veja o que a máquina é
+
+Abra o menu Iniciar, digite `msinfo32` e olhe três linhas: processador, memória física instalada e o modelo do sistema. Nos Ajustes, em Sistema > Sobre, ficam as mesmas informações em texto maior. Anote a quantidade de RAM e o tipo de disco antes de seguir. Sem esses dois números, qualquer ajuste vira chute.
+
+Se você não sabe se o disco é mecânico ou SSD, o Gerenciador de Tarefas responde: aba Desempenho, selecione o disco e veja se aparece "SSD" ou "HDD". É a diferença que mais pesa no uso diário, mais do que qualquer configuração de efeito visual. Para medir se o conjunto dá conta do que você usa, a [calculadora de "meu PC roda"](/ferramentas/meu-pc-roda) ajuda a comparar com os requisitos do programa.
+
 ## O que desligar hoje
 
-Abra o Gerenciador de Tarefas, aba Aplicativos de inicialização, e desative o que você não usa todo dia: atualizador de impressora, loja de jogo que abre sozinha, “assistente” de placa-mãe, cliente de nuvem duplicado. Deixe o que é segurança e o que você realmente abre. Reinicie e veja se o tempo até o desktop caiu.
+A Microsoft documenta dois caminhos para isso. Nos Ajustes, vá em Aplicativos > Inicialização; no Gerenciador de Tarefas, a aba Aplicativos de inicialização faz o mesmo. Alguns programas que não aparecem ali só podem ser desligados pelo Explorador de Arquivos, segundo a própria [página de suporte da Microsoft](https://support.microsoft.com/pt-br/windows/experience/startup-boot/configure-startup-applications-in-windows). Desative o que você não usa todo dia: atualizador de impressora, loja de jogo que abre sozinha, “assistente” de placa-mãe, cliente de nuvem duplicado. Deixe o que é segurança e o que você realmente abre. Reinicie e veja se o tempo até o desktop caiu.
 
 Em Configurações, desligue efeitos de transparência. Isso não transforma um Celeron em outro PC. Tira um pouco de trabalho da placa integrada. Widgets e feed na barra, se você não lê, saem. Aplicativos que você não reconhece saem em Aplicativos instalados — um por vez, reiniciando, para saber o que quebrou.
 
-Sensor de armazenamento pode apagar temporário sozinho. Útil quando o SSD ou o HD está acima de uns 80%. Disco cheio deixa qualquer Windows burro. O que não é otimização: instalar um segundo antivírus. O [Defender basta](/noticia/antivirus-windows-2026-precisa-pagar) na maior parte das casas.
+O Sensor de Armazenamento pode apagar temporário sozinho. Segundo a [documentação da Microsoft](https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense), com as predefinições ele roda quando o aparelho está com pouco espaço em disco, limpa arquivos temporários e esvazia a Lixeira depois de um tempo. Ele não mexe na pasta Downloads nem no OneDrive, a menos que você mande, e só funciona na unidade do sistema, normalmente a C:. A cadência também é configurável: a política do Windows aceita rodar só com disco cheio, todo dia, toda semana ou todo mês, segundo o [Microsoft Learn](https://learn.microsoft.com/pt-br/windows/configuration/storage/storage-sense). Para limpar outras unidades, a Microsoft manda usar Ajustes > Sistema > Armazenamento > Configurações avançadas de armazenamento > Armazenamento usado em outras unidades, porque o Sensor de Armazenamento sozinho não toca nelas. Disco cheio deixa qualquer Windows burro. O que não é otimização: instalar um segundo antivírus. O [Defender basta](/noticia/antivirus-windows-2026-precisa-pagar) na maior parte das casas.
 
 Copilot e recursos de IA locais comem memória em máquina que não tem folga. Se dá para dispensar na sua edição do Windows, dispense. PC fraco não é estação de modelo grande.
 
@@ -35,7 +42,7 @@ Não troque o plano de energia para um modo sem nome achando que é overclock. N
 
 ## O que software não conserta
 
-4 GB de RAM não viram 16 GB por configuração. Se a tampa abre e o pente existe, 8 GB em dual channel é o mínimo honesto em 2026. A diferença está em [16 GB ou 32 GB](/noticia/ram-16-ou-32-gb-2026). HD girando como disco do sistema é o outro muro: um SSD resolve mais que qualquer caixa de “acelerar PC”. Notebook com RAM soldada não tem esse conserto barato. Aí a conversa é usar menos aba, ou trocar a máquina.
+4 GB de RAM não viram 16 GB por configuração. Se a tampa abre e o pente existe, 8 GB em dual channel é o mínimo honesto em 2026. A diferença está em [16 GB ou 32 GB](/noticia/ram-16-ou-32-gb-2026). HD girando como disco do sistema é o outro muro: um SSD resolve mais que qualquer caixa de “acelerar PC”. Notebook com RAM soldada não tem esse conserto barato. O requisito mínimo oficial do Windows 11 é modesto no papel: 4 GB de memória, 64 GB de armazenamento, firmware UEFI com Inicialização Segura e TPM 2.0, segundo a [documentação da Microsoft](https://learn.microsoft.com/pt-br/windows/whats-new/windows-11-requirements). Máquina nesse piso liga e abre o sistema, mas 4 GB é o mínimo para o Windows subir, não para trabalhar com navegador e planilha ao mesmo tempo. Aí a conversa é usar menos aba, ou trocar a máquina.
 
 Feche o que ficou na bandeja. Navegador com trinta abas é RAM, não é “Windows pesado”.
 
@@ -57,7 +64,7 @@ Inicialização enxuta, disco com folga, um antivírus só, update ligado. Se ai
 PC fraco melhora quando sobe menos coisa com ele. Não quando você instala um programa para isso.
 </Rule>
 
-Fontes: [Microsoft Learn, requisitos do Windows 11](https://learn.microsoft.com/pt-br/windows/whats-new/windows-11-requirements) · [Microsoft Learn, Defender Antivírus no Windows](https://learn.microsoft.com/pt-br/defender-endpoint/microsoft-defender-antivirus-windows) · [CERT.br, Cartilha de Segurança](https://cartilha.cert.br/)
+Fontes: [Microsoft Support, aplicativos de inicialização](https://support.microsoft.com/pt-br/windows/experience/startup-boot/configure-startup-applications-in-windows) · [Microsoft Support, Sensor de Armazenamento](https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/manage-drive-space-with-storage-sense) · [Microsoft Learn, requisitos do Windows 11](https://learn.microsoft.com/pt-br/windows/whats-new/windows-11-requirements) · [Microsoft Learn, Defender Antivírus no Windows](https://learn.microsoft.com/pt-br/defender-endpoint/microsoft-defender-antivirus-windows) · [CERT.br, Cartilha de Segurança](https://cartilha.cert.br/)
 
 Mais em [Sistemas operacionais](/aplicativos/sistemas-operacionais) e [Reviews](/reviews).
 
