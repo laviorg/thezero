@@ -1,13 +1,13 @@
 ---
-title: "NVIDIA anuncia família Nemotron 4 de modelos abertos e bench de risco com Microsoft"
-seoTitle: "NVIDIA Nemotron 4: modelos abertos para agentes chegam em 2027"
-seoDescription: "NVIDIA anuncia a família Nemotron 4 de modelos abertos, com o Super em 2027, o Nemotron 3.5 Decision em dezembro e um bench de risco com a Microsoft."
-excerpt: "Anunciada no GTC Washington, a família Nemotron 4 promete gerar tokens 5x mais rápido para agentes. Nemotron 3.5 Decision, de 8 bilhões de parâmetros, sai ainda em dezembro."
+title: "Nemotron 4 fica para 2027, mas o Nemotron 3.5 Decision já saiu com nota 66"
+seoTitle: "Nemotron 3.5 Decision: 8B aberto com nota 66 no Decision Index"
+seoDescription: "NVIDIA anuncia a família Nemotron 4, com o Super em 2027, e já entregou o Nemotron 3.5 Decision, que marcou 66 no Decision Index e empata no topo entre os abertos de até 10B."
+excerpt: "A família Nemotron 4 promete tokens 5x mais rápido em 2027. O Nemotron 3.5 Decision já saiu: 8B abertos, nota 66 no Decision Index e 98 ms por tarefa."
 category: ia
 subcategory: modelos
 format: noticia
 date: "2026-12-02T10:00:00-03:00"
-updated: "2026-12-02T10:00:00-03:00"
+updated: "2026-12-31T11:55:00-03:00"
 featured: false
 kicker: "IA · modelos"
 author: "nicholas"
@@ -20,7 +20,19 @@ cover_source: real
 
 A NVIDIA anunciou nesta segunda-feira (1º), no GTC Washington, a família **Nemotron 4** de modelos abertos, sua aposta para manter a indústria construindo agentes de IA sobre o hardware da empresa. O primeiro integrante, o **Nemotron 4 Super**, chega no início de 2027 com a promessa de gerar tokens **5 vezes mais rápido** que a geração anterior, mantendo precisão de fronteira em tarefas de programação e trabalho corporativo. Versões Ultra e Lightning vêm na sequência.
 
-O anúncio vai além da família principal. A empresa apresentou o **Nemotron 3.5 Decision**, modelo compacto de 8 bilhões de parâmetros previsto para meados de dezembro, feito para tomar decisões rápidas dentro de sistemas de agentes — classificar um documento, escolher qual modelo ou ferramenta acionar, decidir quando escalar a tarefa para um modelo maior. Como os demais Nemotron, terá pesos abertos e poderá ser pós-treinado com dados próprios, rodando na infraestrutura que a empresa escolher — do data center local à nuvem. A ideia é que ele funcione como uma espécie de gerente de linha de frente dos agentes: resolve sozinho as decisões simples e baratas e passa adiante apenas o que exige raciocínio pesado, o que reduz o custo total de operação dos fluxos automatizados.
+O anúncio vai além da família principal. A empresa apresentou o **Nemotron 3.5 Decision**, modelo compacto de 8 bilhões de parâmetros que saiu em 15 de dezembro, feito para tomar decisões rápidas dentro de sistemas de agentes — classificar um documento, escolher qual modelo ou ferramenta acionar, decidir quando escalar a tarefa para um modelo maior. Como os demais Nemotron, terá pesos abertos e poderá ser pós-treinado com dados próprios, rodando na infraestrutura que a empresa escolher — do data center local à nuvem. A ideia é que ele funcione como uma espécie de gerente de linha de frente dos agentes: resolve sozinho as decisões simples e baratas e passa adiante apenas o que exige raciocínio pesado, o que reduz o custo total de operação dos fluxos automatizados.
+
+## O Nemotron 3.5 Decision saiu, com números
+
+O modelo foi publicado em 15 de dezembro com pesos abertos sob a licença OpenMDW 1.1, janela de contexto de 128 mil tokens e 8 bilhões de parâmetros, segundo o [blog técnico da NVIDIA](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/). A [Artificial Analysis](https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision) mediu **66 pontos** no Decision Index, empate na liderança entre os modelos abertos de decisão com menos de 10 bilhões de parâmetros, ao lado do Elephant 9B, da Base Labs, e à frente do Decider Flash v1.3, da Perplexity, com 64.
+
+A nota o coloca no mesmo patamar de modelos fechados da categoria: TypeSafe Jev 1.14 e Gemini Decision 1 também marcaram 66, e o GPT-6 Luna (Decisions), da OpenAI, ficou em 60. Em velocidade, o Nemotron 3.5 Decision leva em média **98 ms por tarefa**, menos da metade da mediana de 206 ms medida pela Artificial Analysis em todos os modelos de decisão testados, o que o deixa como o quarto mais rápido do índice.
+
+## Como funciona um modelo de decisão
+
+Modelo de decisão não é um chat que escreve parágrafos. Ele recebe três coisas: o estado (o chamado de suporte, o documento, a ação que o agente quer executar), a pergunta e uma lista curta de opções. Devolve a escolha e a probabilidade de cada alternativa. Com esse número na mão, a aplicação decide se aceita a resposta, se chama um modelo maior ou se passa para uma pessoa.
+
+É esse desenho que explica o custo. Cada passo de um agente envolve decisões pequenas: qual ferramenta usar, se a ação é segura, se o trecho recuperado é relevante, se a tarefa deve subir para um modelo maior. Se um modelo grande tiver de raciocinar e escrever cada uma delas, o agente fica mais lento e mais caro a cada passo. Segundo a NVIDIA, os modelos de decisão passaram de 20% de todos os pedidos no OpenRouter entre meados de setembro e o fim de outubro de 2026.
 
 ## Coalizão e números de parceiros
 
@@ -43,7 +55,7 @@ O pacote de anúncios inclui uma leva de modelos abertos para setores específic
 - **GR00T 2**: modelo de ação para robôs, que aprende habilidades com demonstrações humanas em vídeo e as transfere para corpos robóticos diferentes. Foxconn testa o modelo na fabricação de servidores e a Siemens avalia usos industriais;
 - **Alpamayo 2 Edge**: modelo de 2 bilhões de parâmetros para mobilidade autônoma além dos carros de passeio — veículos industriais, humanoides e quadrúpedes. A Caterpillar desenvolve tarefas autônomas para sua frota de construção, e a Serve Robotics testa o modelo em robôs de entrega de calçada.
 
-Os modelos abertos da NVIDIA são distribuídos pelo [Hugging Face](https://huggingface.co/collections/nvidia/nvidia-nemotron-v3), OpenRouter e outras plataformas.
+Os modelos abertos da NVIDIA são distribuídos pelo [Hugging Face](https://huggingface.co/collections/nvidia/nvidia-nemotron-v3), OpenRouter e outras plataformas. O Nemotron 3.5 Decision está no [NVIDIA NIM](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b/modelcard), com a ficha técnica do modelo.
 
 ## O que interessa ao Brasil
 
@@ -51,4 +63,4 @@ Para empresas brasileiras, o ponto central é o mesmo de sempre nos modelos aber
 
 Dois recortes têm apelo local direto. O **Kumo**, voltado a dados transacionais, ataca exatamente o problema que assombra o Pix: detecção de fraude e padrões suspeitos em transações, com o modelo treinado nos dados da própria instituição. E o **Alpamayo 2 Edge**, pensado para agricultura, mineração e construção, conversa com dois setores que puxam o PIB brasileiro — o agronegócio, que já opera tratores e colheitadeiras autônomas em testes, e a mineração, onde caminhões autônomos rodam em minas no Pará e em Minas Gerais.
 
-Como sempre com anúncios de fabricante, os números são da própria NVIDIA e o Nemotron 4 Super só chega em 2027. Mas a disponibilidade imediata do CodonFM 5B e a promessa do Decision para este mês dão às equipes algo para testar já. Nosso [guia de preços dos principais modelos de IA](/guias/modelos-ia-precos) ajuda a comparar o custo das alternativas abertas e fechadas disponíveis hoje.
+Como sempre com anúncios de fabricante, os números de ganho são da própria NVIDIA e o Nemotron 4 Super só chega em 2027. No fim de dezembro, rascunhos de documentação dos dois modelos da família, Super e Lightning, apareceram sem que os pesos fossem liberados, segundo o [AlexTech](https://www.alextech.ai/en/news/nvidias-two-nemotron-4-models-appear-in-drafts-weights-stay-locked/), que cita o Lightning com 95 bilhões de parâmetros totais e 7 bilhões ativos por token. Já o CodonFM 5B está disponível e o Decision saiu, então há o que testar agora. Nosso [guia de preços dos principais modelos de IA](/guias/modelos-ia-precos) ajuda a comparar o custo das alternativas abertas e fechadas disponíveis hoje.
