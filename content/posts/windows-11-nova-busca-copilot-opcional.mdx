@@ -7,7 +7,7 @@ category: aplicativos
 subcategory: sistemas-operacionais
 format: noticia
 date: "2026-12-07T02:40:00-03:00"
-updated: "2026-12-07T13:41:01-03:00"
+updated: "2026-12-31T14:40:00-03:00"
 featured: false
 kicker: "Windows 11 · Busca"
 author: "nicholas"
@@ -40,6 +40,16 @@ Essa comparação separa dois problemas comuns. Se o arquivo aparece na pasta, m
 
 A KB também descreve o uso do índice para buscas a partir de **Este Computador**. Isso não significa que toda pasta de rede, disco externo ou arquivo apenas na nuvem apareça do mesmo jeito. Para uma decisão prática, use exemplos que já fazem parte do seu fluxo: um PDF na pasta de trabalho, um arquivo baixado e um documento cujo nome você lembra só pela metade. Não é preciso usar arquivos de clientes para medir se mudou alguma coisa.
 
+## O que a atualização de dezembro mudou
+
+A prévia de novembro não ficou sozinha. Em 8 de dezembro, a Microsoft publicou a atualização cumulativa **KB5135566** (builds 26300.10248, 26200.10248 e 26100.10248), que leva a nova Busca a mais PCs, ainda de forma gradual e com a experiência em inglês na primeira leva, segundo o [TechPowerUp](https://www.techpowerup.com/355610/windows-11-december-update-brings-the-new-search-and-run-dialog-to-more-pcs).
+
+A mesma atualização corrige um comportamento que confundia quem usa teclado com tecla Copilot: segundo a [nota oficial da Microsoft](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update), a tecla abria os Ajustes em vez do Microsoft 365 Copilot para usuários novos, e agora abre o aplicativo certo.
+
+A nota traz ainda um detalhe que passa batido: a atualização sobe componentes de IA para a versão 1.2611.1231.0, entre eles Busca de Imagem, Extração de Conteúdo, Análise Semântica e o modelo dos Ajustes. Esses componentes só instalam em **PCs Copilot+**, ou seja, máquinas com NPU e o pacote de recursos locais. Em um notebook comum, com Windows 11 atualizado, eles não entram, e isso ajuda a explicar por que duas máquinas com a mesma build mostram experiências diferentes na Busca.
+
+ Para saber em qual build o seu PC está, abra o menu Iniciar, digite `winver` e confira a linha de versão e compilação. É esse número, e não a data da última verificação no Windows Update, que diz se a atualização cumulativa de dezembro já entrou. A partir dele você compara com a lista de correções publicada pela Microsoft e sabe se o comportamento que você está vendo corresponde ao que a empresa descreveu.
+
 ## Quando vale instalar a prévia?
 
 **No computador principal**, se a Busca atual encontra o que você precisa, eu esperaria a atualização normal. O ganho de instalar uma prévia só por causa da barra é menor em um PC que precisa continuar funcionando todo dia, principalmente enquanto o recurso começa em inglês. Isso não é recomendação para adiar atualizações regulares de segurança: é uma decisão sobre instalar ou não uma prévia opcional por causa de uma interface.
@@ -52,4 +62,5 @@ A KB também descreve o uso do índice para buscas a partir de **Este Computador
 
 - [Microsoft Support: conteúdo, idioma e liberação gradual da KB5132057](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update).
 - [Windows Experience Blog: ações da Busca e Copilot opcional](https://blogs.windows.com/windowsexperience/2026/10/07/building-windows-for-hybrid-intelligence/).
+- [Microsoft Support: KB5135566, atualização de dezembro de 2026](https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update).
 - [Microsoft Support: como a indexação da Busca funciona](https://support.microsoft.com/en-us/windows/experience/performance-optimization/search-indexing-in-windows).
