@@ -5595,6 +5595,17 @@
       "updated_at": "2026-12-31T04:53:26Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dhmad7IlkbG",
       "story": "https://www.instagram.com/stories/hello.the.zero/4064052227893357286"
+    },
+    "qwen-audio-4-voz-tempo-real-tts-asr": {
+      "article_url": "https://www.thezero.com.br/noticia/qwen-audio-4-voz-tempo-real-tts-asr",
+      "pr": 1081,
+      "commit": "287f4b591b12e81ae395aa4929baa0af65384c4b",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/qwen-audio-4-voz-tempo-real-tts-asr.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/qwen-audio-4-voz-tempo-real-tts-asr.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/qwen-audio-4-voz-tempo-real-tts-asr-story.jpg",
+      "ig": "https://www.instagram.com/p/DhmkBxbBKNb/",
+      "slug": "qwen-audio-4-voz-tempo-real-tts-asr",
+      "updated_at": "2026-12-31T06:16:52Z"
     }
   }
 }
