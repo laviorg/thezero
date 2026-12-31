@@ -7,7 +7,7 @@ category: ia
 subcategory: ferramentas
 format: noticia
 date: "2026-12-05T01:55:00-03:00"
-updated: "2026-12-05T01:55:00-03:00"
+updated: "2026-12-31T13:20:00-03:00"
 featured: false
 kicker: "IA · assistentes"
 author: "nicholas"
@@ -34,6 +34,14 @@ De acordo com o Google, o Gemini 4 Live começa a ser liberado para todos no Gem
 
 Sobre preço para desenvolvedores, o [VentureBeat](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x) calcula cerca de US$ 0,023 por minuto de áudio ativo no Gemini 4 Live, a partir de US$ 3 por milhão de tokens de entrada e US$ 12 por milhão de saída. O site compara esse valor com concorrentes e o apresenta como mais barato, mas a comparação é do veículo, não do Google, e os preços em reais para o Brasil não aparecem nas fontes consultadas.
 
+## O que a ficha técnica mostra
+
+A [documentação do Google Cloud](https://docs.cloud.google.com/gemini/platform/models/gemini/4-live-translate) para o `gemini-4-live-translate` dá o retrato técnico do modelo, e ele é mais estreito do que o anúncio sugere. A entrada de áudio precisa chegar em PCM linear de 16 bits, 16 kHz, mono, e a saída vem em 24 kHz, mono. A janela é de **16.384 tokens de entrada** e **32.768 de saída**, com uma transcrição sincronizada opcional em texto. Não há ajuste fino, execução de código, chamada de função nem cache de contexto: é um modelo de tradução de fala, não um assistente.
+
+Por padrão, o modelo imita o tom, o ritmo e o timbre de quem fala, o que mantém a conversa natural em sessões curtas. Para reuniões longas, a documentação oferece mais de **2.000 vozes predefinidas** em `speechConfig`, o que evita trocar de voz no meio do assunto. O modelo também foi ajustado para ignorar o próprio áudio traduzido quando ele volta pelo alto-falante, problema comum em chamada com viva-voz.
+
+A disponibilidade é o ponto mais limitado. Segundo a documentação, o modelo está em **GA desde 2 de dezembro de 2026**, com data de aposentadoria prevista para 2 de dezembro de 2027 ou depois, e a região listada é apenas `global`. O consumo é só por pagamento conforme o uso: não há throughput provisionado nem inferência em lote. Para quem vai montar um produto em cima disso, significa depender de um endpoint global e de cotas de sessão simultânea da Gemini Live API.
+
 ## A voz com sotaque do Brasil
 
 O anúncio diz que o Gemini 4 Live traz no app vozes com sotaque local dos Estados Unidos, do Reino Unido, da Índia, da Indonésia, da Coreia do Sul e do Brasil, e que o usuário troca a voz diretamente no seletor de vozes. O [Canaltech](https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/) testou o app e contou 11 opções de voz em português, duas delas em português de Portugal. Segundo o site, as vozes chegaram ao app em novembro e agora foram atualizadas para os novos parâmetros de latência e tradução. Para trocar, é preciso abrir as configurações do Gemini e entrar na seção "Voz".
@@ -48,6 +56,7 @@ Para quem desenvolve, a voz brasileira e o preço por minuto são os pontos a co
 
 ## Fontes
 
+- [Google Cloud: ficha técnica do gemini-4-live-translate](https://docs.cloud.google.com/gemini/platform/models/gemini/4-live-translate)
 - [Google: Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
 - [Canaltech: Google lança Gemini 4 Live com sotaque brasileiro e resposta 3x mais rápida](https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-4-live-com-sotaque-brasileiro-e-resposta-3x-mais-rapida/)
 - [VentureBeat: Google unveils Gemini 4 Live and Live Translate](https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x)
