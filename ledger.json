@@ -5665,6 +5665,17 @@
       "updated_at": "2027-01-01T04:23:39Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dho72gYHFIo",
       "story": "https://www.instagram.com/stories/hello.the.zero/4064762005472827869"
+    },
+    "anthropic-bloqueia-ataque-google-codigo-gemini": {
+      "article_url": "https://www.thezero.com.br/noticia/anthropic-bloqueia-ataque-google-codigo-gemini",
+      "pr": 1098,
+      "commit": "505575496f9530e5405220376c3ea810b63af511",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anthropic-bloqueia-ataque-google-codigo-gemini.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anthropic-bloqueia-ataque-google-codigo-gemini.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anthropic-bloqueia-ataque-google-codigo-gemini-story.jpg",
+      "ig": "https://www.instagram.com/p/DhpGh8aB262/",
+      "slug": "anthropic-bloqueia-ataque-google-codigo-gemini",
+      "updated_at": "2027-01-01T05:56:43Z"
     }
   }
 }
