@@ -1,0 +1,79 @@
+---
+title: "Grok 5 entra em beta com API pela metade do preço e 576 mil tokens de contexto"
+seoTitle: "Grok 5 beta: preço, contexto e acesso à API"
+seoDescription: "SpaceXSI abriu o Grok 5 em beta, com API de US$ 2 por milhão de tokens de entrada e 50% de desconto durante o teste. Acesso é limitado a empresas selecionadas."
+excerpt: "O Grok 5 está em beta com 576 mil tokens de contexto, US$ 2 por milhão de tokens de entrada e desconto de 50% na API. O acesso é restrito a equipes escolhidas."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2027-01-01T08:10:00-03:00"
+featured: false
+kicker: "IA · modelos"
+author: "nicholas"
+cover: "/images/posts/grok-5-beta-spacexsi-preco-api/cover.jpg"
+coverAlt: "Arte oficial do anúncio do Grok 5, com o logotipo da SpaceXSI, o texto GROK 5 em branco e uma curva de pontos azuis sobre fundo preto"
+coverCredit: "SpaceXSI / Divulgação"
+cover_source: real
+---
+
+A **SpaceXSI**, braço de inteligência artificial de Elon Musk, colocou o **Grok 5** em beta. O modelo aparece na [documentação oficial](https://docs.grok.com/developers/grok-5-beta) como a aposta da empresa para programação, tarefas com agentes e trabalho de conhecimento. A [Reuters, via Economic Times](https://m.economictimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms), informa que o acesso à API está limitado a equipes empresariais selecionadas durante o teste.
+
+O preço de tabela é de **US$ 2 por milhão de tokens de entrada**, **US$ 6 por milhão de saída** e **US$ 0,20 por milhão de tokens em cache**, com **50% de desconto** na API durante o beta. Usuários podem pedir para entrar na lista; empresas devem falar com o time de contas.
+
+## O que a documentação diz
+
+Os números técnicos do Grok 5 beta, segundo a documentação:
+
+- **Contexto de 576 mil tokens**, somando entrada e saída.
+- **Limite de saída de 128 mil tokens** por padrão, incluindo raciocínio e chamadas de ferramenta.
+- **Níveis de raciocínio** baixo, médio (padrão), alto e máximo.
+- Entrada de texto e imagem, saída de texto.
+- **API Responses**, com chamada de função, busca na web, busca no X e execução de código.
+
+O detalhe do limite de saída importa para quem trabalha com agente: quando o raciocínio consome parte dos 128 mil tokens, sobra menos espaço para a resposta em si. Em tarefas longas, é a diferença entre terminar e ser cortado no meio.
+
+Já o contexto de 576 mil tokens coloca o Grok 5 na mesma faixa dos modelos de fronteira atuais, abaixo dos 1 milhão que a própria empresa promete liberar depois do beta, a preço três vezes maior que o padrão.
+
+## Os números que a empresa divulgou
+
+A SpaceXSI diz que o Grok 5 é um transformer **em loop com 1,8 trilhão de parâmetros**, treinado em **100 trilhões de tokens**. Segundo a empresa, é o primeiro modelo treinado na nova base em C++ da companhia, com **220 mil GPUs da Nvidia** ao longo de **11 dias**, em arquitetura desenhada para os sistemas GB300 NVL72.
+
+A expressão "transformer em loop" descreve uma arquitetura que reaproveita o mesmo bloco de cálculo várias vezes antes de produzir a resposta. Na prática, isso aumenta a capacidade de raciocínio sem crescer o número de parâmetros na mesma proporção, e é o que permite ao modelo gastar mais tempo em problemas difíceis. É uma escolha diferente da de quem só empilha camadas.
+
+A empresa também afirma que a frota atual entrega **cinco vezes mais tokens por GPU** do que com o Grok 4.7, e que o Grok 5 está na fronteira de custo-eficiência. No benchmark de programação com agentes **CodeBench 4.1**, a SpaceXSI calcula **US$ 4,27 por tarefa** para o Grok 5, contra **US$ 15,62** do Opus 5.6, da Anthropic. No **Briefcase**, benchmark de trabalho de conhecimento da Artificial Analysis, diz que o Grok 5 lidera o GPT-6.3 Astra com **55% menos custo**.
+
+## O que é promessa e o que é medido
+
+Vale separar as duas coisas. Os números de treinamento e a comparação de custo por tarefa vêm da própria SpaceXSI, sem auditoria independente publicada até agora. A empresa cita a Artificial Analysis como referência, mas a medição que interessa, a de qualidade por tarefa, ainda depende do model card que a companhia prometeu divulgar.
+
+O que dá para verificar hoje é a ficha técnica da documentação e o preço. E o preço é competitivo: US$ 2 e US$ 6 por milhão de tokens ficam abaixo do que OpenAI e Anthropic cobram pelos modelos de topo, e o desconto de 50% no beta deixa a conta ainda menor para quem for selecionado.
+
+Há também um limite prático. Acesso à API restrito a "equipes empresariais selecionadas" significa que a maioria dos desenvolvedores não consegue testar o modelo agora, mesmo pagando. Quem não foi escolhido simplesmente não vê o modelo na lista.
+
+## O que isso significa para quem desenvolve no Brasil
+
+Para um time brasileiro, o primeiro efeito é de preço em dólar. Um modelo de fronteira a US$ 2 por milhão de tokens de entrada muda a conta de produtos que hoje usam modelos mais caros para tarefas de programação e análise. Com desconto de 50% no beta, a diferença fica maior ainda, embora o acesso seja o gargalo.
+
+O segundo efeito é de arquitetura. Contexto de 576 mil tokens e execução de código como ferramenta nativa empurram o uso para agentes que leem repositório inteiro e rodam testes, não para chat. Quem monta agente com acesso a sistema interno deve lembrar do básico: permissão mínima e revisão humana nas ações que mexem em produção, como detalha o guia [Agente de IA no PC: permissões que você não deve marcar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar).
+
+O terceiro é de dependência. Trocar de fornecedor de modelo ficou mais fácil tecnicamente, porque a API do Grok 5 segue o formato da Responses API e aceita SDK compatível com OpenAI. Mas o custo de migrar prompt, avaliação e ajuste continua real.
+
+## O que ainda não se sabe
+
+Faltam respostas em três frentes. A primeira é o **model card**, prometido para os próximos dias, com os resultados de segurança e as avaliações externas que a empresa mencionou.
+
+A segunda é a disponibilidade para o consumidor. A SpaceXSI não detalhou quando o Grok 5 aparece no aplicativo para assinantes comuns, nem se haverá limite de uso separado.
+
+A terceira é o Brasil. A empresa não informou se o beta de API inclui times brasileiros, nem como fica a cobrança em reais. Pelo histórico da companhia, o caminho costuma ser cartão internacional em dólar.
+
+Vale lembrar a estrutura societária, porque ela explica o nome: a SpaceX comprou a xAI em fevereiro de 2026, e o braço de IA, que já se chamou xAI e depois SpaceXAI, passou a se chamar SpaceXSI em outubro.
+
+<Rule>
+O Grok 5 entrou em beta com API de US$ 2 por milhão de tokens de entrada, US$ 6 de saída e 50% de desconto durante o teste, mas só para equipes empresariais selecionadas. A documentação informa 576 mil tokens de contexto, saída de 128 mil e quatro níveis de raciocínio. A SpaceXSI diz que o modelo tem 1,8 trilhão de parâmetros e lidera benchmarks de custo por tarefa, sem auditoria independente publicada.
+</Rule>
+
+## Fontes
+
+- [SpaceXSI Docs: Grok 5 Beta (documentação oficial)](https://docs.grok.com/developers/grok-5-beta)
+- [Reuters via Economic Times: SpaceXSI launches Grok 5 in beta (01/01/2027)](https://m.economictimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms)
+- [Unite.AI: SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount (31/12/2026)](https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/)
