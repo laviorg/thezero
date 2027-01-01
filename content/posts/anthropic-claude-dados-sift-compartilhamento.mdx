@@ -1,0 +1,76 @@
+---
+title: "Anthropic admite que mandou títulos de chat e localização do Claude para a Sift"
+seoTitle: "Claude enviou dados de usuários à Sift por engano, diz Anthropic"
+seoDescription: "A Anthropic disse que enviou títulos de chat, projeto e artefato à Sift desde junho de 2024 e, em casos limitados, localização do celular. Ela corrige o problema."
+excerpt: "Títulos de conversa e, em casos limitados, localização do celular foram para a fornecedora antifraude Sift de 2024 a 2026. A Anthropic pede desculpas e corrige."
+category: ia
+subcategory: seguranca
+format: noticia
+date: "2027-01-01T06:10:00-03:00"
+featured: false
+kicker: "IA · privacidade"
+author: "nicholas"
+cover: "/images/posts/anthropic-claude-dados-sift-compartilhamento/cover.jpg"
+coverAlt: "Dario Amodei, presidente-executivo da Anthropic, gesticula durante painel em evento com a marca TechCrunch Disrupt ao fundo"
+coverCredit: "TechCrunch / Wikimedia Commons (CC BY 2.0)"
+cover_source: real
+---
+
+A Anthropic revelou na noite de quinta-feira (31) que enviou **sem intenção** títulos de chat, de projeto e de artefato de usuários do Claude para a **Sift**, fornecedora terceirizada que a empresa usa para detectar contas falsas e fraudes. Em casos limitados, também foram compartilhados **dados de localização do celular**. A informação está em [artigo da própria Anthropic](https://support.claude.com/pt/articles/19350237) no centro de ajuda e foi apurada pela [Investing.com](https://br.investing.com/news/stock-market-news/anthropic-diz-que-claude-enviou-dados-de-usuarios-a-terceiros-sem-intencao-2163602).
+
+Segundo a empresa, a Sift não precisava de todos esses dados e eles não deveriam ter sido enviados. A Anthropic diz que corrige o problema para todos os usuários e que a fornecedora trabalha para excluir os dados dos sistemas dela.
+
+## O que foi compartilhado
+
+O item mais amplo são os **títulos de chat**. Na maioria dos casos, são resumos curtos gerados automaticamente pelo Claude, mas a empresa admite que podem citar prompts palavra por palavra e podem ter sido editados pelo próprio usuário. A Sift garantiu que não usa esses títulos para treinar modelos, e a Anthropic afirma que **conversas completas não foram compartilhadas**.
+
+Também foram enviados **endereços de página**. Se você abriu o Claude a partir de um link com um prompt pré-preenchido, o endereço pode ter carregado esse prompt. No Claude Console, o endereço pode ter incluído texto de busca, filtros de uso ou o começo de um prompt de um link compartilhado do Playground.
+
+O terceiro item é o mais sensível: **localização**, em casos limitados. Se o usuário concedeu acesso de localização ao aplicativo do Claude no celular, a Sift pode ter coletado a localização do aparelho em aplicativos abertos entre **setembro de 2025 e julho de 2026**.
+
+## Quem foi afetado e por quanto tempo
+
+A Anthropic lista as superfícies atingidas, com prazos diferentes em cada uma:
+
+- **Claude na web e Claude Desktop**, em todos os planos: junho de 2024 a dezembro de 2026.
+- **Claude Code na web**: janeiro a maio de 2026.
+- **Claude Code no Claude Desktop**: janeiro a dezembro de 2026.
+- **Claude Duet na web e no Desktop**: setembro a dezembro de 2026.
+
+A lista de exclusão é igualmente importante. Segundo a empresa, os títulos **não** foram compartilhados a partir da Claude API, do Amazon Bedrock, do Google Vertex AI, do Microsoft Foundry, do Claude Code no terminal, do Claude Desktop em modo de terceiros nem do Claude for Government. Requisições e respostas de API também não entraram.
+
+Para quem usa Claude no Brasil, isso recorta o alcance: quem consome modelo por API em produto próprio não foi atingido por esse envio. Quem usa o Claude na web ou no aplicativo de desktop, em qualquer plano, está dentro do período mais longo.
+
+## O que a Anthropic pede para você fazer
+
+A empresa dá duas instruções práticas. No celular, atualize o aplicativo do Claude para a versão **1.260709 ou posterior**. Na web e no Claude Desktop, atualize as abas abertas e reinicie o Claude Desktop.
+
+A Anthropic diz ainda que está auditando os dados compartilhados com todos os outros fornecedores e que vai atualizar a página do centro de ajuda se encontrar outros envios indevidos. A empresa prometeu publicar um conjunto de princípios de privacidade e fazer uma auditoria das práticas com fornecedores nos próximos dias.
+
+## O pedido de desculpas e o contexto
+
+O diretor de tecnologia Rahul Patil pediu desculpas pelos incidentes e pela demora em avisar os usuários, segundo a Investing.com. A divulgação veio na véspera do Ano-Novo, mais de duas semanas depois do início da polêmica que envolve a empresa.
+
+Essa polêmica começou quando desenvolvedores encontraram **softwares de rastreamento não divulgados** nas ferramentas da Anthropic. A empresa removeu os recursos no começo de dezembro, dizendo que faziam parte de um teste. A revelação de agora, feita na noite de 31 de dezembro, amplia o problema: não é só rastreamento, é envio de dados a um terceiro.
+
+Vale notar o que a Anthropic não disse. Não informou quantos usuários foram afetados, não detalhou por quanto tempo a Sift guardou os dados e não explicou como o envio passou despercebido por dois anos e meio de operação.
+
+## O que isso significa para quem usa Claude no Brasil
+
+A LGPD trata dados de localização como dado pessoal e exige finalidade específica para o tratamento. Enviar localização a um fornecedor de antifraude pode ser legítimo, mas precisa estar descrito e ser proporcional. A Anthropic admite que a Sift não precisava de tudo o que recebeu, o que é justamente o oposto de proporcionalidade.
+
+Vale entender o papel da Sift nessa cadeia. Ela não é cliente da Anthropic, é fornecedora: um suboperador, na linguagem da LGPD, que trata dados em nome de quem controla. Quando esse envio passa do necessário, a responsabilidade não desaparece porque o dado saiu para terceiro. Quem contrata o serviço precisa saber quais fornecedores recebem o quê, e o contrato deveria dizer isso de forma explícita.
+
+Na prática, três passos ajudam. O primeiro é tirar a permissão de localização do aplicativo do Claude no celular, se ela não for necessária para o seu uso. O segundo é conferir se a sua organização tem contrato de tratamento de dados com a Anthropic e o que ele diz sobre suboperadores. O terceiro é registrar o ocorrido, porque incidente com dado pessoal de titular no Brasil entra na sua avaliação de risco, mesmo quando o controlador é o fornecedor.
+
+Para equipes que montam agentes com acesso a dados internos, o episódio é um lembrete do que já valia antes: o guia [Agente de IA no PC: permissões que você não deve marcar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) começa pela pergunta certa, que é o que o agente precisa saber para fazer a tarefa, e não o que ele poderia acessar.
+
+<Rule>
+A Anthropic admitiu que enviou por engano títulos de chat, projeto e artefato do Claude para a Sift, sua fornecedora de antifraude, de junho de 2024 a dezembro de 2026, além de localização do celular em casos limitados entre setembro de 2025 e julho de 2026. Conversas completas e dados de API não foram compartilhados. A empresa corrige o problema, pede desculpas e promete auditoria de fornecedores.
+</Rule>
+
+## Fontes
+
+- [Anthropic Help Center: Títulos de chat e dados de localização compartilhados erroneamente com nosso provedor de prevenção de fraudes (31/12/2026)](https://support.claude.com/pt/articles/19350237)
+- [Investing.com: Anthropic diz que Claude enviou dados de usuários a terceiros "sem intenção" (01/01/2027)](https://br.investing.com/news/stock-market-news/anthropic-diz-que-claude-enviou-dados-de-usuarios-a-terceiros-sem-intencao-2163602)
+- [Business Insider: Anthropic Says It Sent 2 Years of User Data to Outside Firm (01/01/2027)](https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12)
