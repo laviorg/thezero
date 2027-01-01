@@ -5691,6 +5691,17 @@
       "updated_at": "2027-01-01T07:48:07Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhpTP-Jm7DX",
       "story": "https://www.instagram.com/stories/hello.the.zero/4064864923808031036"
+    },
+    "anthropic-claude-dados-sift-compartilhamento": {
+      "article_url": "https://www.thezero.com.br/noticia/anthropic-claude-dados-sift-compartilhamento",
+      "pr": 1100,
+      "commit": "f55a8ad632b7076df7bfc08cce15ef066dbdf8e5",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anthropic-claude-dados-sift-compartilhamento.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anthropic-claude-dados-sift-compartilhamento.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/anthropic-claude-dados-sift-compartilhamento-story.jpg",
+      "ig": "https://www.instagram.com/p/DhpgmATBLKs/",
+      "slug": "anthropic-claude-dados-sift-compartilhamento",
+      "updated_at": "2027-01-01T09:44:31Z"
     }
   }
 }
