@@ -1,0 +1,79 @@
+---
+title: "Amodei diz que a Anthropic barrou os ataques da semana e pede segurança como prioridade"
+seoTitle: "Anthropic barra ataque e Amodei pede foco em segurança"
+seoDescription: "Um dia depois do roubo de código do Gemini, Amodei disse que a Anthropic evitou ser comprometida e defende mais investimento em segurança, mesmo com modelo mais lento."
+excerpt: "Amodei confirmou que a Anthropic resistiu aos ataques da semana, admitiu que parte disso é sorte e defende ligar recursos de computação a metas de segurança."
+category: ia
+subcategory: seguranca
+format: noticia
+date: "2027-01-01T02:10:00-03:00"
+featured: false
+kicker: "IA · segurança"
+author: "nicholas"
+cover: "/images/posts/anthropic-bloqueia-ataque-google-codigo-gemini/cover.jpg"
+coverAlt: "Dario Amodei, presidente-executivo da Anthropic, sentado em um palco durante evento, usando óculos de armação escura e camisa azul"
+coverCredit: "TechCrunch / Wikimedia Commons (CC BY 2.0)"
+cover_source: real
+---
+
+Um dia depois de o Google revelar que um invasor copiou código de dois modelos Gemini, o presidente-executivo da **Anthropic**, Dario Amodei, confirmou que a empresa também foi alvo de ataques nesta semana e disse que conseguiu barrá-los. A declaração foi publicada no X na quarta-feira (30) e repercutida pela [AFP](https://www.opovo.com.br/noticias/mundo/2026/12/30/anthropic-afirma-que-evitou-ciberataque-um-dia-apos-roubo-de-codigo-no-google.html) e pelo [BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/).
+
+"Conseguimos impedir que os ataques desta semana comprometessem nossos sistemas", escreveu Amodei. Na mesma mensagem, ele admitiu o componente de sorte: quem resiste e quem cai pode depender de acaso, e a segurança da empresa precisa ficar muito mais forte.
+
+## O que a Anthropic diz que aconteceu
+
+A primeira notícia veio pela Reuters, que ouviu uma pessoa a par do caso. Segundo essa fonte, não havia indício de roubo nem de impacto sobre o código-fonte da Anthropic, os dados de clientes ou funcionários, os modelos ou os pesos dos modelos.
+
+Amodei confirmou os ataques depois da reportagem, mas não deu detalhes técnicos: não disse por onde o invasor tentou entrar, nem quando, nem se houve acesso a algum ambiente de teste. A Anthropic não respondeu de imediato ao pedido de comentário da AFP.
+
+A empresa vinha movendo parte da equipe de capacidades de IA para a área de segurança nos últimos meses, segundo o BleepingComputer, e pretende acelerar esse movimento em janeiro. Amodei diz que segurança será a prioridade número um em 2027.
+
+## O que o Google confirmou
+
+O caso do Google está documentado. Em 29 de dezembro, o [blog da empresa](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) informou que, em 24 e 25 de dezembro, houve uma intrusão em um ambiente de teste isolado na nuvem que hospedava modelos Gemini.
+
+O invasor explorou uma falha que envolvia uma **credencial de funcionário** e obteve cópias de código de versões de dois modelos já disponíveis: **Gemini 4 Hydrogen** e **Gemini 4 Carbon**. As equipes de segurança bloquearam o acesso.
+
+O comunicado, assinado por Heather Adkins e Chris Betz, traz três negativas importantes: não há sinais de manipulação dos modelos, de envolvimento de funcionários nem de acesso não autorizado a dados de clientes, usuários ou de treinamento. A empresa diz também não ter visto indício de que o invasor tenha alcançado outros modelos, incluindo os de próxima geração, e que trabalha com as autoridades.
+
+## Código roubado não é modelo roubado
+
+Vale separar três coisas que costumam virar a mesma frase nas redes. **Código** é o que faz o sistema funcionar: trechos de implementação, configuração e ferramentas internas. **Pesos** são o resultado do treinamento, o arquivo que dá ao modelo o comportamento aprendido. **Dados de treino** são o material original.
+
+O Google diz que o invasor copiou código, não pesos, e que não houve acesso a dados de treinamento ou de clientes. Isso reduz o dano, mas não zera o risco. Código de treino e de serving ajuda quem quer reproduzir um modelo por **destilação**, técnica de usar as respostas de um sistema para treinar outro mais barato.
+
+O próprio Google escreve no comunicado que vem vendo várias tentativas de acessar, destilar ou exfiltrar código de modelos de IA, dele e de outras empresas, e cita detecção automatizada e amostragem anti-destilação entre as defesas. Ou seja: o episódio da semana não é um caso isolado, e sim parte de uma campanha.
+
+## O que Amodei propõe
+
+A resposta que o chefe da Anthropic defende é cara e impopular dentro da própria indústria: investir mais em segurança mesmo que isso **desacelere o desenvolvimento dos modelos**.
+
+"Acredito que a resposta certa é aumentar muito nosso investimento em segurança, mesmo que isso atrase o desenvolvimento de modelos", disse. Para ele, a indústria precisa fazer isso em conjunto, numa "corrida para o topo" em segurança.
+
+Amodei também apoiou uma legislação que ligue os recursos de computação disponíveis para pesquisa e desenvolvimento de IA a metas ou padrões de segurança. Na prática, a ideia é condicionar acesso a poder de processamento ao cumprimento de requisitos mínimos de proteção, algo parecido com o que já se discute em outros setores regulados.
+
+O argumento dele combina dois pontos: países democráticos precisam manter a liderança em IA, mas essa liderança não vale nada se propriedade intelectual e modelos podem ser roubados.
+
+## O que isso significa para quem usa essas APIs no Brasil
+
+Para a maioria das empresas brasileiras que consomem modelos por API, o episódio não muda o produto desta semana. Muda a pergunta que vale fazer ao fornecedor: onde ficam os ambientes de teste, quem tem credencial de acesso, o que é registrado em log e qual o prazo de notificação em caso de incidente.
+
+Quem trata dados pessoais em cima desses modelos tem uma camada a mais. A LGPD exige comunicação de incidentes que possam acarretar risco relevante aos titulares, e a resposta do fornecedor entra no seu registro. Vale pedir por escrito o que a empresa garante, em vez de confiar na nota pública.
+
+O caso do Google é o segundo episódio grande em poucos dias no mesmo assunto, e a cobertura do roubo de código do [Gemini 4 Hydrogen e do Carbon](/noticia/google-invasao-codigo-gemini-4-hydrogen-carbon) mostra o que a empresa confirmou até agora. Para quem está montando agente com acesso a sistemas internos, o guia [Agente de IA no PC: permissões que você não deve marcar](https://www.thezero.com.br/noticia/agente-ia-permissoes-que-nao-dar) continua sendo o ponto de partida mais útil.
+
+## O que ainda não se sabe
+
+Não está claro se os dois episódios têm relação. A AFP registra que não ficou evidente de imediato se o ataque à Anthropic e o roubo no Google foram obra do mesmo grupo. Nenhuma das empresas identificou publicamente o invasor, e ambas dizem colaborar com as autoridades.
+
+Também não se sabe o tamanho real do prejuízo no caso do Google: a empresa fala em cópias de código de versões de dois modelos, sem dizer quanto foi levado nem o que exatamente. E a Anthropic, até agora, descreve apenas tentativas que não deram certo.
+
+<Rule>
+Amodei confirmou que a Anthropic barrou os ataques da semana, um dia depois de o Google revelar o roubo de código do Gemini 4 Hydrogen e do Carbon. O Google diz que não houve acesso a dados de clientes ou de treinamento e que não há sinal de manipulação dos modelos. Amodei defende mais investimento em segurança, mesmo com desenvolvimento mais lento, e liga computação a metas de proteção.
+</Rule>
+
+## Fontes
+
+- [AFP / O Povo: Anthropic afirma que evitou ciberataque um dia após roubo de código no Google (30/12/2026)](https://www.opovo.com.br/noticias/mundo/2026/12/30/anthropic-afirma-que-evitou-ciberataque-um-dia-apos-roubo-de-codigo-no-google.html)
+- [BleepingComputer: Anthropic confirms failed cyberattacks amid Google AI breach (31/12/2026)](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
+- [Google: Unauthorized exfiltration from a testing environment (29/12/2026)](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
