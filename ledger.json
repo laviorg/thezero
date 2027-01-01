@@ -5704,6 +5704,17 @@
       "updated_at": "2027-01-01T09:44:53Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhpgnYRFio0",
       "story": "https://www.instagram.com/stories/hello.the.zero/4064923702272463553"
+    },
+    "grok-5-beta-spacexsi-preco-api": {
+      "article_url": "https://www.thezero.com.br/noticia/grok-5-beta-spacexsi-preco-api",
+      "pr": 1101,
+      "commit": "faa110c8dcd0ac5e05afe38f2beb28ea7e7f9d98",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/grok-5-beta-spacexsi-preco-api.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/grok-5-beta-spacexsi-preco-api.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/grok-5-beta-spacexsi-preco-api-story.jpg",
+      "ig": "https://www.instagram.com/p/DhpttYOvp1V/",
+      "slug": "grok-5-beta-spacexsi-preco-api",
+      "updated_at": "2027-01-01T11:39:07Z"
     }
   }
 }
