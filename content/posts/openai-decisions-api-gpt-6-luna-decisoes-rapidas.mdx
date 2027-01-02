@@ -16,7 +16,7 @@ coverCredit: "Carl Lender / Wikimedia Commons (CC BY 2.0); imagem ilustrativa"
 noindex: true
 ---
 
-A **OpenAI** tornou a **Decisions API** disponível para todos os clientes na quinta (22), segundo o [anúncio da empresa](https://openai.com/index/decisions-api). A API usa o **GPT-6 Luna** para responder perguntas de resposta fechada a partir de texto, imagens e dados estruturados, até **10 vezes mais rápido** que o mesmo Luna pela API Responses, de acordo com a OpenAI.
+A **OpenAI** tornou a **Decisions API** disponível para todos os clientes em 22 de outubro, segundo o [anúncio da empresa](https://openai.com/index/decisions-api). A API usa o **GPT-6 Luna** para responder perguntas de resposta fechada a partir de texto, imagens e dados estruturados, até **10 vezes mais rápido** que o mesmo Luna pela API Responses, de acordo com a OpenAI.
 
 ## Para que serve
 
@@ -26,13 +26,31 @@ Aplicativos e agentes tomam muitas decisões pequenas: classificar uma entrada, 
 - **choice:** uma opção entre as que o desenvolvedor informou, com probabilidades e confiança.
 - **score:** uma nota numa escala de níveis, como a gravidade de um dano.
 
-Cada pedido pode ter até **400 perguntas**, o dobro do limite da versão beta, conforme a OpenAI. A [Unite.AI](https://www.unite.ai/openai-makes-decisions-api-generally-available-with-gpt-6-luna/) descreve a documentação técnica: o endpoint é `POST /v1/decisions` e hoje só aceita o `gpt-6-luna`.
+Cada pedido pode ter até **400 perguntas**, o dobro do limite da versão beta. A [documentação técnica](https://platform.openai.com/docs/guides/decisions) confirma o desenho: o endpoint é `POST /v1/decisions`, o pedido tem três partes (modelo, entrada e lista de perguntas) e a resposta vem num array de respostas identificadas pelo nome que o desenvolvedor deu a cada pergunta.
 
 ## O que mudou desde o beta
 
-A versão aberta ganhou integração nativa com o **GPT-Live**, cache de prompt para contexto repetido e opção de processar os dados dentro dos EUA ou da Europa (residência de inferência). Também aceita entrada em JSON e imagens dentro das perguntas, e a empresa melhorou a latência com mais capacidade em regiões da Ásia.
+A versão aberta ganhou integração nativa com o **GPT-Live**, cache de prompt para contexto repetido e opção de processar os dados dentro dos EUA ou da Europa (residência de inferência). Também aceita entrada em JSON, imagens dentro das perguntas, imagens hospedadas por URL e histórico de conversa, e a empresa melhorou a latência com mais capacidade em regiões da Ásia.
 
-A OpenAI cita testes de clientes. A Datadog diz ter obtido resposta 40 vezes mais rápida (p95) que modelos de ponta, com precisão parecida, ao avaliar o risco de comandos gerados por agentes. A Ramp relata resposta 4 vezes mais rápida e 30% mais barata que o Luna comum. A Sierra fala em menos de 280 ms (p95) e custo 90% menor por chamada. São números das próprias empresas, não de medição independente.
+A documentação acrescenta duas coisas que interessam a time grande: relatório de uso por organização, para acompanhar tokens e número de pedidos, e Private Link, para mandar requisições por conexão privada em vez da internet pública.
+
+Há um limite que não mudou: o único modelo aceito continua sendo o `gpt-6-luna`. Quem quiser usar o Carbon do Google, o GPT-6.3 Astra ou o Claude nesse formato não tem essa opção pela Decisions API.
+
+## Quem está usando e o que diz
+
+A OpenAI cita usos internos. O time do Dots usa a API para reduzir tempo de resposta; o time de finanças pessoais classifica descrições de transações; e o time de comunicação classifica cobertura por tema e nota, para separar o que merece revisão.
+
+Entre clientes, a Box relata cerca de 5 vezes mais velocidade na escolha de rota em 30 casos de certificado de seguro, com a mesma precisão da API Responses, mandando os casos de baixa confiança para revisão humana. A Datadog diz ter obtido resposta 40 vezes mais rápida (p95) que modelos de ponta, com precisão parecida, ao avaliar risco de comandos gerados por agentes. A Ramp relata resposta 4 vezes mais rápida e 30% mais barata que o Luna comum. A Sierra fala em menos de 280 ms (p95) e custo 90% menor por chamada.
+
+São números das próprias empresas e da OpenAI, não de medição independente. Servem como ordem de grandeza, não como promessa de contrato.
+
+## Quanto custa
+
+A Decisions API não tem tabela própria na [página de preços da OpenAI](https://platform.openai.com/docs/pricing): a cobrança é por token do `gpt-6-luna`. No nível Standard, com tarifa curta, são US$ 0,10 por milhão de tokens de entrada e US$ 0,50 por milhão de saída; acima de 272 mil tokens de entrada, valem as tarifas longas, de US$ 0,20 e US$ 0,75. A entrada em cache sai a US$ 0,01, e a Batch API cobra US$ 0,05 e US$ 0,25.
+
+Vale ler a tabela com atenção porque o modelo é barato por token, mas cada decisão pode carregar contexto repetido. Cache de prompt é o que impede a conta de crescer linearmente com o número de perguntas.
+
+Na prática, o teste cabe numa tarde. Pegue algumas centenas de exemplos que você já classificou à mão, rode pelas duas rotas, Decisions e Responses, e compare acerto, custo e latência. Se a Decisions acertar o mesmo com uma fração do tempo, ela vira a etapa de triagem e o modelo grande fica só para o caso difícil.
 
 ## Concorrência
 
@@ -40,7 +58,11 @@ O [TechCrunch](https://techcrunch.com/2026/10/22/openai-makes-its-jev-competitor
 
 ## O que isso significa no Brasil
 
-A notícia é para quem desenvolve: a API serve para classificar mensagens, triar chamados ou rotear pedidos sem pagar o tempo de um modelo grande. A OpenAI não citou preço para o Brasil nem hospedagem local, e as regiões de residência de inferência citadas são só EUA e Europa. Quem não programa não precisa fazer nada, mas vai notar a ideia por trás: usar o modelo menor onde ele basta. O guia [Modelo menor ou Pro: quando o barato resolve](https://www.thezero.com.br/noticia/modelo-menor-ou-pro) mostra como decidir isso no uso diário.
+A notícia é para quem desenvolve: a API serve para classificar mensagens, triar chamados ou rotear pedidos sem pagar o tempo de um modelo grande. A OpenAI não citou preço para o Brasil nem hospedagem local, e as regiões de residência de inferência citadas são só EUA e Europa. Para quem precisa de dado processado no Brasil, o caminho continua sendo avaliar fornecedor por fornecedor.
+
+Há dois usos que aparecem rápido em produto brasileiro. O primeiro é triagem de atendimento: classificar uma mensagem de cliente em uma lista fechada de assuntos antes de chamar um modelo maior, o que corta custo e latência. O segundo é conferência de documento: dado um contrato ou um comprovante, devolver probabilidade de um campo estar presente e uma nota de confiança, deixando o caso duvidoso para revisão humana.
+
+Quem não programa não precisa fazer nada, mas vai notar a ideia por trás: usar o modelo menor onde ele basta. O guia [Modelo menor ou Pro: quando o barato resolve](https://www.thezero.com.br/noticia/modelo-menor-ou-pro) mostra como decidir isso no uso diário, e o [guia de preços dos modelos de IA](/guias/modelos-ia-precos) reúne as tarifas dos concorrentes.
 
 <Rule>
 A OpenAI abriu a todos a Decisions API, baseada no GPT-6 Luna. Ela responde perguntas fechadas com probabilidade, escolha ou nota, até 10 vezes mais rápido que o Luna na API Responses, com até 400 perguntas por pedido. Os números de ganho de velocidade vêm da OpenAI e de clientes. O produto concorre com o Jev, da TypeSafe. A residência de inferência citada é nos EUA e na Europa, sem informação para o Brasil.
