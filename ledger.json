@@ -5735,6 +5735,17 @@
       "updated_at": "2027-01-02T04:51:27Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/Dhrj1HHlS64",
       "story": "https://www.instagram.com/stories/hello.the.zero/4065500768360548985"
+    },
+    "claude-opus-5-6-retencao-dados-empresas": {
+      "article_url": "https://www.thezero.com.br/noticia/claude-opus-5-6-retencao-dados-empresas",
+      "pr": 1112,
+      "commit": "f0d50fffc3a4a09bc7a3a30597cc855948c08751",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/claude-opus-5-6-retencao-dados-empresas.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/claude-opus-5-6-retencao-dados-empresas.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/claude-opus-5-6-retencao-dados-empresas-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhryd6LhWOu/",
+      "slug": "claude-opus-5-6-retencao-dados-empresas",
+      "updated_at": "2027-01-02T06:59:19Z"
     }
   }
 }
