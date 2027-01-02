@@ -1,0 +1,73 @@
+---
+title: "Plaud diz que invasor acessou gravações, transcrições e resumos de IA de clientes"
+seoTitle: "Plaud: invasor acessou gravações e transcrições"
+seoDescription: "A Plaud detectou acesso não autorizado em parte do armazenamento na AWS em 15 de dezembro e confirmou em 31 que gravações e resumos de IA foram acessados."
+excerpt: "A Plaud detectou acesso não autorizado em parte do armazenamento na AWS em 15 de dezembro e confirmou em 31 que gravações e resumos de IA foram acessados."
+category: ia
+subcategory: seguranca
+format: noticia
+date: "2027-01-02T04:10:00-03:00"
+featured: false
+kicker: "IA · segurança"
+author: "nicholas"
+cover: "/images/posts/plaud-invasao-gravacoes-transcricoes/cover.png"
+coverAlt: "Dois gravadores Plaud Note Pro, um prateado e um preto, em foto oficial de produto sobre fundo escuro"
+coverCredit: "Plaud / Divulgação"
+coverSource: "https://security.plaud.ai/notice"
+cover_source: real
+---
+
+A **Plaud**, que vende gravadores e prendedores com IA para reuniões, informou que um invasor acessou arquivos de parte dos clientes. Em [aviso publicado em 31 de dezembro](https://security.plaud.ai/notice), a empresa afirma que detectou atividade não autorizada em uma porção limitada do armazenamento na AWS em **15 de dezembro** e que, no último dia do ano, confirmou que **gravações, transcrições e resumos de IA** de um subconjunto de clientes foram acessados.
+
+A empresa diz que os aparelhos continuam seguros, que a operação global não foi interrompida e que especialistas independentes confirmaram a contenção do acesso. Até o momento, segundo a Plaud, não há evidência de uso indevido dos dados afetados.
+
+## O que a empresa confirmou
+
+O aviso é direto sobre o que aconteceu e vago sobre a extensão. A Plaud afirma que acionou as autoridades e contratou uma empresa de segurança, e que vem implementando medidas adicionais de proteção. Diz também que a informação afetada varia de pessoa para pessoa e que clientes afetados receberam um e-mail específico.
+
+Quem recebeu a mensagem dizendo que o espaço de trabalho não foi afetado não precisa fazer nada, segundo a empresa. Quem foi afetado consegue entrar na página do aviso para ver respostas adicionais, mas a própria Plaud avisa: a página não mostra quais arquivos de cada cliente foram acessados.
+
+## O que continua sem resposta
+
+O [The Verge](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) perguntou quantos clientes foram afetados e a porta-voz da empresa, Stella Hall, não respondeu. O número de usuários da Plaud ajuda a dimensionar o risco: a empresa diz ter mais de 3 milhões de usuários no mundo e vende desde prendedores de IA até fones que gravam reuniões.
+
+Também não há informação pública sobre quais arquivos vazaram, de que tipo de conversa, nem se havia dados sensíveis no material. E não há prazo divulgado para que a empresa detalhe o que cada cliente perdeu.
+
+## Por que uma gravação vazada é diferente de um e-mail vazado
+
+Um vazamento de e-mail expõe quem escreveu. Um vazamento de gravação expõe quem falou, inclusive quem nunca teve conta no serviço. Quem participou de uma reunião gravada por outra pessoa não recebe aviso da Plaud, não tem login para consultar e muitas vezes nem sabe que a conversa foi gravada e subiu para a nuvem.
+
+É a assimetria central dos gravadores com IA: o titular do dado nem sempre é o cliente. E uma transcrição com resumo gerado por IA é pior que o áudio bruto em um aspecto, porque entrega a conversa já organizada, com nomes, decisões e próximos passos.
+
+Vale pensar no que um invasor faz com esse material. Uma transcrição de reunião entrega nomes de fornecedores, valores em negociação, prazos e quem decide o quê. É matéria-prima para um golpe direcionado: o e-mail que cita o projeto certo, o fornecedor certo e o valor certo tem muito mais chance de passar. A Plaud diz não ter evidência de uso indevido até agora, e essa é a informação que vale acompanhar nas próximas semanas, não a data do comunicado.
+
+## O que a LGPD exige de quem grava
+
+Para empresas brasileiras que usam esse tipo de aparelho, a obrigação não é da Plaud, é de quem controla a gravação. A LGPD trata quem decide sobre o tratamento dos dados como controlador, e a Resolução CD/ANPD nº 15, de 2024, [determina](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024) que o controlador comunique à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante.
+
+O prazo para a comunicação à ANPD é de **três dias úteis**, contados do conhecimento do incidente, segundo o artigo 6º da mesma resolução. Traduzindo para o caso Plaud: se a sua empresa grava reuniões com clientes nesses aparelhos e descobriu agora que o material estava na nuvem afetada, a pergunta que importa não é o que a Plaud vai fazer, e sim se a sua empresa precisa comunicar o incidente.
+
+## O que fazer se você usa Plaud no Brasil
+
+O primeiro passo é procurar o e-mail da Plaud na caixa de entrada, incluindo spam, e verificar se o seu espaço foi identificado como afetado. Se foi, vale pedir por escrito a lista de arquivos atingidos, mesmo que a empresa ainda não tenha essa resposta pronta: é essa lista que permite avaliar o risco real e, se necessário, cumprir o dever de comunicar.
+
+O segundo é revisar o que está na nuvem. Gravações antigas de reuniões com clientes, entrevistas e conversas internas costumam ficar guardadas por conveniência, sem prazo de descarte. Apagar o que não tem mais uso reduz a superfície do problema na próxima vez.
+
+O terceiro é combinar com quem é gravado. Avisar no começo da reunião que o áudio vai para um serviço de transcrição não é formalidade: é o que separa uma prática aceitável de uma coleta sem base legal. Para entender como esse tipo de exigência aparece em outros serviços, o texto sobre [o compartilhamento de dados do Claude com a Sift](/noticia/anthropic-claude-dados-sift-compartilhamento) mostra como empresas de IA têm sido cobradas pelo destino de dados de clientes.
+
+## O contexto
+
+A Plaud é uma das marcas mais visíveis da categoria de gravadores com IA, que cresceu junto com a promessa de transformar reunião em ata automaticamente. O modelo de negócio é simples: o aparelho captura, o aplicativo transcreve, a nuvem guarda. Cada uma dessas três etapas é um ponto de exposição, e a terceira é a que costuma ficar fora do radar do usuário.
+
+A empresa não informou se vai notificar autoridades de proteção de dados de outros países nem se pretende publicar um relatório técnico do incidente. Procurada, a Plaud não deu prazo para novas atualizações.
+
+<Rule>
+O vazamento da Plaud atinge também quem nunca teve conta: quem foi gravado. Para empresas no Brasil, a pergunta prática é se a sua própria gravação estava na nuvem afetada e se isso exige comunicação à ANPD em até três dias úteis.
+</Rule>
+
+## Fontes
+
+- [Plaud Cybersecurity Incident: What You Need to Know — Plaud](https://security.plaud.ai/notice)
+- [Plaud says a hacker may have accessed your private recordings and conversations — The Verge](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
+- [Resolução CD/ANPD nº 15, de 24 de abril de 2024 — Imprensa Nacional](https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024)
+- [Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed — 9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)
