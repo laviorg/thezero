@@ -1,8 +1,8 @@
 ---
 title: "Google anuncia o Gemini 4 Carbon, mas só ciberdefensores podem usar por enquanto"
 seoTitle: "Gemini 4 Carbon: modelo do Google tem acesso restrito"
-seoDescription: "O Gemini 4 Carbon lidera o índice da Artificial Analysis com 59 pontos, mas começa só para ciberdefensores do Fairwind. Preços, testes e o que o público pode usar."
-excerpt: 'O Google anunciou o Gemini 4 Carbon, líder em índice independente, mas o acesso começa só com ciberdefensores do programa Fairwind. Argon segue aberto.'
+seoDescription: "O Carbon abriu em 10/11, custa US$ 4 e US$ 20 por milhão de tokens e absorveu o Argon. Só o Carbon for cyber segue restrito."
+excerpt: 'O Carbon abriu em 10/11 e custa US$ 4 e US$ 20 por milhão de tokens. O Argon foi desligado em 15/12 e a cibersegurança virou allowlist.'
 category: ia
 subcategory: modelos
 format: noticia
@@ -16,28 +16,44 @@ coverCredit: "Google / Divulgação"
 noindex: true
 ---
 
-O Google anunciou na quarta-feira (28) o **Gemini 4 Carbon**, que a empresa chama de seu modelo mais forte, com foco em cibersegurança e em tarefas longas de engenharia. Só que o público ainda não consegue usá-lo: o acesso começa com um grupo de ciberdefensores. Quem quer um modelo do Gemini 4 hoje continua com o **Argon**, lançado duas semanas antes.
+O Google anunciou o **Gemini 4 Carbon** em 28 de outubro de 2026 como o modelo mais forte da empresa, com foco em cibersegurança e em tarefas longas de engenharia, e liberou o acesso apenas para um grupo de ciberdefensores. O resumo que ficou na época foi o de um modelo bom demais para o público. Dois meses depois, a história é outra: o Carbon está aberto, virou o modelo padrão de quem ainda chamava o Argon e a restrição que sobrou é outra, bem mais estreita.
 
-## O que o Google diz que o Carbon faz
+## O que era restrito e o que abriu
 
-Segundo o post de Koray Kavukcuoglu, executivo de IA do Google, o Carbon ficou em primeiro lugar na versão 5.0 do Artificial Analysis Intelligence Index, com 59 pontos. Em cibersegurança, a empresa cita três resultados, medidos sem as barreiras de segurança ativas:
+Na apresentação, o Google descreveu o Carbon como o modelo mais forte da família Gemini 4, com desempenho de ponta em cibersegurança e em fluxos de trabalho longos com agentes, e o liberou para um subconjunto de ciberdefensores, com ampliação gradual a parceiros de confiança pelo programa Fairwind, segundo o [Exame](https://exame.com/inteligencia-artificial/gemini-4-carbon-chega-ao-mercado-com-foco-em-tarefas-longas-financas-e-ciberseguranca/).
 
-- **SEC-bench Pro**, para achar vulnerabilidades: 88,2%.
-- **ExploitGym**, para explorar falhas: 54,8%.
-- **CWE-bench**, para corrigir a causa: 71,0%.
+Em 10 de novembro, o Google [abriu o Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) para desenvolvedores, empresas, cientistas e consumidores. A entrada foi pela API paga no Google AI Studio e no Android Studio, pelo Gemini para empresas e, para assinantes do Google AI Ultra, no app Gemini, no Modo IA da Busca e no Antigravity. A fase introdutória de preço terminou em 30 de novembro.
 
-O Google também afirma que, em testes internos, o modelo gera código seguro com taxa de sucesso mais de duas vezes maior que a do Argon, e que equipes viram o Carbon trabalhar por dias em bugs difíceis, atravessando becos sem saída. No WebDev Arena, subiu 89 pontos de Elo e ficou em quarto lugar, com 1.768.
+O Argon, que era a alternativa "para a maioria do trabalho de engenharia e conhecimento", segundo o próprio Google, foi descontinuado. A [página de depreciações](https://ai.google.dev/gemini-api/docs/deprecations) registra o desligamento em 15 de dezembro de 2026: projetos antigos que ainda chamam `gemini-4-argon` passaram a ser encaminhados automaticamente para o Carbon, nas tarifas do Carbon, e projetos novos não conseguem mais chamá-lo. A recomendação oficial para quem quer respostas mais rápidas agora é o `gemini-4-neon`.
 
-## Quem pode usar agora
+## O preço real, depois da fase introdutória
 
-O acesso começa "nesta semana" para um subconjunto de ciberdefensores e se amplia por etapas a parceiros de confiança, pelo programa **Fairwind**. O Google diz que está em um processo voluntário de testes prévios com o governo dos Estados Unidos e que levará o Carbon a desenvolvedores, empresas e consumidores "o mais rápido possível", sem data. O Argon seguiu o mesmo caminho: foi apresentado em 30 de setembro, e o acesso mais amplo veio em 13 de outubro, de acordo com o VentureBeat.
+O Carbon não tem nível gratuito. A [tabela de preços](https://ai.google.dev/gemini-api/docs/pricing) cobra US$ 4 por milhão de tokens de entrada e US$ 20 por milhão de saída, com uma ressalva que muda a conta: os tokens de raciocínio entram na cobrança de saída, e o modelo usa mais tokens que o Argon para explorar, raciocinar e verificar, como o próprio anúncio diz.
 
-## Preço e ressalvas
+A entrada em cache custa US$ 0,20 por milhão, mas só no modo implícito. O Carbon não aceita cache explícito, o que limita a economia a quem repete contexto sem controle fino sobre o que é reaproveitado. O nível pago ainda oferece a Batch API com 50% de desconto, o caminho mais barato para volume que não precisa de resposta imediata.
 
-O preço de lançamento é de US$ 2 por milhão de tokens de entrada e US$ 10 por milhão de saída, igual ao do Argon, com desconto de 95% para entrada em cache. Uma nota do Google indica que o preço depois do período inicial será de US$ 4 e US$ 20, e a empresa não diz quando essa fase termina.
+Há uma mudança de preço marcada para 12 de janeiro de 2027, e ela pega justamente quem depende de cache: a partir dessa data, a gravação de cache em todos os modelos Gemini 4 passa a custar 1,25 vez a tarifa de entrada do nível contratado, e o desconto de 95% na leitura fica atrelado a um tempo de vida padrão de 5 minutos. Quem quiser manter a tarifa antiga precisa desativar a gravação de cache antes da data.
 
-O VentureBeat registra pontos de atenção em testes independentes. Segundo a publicação, o Carbon melhora bastante sobre o Argon em programação e trabalho de conhecimento, mas fica atrás de alguns concorrentes em tarefas profissionais e tem taxa de alucinação maior que a do Argon em um teste de conhecimento factual. O mesmo texto lembra que o Google não publicou relatório técnico nem especificações de API do Carbon. No índice da Artificial Analysis, ele aparece à frente do Claude Opus 5.5 (58) e do GPT-6 Astra (57), com o Argon em 50. Os números de benchmark vêm do Google e de avaliadores citados pelas publicações, e ainda não há uso aberto para quem quiser repetir os testes.
+## O que continua fechado: o Carbon for cyber
 
-## O que isso significa no Brasil
+A parte restrita que sobrou é a de cibersegurança, e ela ficou mais explícita. A [documentação do Google Cloud](https://docs.cloud.google.com/gemini/platform/models/gemini/4-carbon) descreve o **Gemini Carbon for cyber** como uma versão do modelo para casos defensivos, como descoberta de vulnerabilidades, engenharia reversa, verificação de exploits e geração de patches, disponível apenas por allowlist, mediante o programa Fairwind ou contato com o time do Google.
 
-As fontes não citam disponibilidade, preço em reais nem programa de acesso para o Brasil. Para a maioria dos usuários e das empresas brasileiras, o Carbon ainda é só um anúncio: o que dá para usar hoje é o Argon, no app do Gemini e na busca com IA, segundo o Engadget. Enquanto o Carbon não abre, a dúvida prática é se vale pagar por um modelo de ponta ou ficar com um menor, como mostra o guia [Modelo menor ou Pro: quando o barato resolve](https://www.thezero.com.br/noticia/modelo-menor-ou-pro).
+A documentação também avisa que o acesso aos modelos de ciber anteriores, como o Argon Cyber Permissive e o Gemini 3.8 Flash Cyber, não é transferido: é preciso pedir de novo. E lista diferenças técnicas entre o Carbon comum e o de ciber. O identificador do modelo restrito é `gemini-4-carbon-cyber-permissive`, o nível de raciocínio padrão é alto, contra médio no público, e o uso do computador não é suportado na versão de cibersegurança.
+
+O Carbon comum também não é irrestrito em termos de cliente. A documentação diz que ele está disponível para clientes empresariais verificados em regiões selecionadas, com processamento nas multirregiões `us` e `eu` e endpoint global, corte de conhecimento em março de 2026 e contexto de até 1 milhão de tokens, com geração longa de até 1 milhão de tokens de saída.
+
+## A família cresceu em volta dele
+
+Desde o anúncio, o Google publicou modelos que não existiam naquela quinta-feira de outubro. A lista de depreciações e lançamentos mostra o `gemini-4-hydrogen` em 12 de novembro, o `gemini-4-neon` em 18 de novembro, o `gemini-4-live` e o `gemini-4-live-translate` em 2 de dezembro e o `gemini-helium` em 18 de dezembro, todos sem data de desligamento anunciada.
+
+Isso muda a leitura do anúncio original. O Carbon não é mais "o modelo que ninguém pode usar": é o topo de uma linha que já tem opções mais baratas e mais rápidas para a maior parte das tarefas, e o Google trata o Argon como peça de museu. Para quem monta produto sobre a API, a decisão deixou de ser esperar a liberação e passou a ser escolher entre custo por token e profundidade de raciocínio.
+
+## O que isso significa para quem desenvolve no Brasil
+
+O primeiro efeito é de orçamento. O Carbon cobra em dólar, sem nível gratuito, e cada resposta pode consumir bem mais tokens de saída do que um modelo menor, porque o raciocínio é cobrado. Um teste interno que parecia barato no Argon pode dobrar de custo no Carbon sem que o time perceba, e a fatura chega em reais com o câmbio do dia.
+
+O segundo é de migração. Se algum serviço ainda aponta para `gemini-4-argon`, ele já está sendo atendido pelo Carbon desde 15 de dezembro, com o preço do Carbon. Vale conferir a string do modelo no código e no painel de faturamento antes de descobrir isso num pico de tráfego.
+
+O terceiro é de acesso. Para equipes de segurança no Brasil que querem o Carbon for cyber, o caminho não é assinar um plano: é entrar no Fairwind ou falar com o time comercial do Google, e o pedido anterior por um modelo de ciber não vale como histórico. Como o modelo é restrito a clientes empresariais verificados em regiões selecionadas, a disponibilidade real depende da região de processamento escolhida.
+
+Para comparar o Carbon com o que cobram os modelos de outros laboratórios, o [guia de preços dos modelos de IA](/guias/modelos-ia-precos) reúne os valores. E o caso do [compartilhamento de dados com a Sift](/noticia/anthropic-claude-dados-sift-compartilhamento) lembra que, em modelo de fronteira, preço e contrato andam juntos.
