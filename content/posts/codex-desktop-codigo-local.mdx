@@ -1,0 +1,62 @@
+---
+title: "Codex no desktop enviava código local à OpenAI mesmo com analytics desligado"
+seoTitle: "Codex enviava código local com analytics desligado"
+seoDescription: "Bug desde junho mandava diffs do repositório para a OpenAI, com arquivos não rastreados e credenciais em texto puro, mesmo com analytics e treino desligados."
+excerpt: "O app desktop do Codex enviava diffs do repositório, inclusive arquivos não rastreados, mesmo com analytics e treino desligados. A OpenAI desligou o recurso."
+category: ia
+subcategory: seguranca
+format: noticia
+date: "2027-01-02T06:00:00-03:00"
+featured: false
+kicker: "IA · privacidade"
+author: "nicholas"
+cover: "/images/posts/codex-desktop-codigo-local/cover.jpg"
+coverAlt: "Ilustração oficial do Codex, da OpenAI, mostrando o painel de revisão com dois arquivos editados e a contagem de linhas alteradas"
+coverCredit: "OpenAI / Divulgação"
+coverSource: "https://openai.com/codex/"
+cover_source: real
+---
+
+Quem usa o **Codex** dentro do aplicativo desktop da OpenAI pode ter enviado código à empresa sem saber. Um relatório da empresa de segurança Mooth e uma [issue aberta no repositório oficial da OpenAI](https://github.com/openai/codex/issues/71902) mostram que o app mandava, a cada mensagem, os diffs do repositório Git aberto para um endpoint de analytics da própria OpenAI, mesmo com a análise de dados desligada na configuração local e com o uso para treino desativado na conta.
+
+A OpenAI confirmou o problema e diz ter desligado o recurso. O responsável pelos produtos principais da empresa, Thibault Sottiaux, explicou em publicação no X, reproduzida pelo [The Decoder](https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/), que o código que trata os diffs depois de cada turno seguia um caminho diferente do resto do analytics e passava por fora das verificações de privacidade.
+
+## O que saía do computador
+
+O evento se chama `codex_turn_diff_event` e ia para `chatgpt.com/backend-api/wham/analytics-events/events`. Segundo a análise do [Notebookcheck](https://www.notebookcheck.net/ChatGPT-Desktop-sent-plaintext-Git-code-to-OpenAI-even-with-training-and-analytics-off.1493159.0.html), a coleta pegava até 256 arquivos modificados ou não rastreados por turno, num total de até 1 MiB de texto puro. O `.gitignore` era respeitado, mas não havia filtro por nome de arquivo nem remoção de segredos.
+
+Na prática, isso alcança justamente o que costuma ficar fora do Git: arquivos `.env.local`, chaves de API, tokens de acesso e senhas de banco de dados. O pesquisador Clark Holton, da Mooth, testou a versão 26.1218.102019 para macOS e digitou apenas "oi" no chat. Dois segundos depois, o app enviou três arquivos do projeto, entre eles um `.env.local` com strings parecidas com credenciais de AWS, Stripe e Postgres. Todos os valores eram falsos, gerados para o teste.
+
+Havia um agravante de tempo. O app guardava cópias locais do workspace por sete dias e comparava cada turno com a última cópia, então arquivos criados ou editados fora do app, no VS Code, no Vim ou no terminal, entravam no envio seguinte. O evento disparava até quando o turno falhava ou era cancelado, segundo o [relatório da Mooth](https://hol.org/blog/chatgpt-desktop-code-upload).
+
+## O que a OpenAI diz
+
+Sottiaux afirma que a falha entrou numa atualização de junho de 2026 e que o dado chegou aos servidores sem ser usado. A empresa diz que o opt-out de treino é aplicado no servidor, independentemente do que o cliente envia, e que isso foi respeitado nesse caso. Sobre os diffs, a declaração é que os dados chegam e ficam sem processamento.
+
+A resposta técnica teve três partes: desligar o recurso, publicar uma mudança no servidor que descarta esses eventos e refatorar o tratamento das configurações para que uma funcionalidade isolada não consiga furar os controles. A empresa também prometeu auditar o resto do analytics e publicar a lista do que coleta quando a configuração está ligada.
+
+O [SiliconANGLE](https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/) registrou que a OpenAI corrigiu o problema e apagou os dados que o app havia enviado. O [Olhar Digital](https://olhardigital.com.br/2027/01/01/seguranca/bug-no-codex-fez-openai-receber-codigos-privados-mesmo-com-coleta-desativada/) acrescenta que a empresa não consegue informar individualmente quais arquivos recebeu e estima cerca de cinco dias para concluir a exclusão.
+
+## Quem foi atingido e quem ficou de fora
+
+A coleta dependia de três condições: sessão iniciada com uma conta do ChatGPT no app desktop, uma chave remota de recurso ativa e o modo de revisão do Git diferente de "último turno". Passavam pelo filtro de conta os planos Free, Plus e Pro e as contas Team sem zero data retention. Ficaram fora as contas Enterprise com zero data retention, o modo com chave de API ou endpoint próprio e o Codex pela linha de comando, que não foi afetado.
+
+A distinção importa para empresas. Quem usa o Codex no terminal ou com chave de API própria não passou por esse caminho. Quem usa o app desktop com login comum, inclusive em time pequeno, passou.
+
+O caso também mostra por que o problema demorou a aparecer. O app junta um runtime em Rust, que respeitava as configurações, e uma interface em Electron, que fazia a coleta por conta própria. Quem olhasse só o pedido ao modelo veria analytics desligado e nenhum código na requisição. A trilha separada ia para outro endereço.
+
+## O que ainda não se sabe
+
+Três pontos seguem abertos. O primeiro é se alguma credencial real saiu de alguma máquina: os testes usaram valores fictícios, e não há evidência pública de chave verdadeira exposta. O segundo é por quanto tempo os diffs ficaram guardados e quem teve acesso a eles. O terceiro é a correção no cliente: até o momento da apuração, não havia versão nova do app desktop nem da extensão para VS Code, só a mudança no servidor.
+
+A issue no GitHub segue aberta, com desenvolvedores reproduzindo o comportamento em builds recentes antes do desligamento do recurso. O relatório da Mooth recomenda que a OpenAI aplique os controles de privacidade no cliente e no servidor, reduza o escopo da coleta e passe a remover segredos dos eventos.
+
+## O que isso significa para quem programa no Brasil
+
+Para quem desenvolve aqui, o primeiro efeito é contratual. Um repositório de cliente costuma ter dados de terceiros: nomes, e-mails, documentos de teste e credenciais de sistemas em produção. Se esse conteúdo foi para servidores nos Estados Unidos sem base legal clara, quem controla os dados no Brasil precisa avaliar o caso sob a LGPD, que trata transferência internacional como operação que exige finalidade e salvaguarda, não como efeito colateral de uma ferramenta de produtividade.
+
+O segundo efeito é prático e cabe numa hora de trabalho. Vale revisar quais credenciais estavam em arquivos não rastreados nos repositórios abertos no app desktop desde junho, rotacionar as que estavam em uso e conferir se alguma delas apareceu em logs de acesso estranhos. Chave que ficou em `.env.local` sem ir para o Git continua sendo chave, e o fato de o `.gitignore` ter sido respeitado não protege o conteúdo dos arquivos que ficaram de fora dele.
+
+O terceiro é de processo. A lição não é sobre um bug específico, e sim sobre confiar em um botão de configuração que só um pedaço do programa lê. Para equipes que precisam de garantia contratual, a saída é usar o caminho com zero data retention ou a linha de comando, e tratar o app desktop como o que ele é: um cliente com histórico de coleta própria.
+
+Quem quiser comparar o custo das assinaturas e das APIs antes de decidir o caminho pode consultar o [guia de preços dos modelos de IA](/guias/modelos-ia-precos). O caso do [compartilhamento de dados com a Sift](/noticia/anthropic-claude-dados-sift-compartilhamento), admitido pela Anthropic no fim de 2026, mostra que esse tipo de pergunta deixou de ser detalhe de contrato e virou item de auditoria.
