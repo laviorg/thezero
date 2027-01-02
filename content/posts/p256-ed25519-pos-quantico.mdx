@@ -1,0 +1,62 @@
+---
+title: "Descobertas de IA põem P-256 e Ed25519 em risco e EUA aceleram a migração pós-quântica"
+seoTitle: "EUA listam P-256 e Ed25519 como criptografia a aposentar"
+seoDescription: "Cinco agências dos EUA nomearam os algoritmos que descobertas de IA puseram em risco e a NIST antecipou prazos. P-256 e Ed25519 estão na lista."
+excerpt: "Cinco agências dos EUA nomearam os algoritmos em risco após descobertas de laboratórios de IA. P-256 e Ed25519, base do HTTPS, entram na lista."
+category: ia
+subcategory: seguranca
+format: noticia
+date: "2027-01-02T07:30:00-03:00"
+featured: false
+kicker: "IA · criptografia"
+author: "nicholas"
+cover: "/images/posts/p256-ed25519-pos-quantico/cover.jpg"
+coverAlt: "Ilustração oficial da NIST comparando padrões antigos de criptografia, à esquerda, com os novos padrões pós-quânticos, à direita"
+coverCredit: "NIST / Divulgação"
+coverSource: "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+cover_source: real
+---
+
+Cinco agências do governo dos Estados Unidos nomearam nesta semana os algoritmos de criptografia que, segundo elas, ficaram expostos a descobertas matemáticas feitas por laboratórios de inteligência artificial. A lista inclui o **P-256** e o **Ed25519**, duas curvas elípticas que sustentam boa parte das conexões HTTPS, das chaves de acesso remoto por SSH e da assinatura de software no mundo.
+
+O documento é um [comunicado conjunto da ODNI, ONCD, NSA, CISA e NIST](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/), publicado em 30 de dezembro. Ele é a continuação de um primeiro aviso, de 2 de dezembro, que falava em ameaça sem dizer onde ela estava. Desta vez, as agências apontaram os alvos e pediram que a migração para a criptografia pós-quântica (PQC) seja tratada "com senso de urgência maior".
+
+## O que as agências pediram
+
+Quatro famílias entraram na lista. A primeira é o DSA, padrão de assinatura digital que a NIST aposentou para novas assinaturas em 2023 e que continua em sistemas antigos. A segunda são grupos antigos de Diffie-Hellman, como os grupos 22, 23 e 24 do protocolo IKE, usados para montar chaves de VPN IPsec. A terceira é a criptografia de curvas elípticas baseada em pareamento, presente em blockchains como a Ethereum e em alguns sistemas de prova de conhecimento zero.
+
+A quarta é a mais ampla e a que interessa a quase todo mundo: curvas elípticas de campo primo menores que 384 bits, com exceção das curvas P-384 e P-521. É aí que entram o ECDH P-256, o ECDSA P-256 e o Ed25519. As três primeiras famílias, segundo o texto, são as mais vulneráveis e devem ser mitigadas imediatamente. Para as curvas elípticas, o pedido é de transição rápida.
+
+As agências não explicam a falha nem dizem como seria um ataque real. Também não mencionam o RSA, o que o [BleepingComputer](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) registrou. E não há relato de exploração em andamento: o comunicado fala em risco, não em incidente.
+
+## De onde veio o aviso
+
+A origem está nos laboratórios de IA. Anthropic e OpenAI disseram, em nota conjunta, que encontraram de forma independente "falhas em parte da criptografia que protege a internet" durante testes de modelos ainda não lançados, e que comunicaram o achado ao governo americano. As duas empresas afirmam que a descoberta não é uma ameaça imediata ao público e que apoiam a migração acelerada porque os padrões pós-quânticos usam outra base matemática.
+
+Segundo autoridades que briefaram jornalistas, o problema está na matemática, não no software, e permite encurtar o caminho entre a chave pública e a chave privada. Para as três famílias mais frágeis, um oficial descreveu o ataque como de "baixo recurso" em comparação com o que se esperava. Para as curvas elípticas de campo primo, o esforço seria maior, e é por isso que elas ficaram um degrau abaixo na urgência.
+
+O [Nextgov](https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/) registrou uma consequência importante: em alguns desses algoritmos, não seria necessário um computador quântico. O avanço dispensa a máquina que dava nome à corrida pós-quântica e antecipa um problema que o setor tratava como coisa da próxima década.
+
+## O novo calendário da NIST
+
+Junto com o comunicado, a [NIST publicou um cronograma revisado](https://www.nist.gov/news-events/news/2026/12/accelerating-cryptographic-algorithm-transition-timelines). Curvas menores que 384 bits, incluindo P-256 e Ed25519, estão depreciadas a partir de agora. Depois de 31 de dezembro de 2027, ficam proibidas, com exceção da verificação de assinaturas e do recálculo de chaves para dados já protegidos. Depois de 31 de dezembro de 2028, outros algoritmos vulneráveis a quantum, como o RSA e as curvas P-384 e maiores, entram em depreciação. Depois de 2032, a previsão é de proibição geral.
+
+Os substitutos são os padrões que a NIST finalizou em 2024: ML-KEM (FIPS 203), para troca de chaves, e ML-DSA (FIPS 204) e SLH-DSA (FIPS 205), para assinaturas. O governo americano também cita a Ordem Executiva 14412, assinada em junho de 2026, que trata da migração para defesa criptográfica avançada.
+
+## Por que isso encosta no seu dia
+
+O P-256 aparece em dois lugares que ninguém associa a criptografia até parar de funcionar: na troca de chaves que abre a conexão HTTPS e na assinatura de muitos certificados de sites. O Ed25519 virou o tipo padrão de chave nova no OpenSSH desde 2023 e é usado para assinar código. Quem administra servidor, pipeline de deploy ou certificado digital vai encontrar os dois na lista de pendências.
+
+A [Cybersecurity Dive](https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/) ouviu Matthew Green, da Universidade Johns Hopkins, para quem o achado é alarmante justamente porque atinge algoritmos com chaves grandes, que se considerava seguros. "Se um algoritmo pode cair, não acho que devemos ficar muito confortáveis com os outros", disse.
+
+Vale separar o que está provado do que está prometido. As agências afirmam que a avaliação de risco não mudou desde 2 de dezembro e que não há ameaça imediata e generalizada. O que mudou foi o nível de detalhe e o calendário. Nenhum detalhe técnico do ataque foi publicado, o que deixa a comunidade de segurança sem como reproduzir ou contestar o achado por conta própria.
+
+## O que isso significa para empresas no Brasil
+
+Aqui, o efeito prático chega por três caminhos. O primeiro é o dos fornecedores: banco, meio de pagamento e provedor de nuvem que operam com padrões americanos vão migrar no calendário da NIST, e quem compra deles herda o prazo. O segundo é o dos sistemas próprios: certificados internos, VPN, SSH de servidores e assinatura de aplicativos são lugares onde o P-256 e o Ed25519 aparecem sem que ninguém tenha escolhido conscientemente usá-los.
+
+O terceiro é o da obrigação de segurança. A LGPD trata proteção de dados como dever do controlador, e um algoritmo de criptografia que o principal regulador técnico do mundo passou a considerar depreciado vira item de auditoria, não detalhe de implementação. Quem tem plano de continuidade e de resposta a incidentes precisa incluir a troca de algoritmos no mesmo lugar em que já anota atualização de servidor.
+
+O caminho de curto prazo é inventário e agilidade criptográfica: saber onde cada algoritmo é usado, conseguir trocar sem reescrever o produto e usar as curvas que continuam aprovadas, como P-384 e P-521, como ponte até o pós-quântico. O caminho de médio prazo é adotar ML-KEM e ML-DSA onde já houver suporte, começando por dados que precisam ficar confidenciais por muitos anos, porque esse é o material que um ataque futuro ainda consegue ler hoje.
+
+Para comparar o custo das APIs dos laboratórios que fizeram a descoberta, o [guia de preços dos modelos de IA](/guias/modelos-ia-precos) reúne os valores. E o caso do [compartilhamento de dados com a Sift](/noticia/anthropic-claude-dados-sift-compartilhamento), admitido pela Anthropic no fim de 2026, mostra como decisões técnicas de fornecedores de IA viram rápido assunto de contrato e de auditoria.
