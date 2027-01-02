@@ -1,0 +1,71 @@
+---
+title: "Claude Opus 5.6 exige 30 dias de retenção e tira a garantia de zero armazenamento das empresas"
+seoTitle: "Opus 5.6 exige 30 dias de retenção de dados"
+seoDescription: "O Opus 5.6 só roda com 30 dias de retenção, a menos que a empresa seja elegível ao zero data retention. Planos de consumidor não mudam."
+excerpt: "O Opus 5.6 só roda com 30 dias de retenção, a menos que a empresa seja elegível ao zero data retention. Quem não se enquadra recebe erro 400 na API."
+category: ia
+subcategory: modelos
+format: noticia
+date: "2027-01-02T02:10:00-03:00"
+featured: false
+kicker: "IA · empresas"
+author: "nicholas"
+cover: "/images/posts/claude-opus-5-6-retencao-dados-empresas/cover.jpg"
+coverAlt: "Arte oficial do Claude, com o símbolo da Anthropic e o nome do produto, usada no anúncio da política de retenção de dados do Opus 5.6"
+coverCredit: "Anthropic / Divulgação"
+coverSource: "https://claude.com/changelog/claude-opus-5-6-data-retention"
+cover_source: real
+---
+
+O **Claude Opus 5.6** chegou em 21 de dezembro com uma condição que pegou empresas de surpresa: o modelo exige **30 dias de retenção** de prompts e respostas, a menos que a organização seja elegível ao **zero data retention** (ZDR), o compromisso de não armazenar nada. Na API do Claude, uma requisição que não atende a esse requisito simplesmente [retorna erro 400](https://platform.claude.com/docs/en/models/opus-5-6/overview).
+
+Para quem usa Claude no dia a dia, nada muda. A Anthropic afirma no [anúncio](https://claude.com/changelog/claude-opus-5-6-data-retention/) que não há alteração na retenção dos planos Free, Pro, Max e Ultra, incluindo o Claude Code. A mudança é para clientes comerciais, e o incômodo é proporcional ao tamanho da promessa que cada um fez aos próprios clientes.
+
+## O que mudou na prática
+
+Antes, o ZDR era a garantia padrão para empresas que tinham esse acordo. Com o Opus 5.6, o zero armazenamento passou a depender de elegibilidade. A regra vale na plataforma da Anthropic e também nas nuvens parceiras: Amazon Bedrock, Google Cloud e Microsoft Foundry.
+
+Para clientes de autoatendimento, o modelo funciona com retenção: os dados ficam guardados por 30 dias pela Anthropic ou pela nuvem usada e depois são apagados, exceto em casos sinalizados pelos sistemas de segurança da empresa ou por obrigação legal. Empresas sem time de conta podem pedir o ZDR pelo Portal de Verificação, segundo a Anthropic.
+
+A página de privacidade da empresa detalha o escopo: a retenção de 30 dias vale para os chamados modelos cobertos, que incluem o Opus 5.6 e a linha Mythos, em todas as plataformas onde são oferecidos. A política entrou em vigor em 9 de junho de 2026 e, segundo a Anthropic, não afeta os demais modelos.
+
+## Por que a Anthropic diz que precisa disso
+
+O argumento é técnico e tem lógica própria. A empresa afirma que ataques sofisticados raramente acontecem numa única conversa: eles se espalham por várias sessões, e cada pedido individual pode parecer inofensivo. Para enxergar o padrão, é preciso guardar os pedidos por um tempo e analisá-los juntos.
+
+A Anthropic também repete que não treina modelos com dados de clientes comerciais sem permissão explícita. O problema, para muitas empresas, não é o treino: é a existência do dado armazenado em terceiros, que contraria compromissos contratuais e regras internas de compliance.
+
+A resposta da empresa para esse grupo é o **Enterprise Frontier Safeguards** (EFS), em beta público. No modelo, o cliente criptografa e armazena os próprios dados, e sistemas automatizados da Anthropic os monitoram em busca de abuso. Nem funcionários da Anthropic nem da nuvem contratada conseguem ler entradas e saídas. A empresa recomenda começar a implementação, mas diz que o EFS não é obrigatório para usar o Opus 5.6.
+
+## Quem ainda consegue ficar sem retenção
+
+Há uma exceção que a página de privacidade deixa clara e que o resumo do anúncio não destaca. Organizações elegíveis podem continuar usando o ZDR antigo com o Opus 5.6, sem ligar a retenção, em dois casos: para uso interno próprio e para produtos em que o usuário final não consegue enviar prompts ao Claude.
+
+É uma distinção importante para quem constrói produto sobre a API. Um assistente interno de análise de documentos pode se encaixar na primeira hipótese. Um chatbot vendido a clientes, que recebe texto de terceiros, provavelmente não.
+
+## A reação dos clientes
+
+O [The Next Web](https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers) relata, com base em reportagem do The Information, que a mudança irritou clientes empresariais. Christopher O'Donnell, executivo da Day.ai, que vende agentes de IA, disse que não consegue oferecer o Opus 5.6 a todas as centenas de clientes com quem prometeu zero armazenamento. Dave Lane, da software house Twin Sun, reclamou do pouco aviso e passou a orientar clientes a não depender de uma única empresa de IA.
+
+O próprio veículo ressalva que não verificou os relatos de forma independente e que não está claro quantos clientes reclamaram. É a diferença entre um desconforto documentado e um êxodo.
+
+## O que isso significa para empresas no Brasil
+
+Para quem usa Claude em produto vendido no Brasil, a mudança encosta direto na LGPD. Se a sua empresa prometeu a um cliente que os dados dele não ficam armazenados em terceiros, o Opus 5.6 não serve sem ZDR aprovado ou sem EFS, porque a promessa deixa de ser verdadeira no momento em que o pedido chega à Anthropic.
+
+Vale separar duas promessas que costumam andar juntas no contrato e que agora se descolaram. "Não treinar com os seus dados" continua valendo: a Anthropic diz que não usa dados de clientes comerciais em treino sem permissão. "Não armazenar os seus dados" é o que mudou para o Opus 5.6. Quem só prometeu a primeira está coberto; quem prometeu a segunda precisa de ZDR aprovado ou de EFS.
+
+O teste prático é barato: mande uma requisição ao modelo pela API e veja se volta erro 400. Se voltar, a organização não está elegível ao ZDR naquele caminho, e as opções são pedir a elegibilidade, implementar o EFS ou usar outro modelo da família. Antes de trocar, vale conferir a página de retenção específica do modelo escolhido, porque a regra é por modelo, não por conta.
+
+O Opus 5.6 tem 1 milhão de tokens de contexto, saída de até 128 mil tokens e preço de US$ 4 por milhão de tokens de entrada e US$ 20 de saída. Para comparar com o que custam os planos e as APIs dos rivais, o [guia de preços dos modelos de IA](/guias/modelos-ia-precos) reúne os valores. E o caso do [compartilhamento de dados com a Sift](/noticia/anthropic-claude-dados-sift-compartilhamento), que a Anthropic admitiu no fim de 2026, mostra por que esse tipo de cláusula passou a ser lida com lupa pelos departamentos jurídicos.
+
+<Rule>
+O Opus 5.6 não é o modelo para quem prometeu zero armazenamento a clientes: sem ZDR aprovado ou EFS, ele guarda 30 dias. O teste é uma requisição na API: erro 400 significa que a sua empresa não está coberta.
+</Rule>
+
+## Fontes
+
+- [Claude Opus 5.6 and data retention — Anthropic](https://claude.com/changelog/claude-opus-5-6-data-retention)
+- [Claude Opus 5.6 — Claude Platform Docs](https://platform.claude.com/docs/en/models/opus-5-6/overview)
+- [Data retention practices for Covered Models — Anthropic Privacy Center](https://privacy.claude.com/en/articles/15425996-data-retention-practices-for-covered-models)
+- [Anthropic limits zero data retention on Opus 5.6, angering some customers — The Next Web](https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers)
