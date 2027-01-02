@@ -14,11 +14,9 @@ coverCredit: "Ricardo Teles / Vale"
 noindex: true
 ---
 
-A indústria adora vender inteligência artificial como se o planeta inteiro tivesse fibra óptica e 5G estável na porta. Não tem. Tente mandar telemetria em tempo real de um caminhão de minério pro data center remoto enquanto ele roda no meio de uma cratera de ferro no Pará. Boa sorte.
+A indústria adora vender inteligência artificial como se o planeta inteiro tivesse fibra óptica e 5G estável na porta. Não tem. Tente mandar telemetria em tempo real de um caminhão de minério para o data center remoto enquanto ele roda no meio de uma cratera de ferro no Pará. Boa sorte.
 
-A Nokia lançou globalmente o **Cognitive Operations** (CO) com foco em operação pesada e crítica — mineração, segurança, defesa. Mas o detalhe que o release corporativo padrão adora soterrar: **o projeto nasceu no Brasil**.
-
-O cérebro por trás da arquitetura é Lelio Di Martino, ex-Bell Labs e atual diretor de produto e redes IP da empresa. O laboratório de testes não foi um campus asséptico no Vale do Silício, mas a mina da **Vale em Carajás**. Onde o sinal oscila, a poeira sobe e caminhão de minério não pode esperar resposta de servidor remoto pra desviar de obstáculo.
+A Nokia lançou globalmente em 10 de setembro o **Cognitive Operations** (CO), plataforma que junta comunicações de missão crítica, computação de borda e IA operacional num sistema que cabe no campo. O detalhe que o release corporativo costuma soterrar: **o projeto nasceu no Brasil**, e o laboratório de testes foi a mina da **Vale em Carajás**.
 
 ![Vista aérea do Complexo Serra Sul (S11D), em Carajás, com usina, pátios e a cava no meio da floresta](/images/posts/nokia-ia-carajas-sem-internet/cover.jpg)
 
@@ -26,27 +24,49 @@ O cérebro por trás da arquitetura é Lelio Di Martino, ex-Bell Labs e atual di
 
 <Verdict overrated="IA na nuvem pra tudo, inclusive mina" underrated="edge que ainda processa quando o link some" />
 
-## Vehicle-as-a-Node: sem slide, com lata
+## O que a Nokia colocou no mercado
 
-A lógica da arquitetura atende pela sigla **Vehicle-as-a-Node** (VaaN). Cada máquina vira uma estação autônoma de rede e processamento. Sem malabarismo conceitual, a coisa opera em três camadas:
+O [comunicado oficial da Nokia](https://www.nasdaq.com/press-release/nokia-launches-ai-and-edge-platform-help-mining-and-construction-industries-public) descreve o CO como uma plataforma comercial, não um piloto: comunicações de missão crítica, computação de borda acelerada e IA operacional num único sistema, com assistência de agentes, gêmeo digital 3D da operação, análise de vídeo em tempo real, manutenção preditiva e monitoramento autônomo de segurança.
 
-1. **Agregação bruta de acesso**: junta rede celular pública, privada, Wi-Fi industrial e satélite. Se um canal morre, o outro assume na hora.
-2. **Rede mesh local**: se um veículo perdeu contato com as antenas centrais, ele triangula dados através do veículo mais próximo que ainda tenha alcance.
-3. **Cognitive Edge Node**: se o isolamento for total e o mundo exterior sumir, a IA roda localmente. Câmeras, sensores e regras de segurança continuam operando. Os dados ficam retidos no nó e sincronizam assim que a conexão restabelecer.
+No centro da arquitetura está o **Cognitive Edge Node** (CEN), uma caixa robusta de rede e processamento com GPU embarcada, feita para veículos e locais remotos. A Nokia fechou parceria com a Rajant, que traz a malha sem fio InstaMesh para dentro do CEN, e oferece a plataforma tanto em infraestrutura local quanto no Microsoft Azure Marketplace.
 
-A síntese de Di Martino resume o abismo entre marketing e chão de fábrica: perder conexão não significa perder conectividade — e perder link externo **não pode** significar pane na inteligência local.
+O lançamento veio com três aplicações verticais. A de mineração é a principal. A de emergência introduz o conceito de **Vehicle as a Node** (VaaN), em que cada viatura equipada vira nó autônomo de inteligência e comunicação. A de defesa leva a mesma lógica para operações táticas.
+
+## De onde veio
+
+A parceria com a Vale não começou em setembro. Em [outubro de 2024](https://www.nokia.com/newsroom/nokia-bell-labs-and-vale-are-joining-efforts-to-create-a-network-and-mine-operation-cognitive-monitoring-service/), o Nokia Bell Labs e a mineradora assinaram um acordo de pesquisa para criar um serviço de monitoramento cognitivo de rede e operação de mina em Carajás, a maior mina de ferro a céu aberto do mundo. A ideia era cruzar dados de caminhões autônomos e perfuratrizes com indicadores de conectividade.
+
+Os números dessa fase vieram do próprio time da Nokia, em apresentação no MPN Forum em 2025, registrada pelo [Mobile Time](https://www.mobiletime.com.br/noticias/27/06/2025/nokia-aplicacao-critica/): caminhões coletando mais de 200 parâmetros a cada 10 segundos, seis sensores embarcados, rede privativa 4G e 5G temporária. O resultado da prova de conceito foi 9% menos paradas não planejadas, 25% mais produtividade e 80% de melhoria de segurança para a equipe de TI no ambiente extrativo. São números de projeto piloto, não de frota inteira.
+
+## Os três níveis do Vehicle-as-a-Node
+
+O cérebro por trás da arquitetura é Lelio Di Martino, ex-pesquisador dos Nokia Bell Labs radicado no Brasil e hoje gerente-geral de Cognitive Operations. Em [entrevista à Exame](https://exame.com/tecnologia/de-carajas-para-o-mundo-a-plataforma-de-ia-da-nokia-que-funciona-mesmo-sem-internet/), ele explicou a lógica em três camadas.
+
+1. **Agregação de acesso**: junta rede celular pública, rede privativa, Wi-Fi industrial e satélite. Se um canal morre, o outro assume.
+2. **Rede mesh local**: se um veículo perde contato com as antenas centrais, ele triangula dados pelo veículo mais próximo que ainda tenha alcance.
+3. **Cognitive Edge Node**: se o isolamento for total, a IA roda localmente. Câmeras, sensores e regras de segurança continuam operando, e os dados ficam retidos no nó para sincronizar quando a conexão voltar.
+
+A síntese de Di Martino cabe numa frase: perder a conexão não significa necessariamente perder conectividade, e perder a conectividade por completo não pode significar perder a inteligência local.
 
 ## Cloud é redundância, não muleta
 
-Mandar streaming de alta resolução pro outro lado do continente pra detectar uma anomalia em fração de segundo nunca fez sentido técnico. Latência mata processo crítico.
+Mandar streaming de alta resolução para o outro lado do continente para detectar uma anomalia em fração de segundo nunca fez sentido técnico. Latência mata processo crítico.
 
-No Cognitive Operations, o processamento sensível fica na borda. O chamado Central apenas consolida a telemetria agregada, e o cliente decide onde essa camada roda — inclusive em infraestrutura 100% isolada de nuvens públicas. Nuvem vira conveniência de arquivo, não ponto único de falha.
+No Cognitive Operations, o processamento sensível fica na borda. O **Cognitive Operations Central** apenas consolida a visão da operação, e o cliente decide onde essa camada roda, inclusive em ambientes isolados, sem nuvem pública. Na definição do executivo, a nuvem é opção de implementação e escala, não dependência da inteligência operacional no campo.
 
 ## Governança não vem em arquivo zip
 
-Di Martino também joga a discussão de responsabilidade técnica de volta pro chão: o modelo alerta, classifica e recomenda. Quem bate o martelo operacional ainda é o processo humano, a regulação e os padrões de segurança do setor. IA não substitui auditoria, e responsabilidade civil não vem embutida em firmware.
+Di Martino joga a discussão de responsabilidade de volta para o chão: a plataforma alerta, classifica e recomenda, mas o uso do resultado depende da legislação aplicável, dos padrões de segurança de cada setor e das práticas operacionais de cada ambiente. IA não substitui auditoria, e responsabilidade civil não vem embutida em firmware.
 
-A mineração puxa a fila de adoção, seguida por construção civil pesada, defesa, infraestrutura de energia e logística. Pra Nokia, trata-se de extensão óbvia de infraestrutura de telecom — conectar inteligência na ponta depois de ter conectado as máquinas —, não de rebranding apressado pra surfar onda de IA generativa.
+## O que já está no Brasil
+
+Em novembro, a Nokia anunciou uma parceria com a **SITECH Brasil** para desenvolver e comercializar aplicações de IA em máquinas de mineração e construção, com a primeira frente na detecção de fadiga de operadores. O anúncio veio depois de uma prova de conceito, e a própria comunicação não traz taxa de detecção, tamanho de amostra nem redução medida de acidentes.
+
+Vale a mesma régua que vale para qualquer contratação de IA industrial. Antes de expandir, pergunte quais situações foram testadas, quantos alertas errados apareceram, quem responde ao aviso e como os dados dos trabalhadores serão tratados. Em aplicações conectadas, peça para ver o comportamento durante uma interrupção de comunicação, porque é exatamente ali que a arquitetura se prova.
+
+Para quem compra no Brasil, há uma pergunta anterior: onde a camada central roda. A Nokia diz que o cliente escolhe, de servidor local a Azure Marketplace, e essa escolha define custo, latência e o quanto de dado sai do país. Operação em área isolada, com processamento local e sincronização depois, é o cenário em que a proposta faz sentido.
+
+A mineração puxa a fila de adoção, seguida por construção civil pesada, defesa, energia e logística, segundo o executivo. Para a Nokia, trata-se de extensão do negócio de redes: conectar inteligência na ponta depois de ter conectado as máquinas. Não é rebranding para surfar a onda de IA generativa.
 
 <Rule>
 Se a sua "IA operacional" some quando a internet some, não é edge. É dependência com dashboard bonito. Carajás não tem paciência pra isso.
@@ -55,7 +75,8 @@ Se a sua "IA operacional" some quando a internet some, não é edge. É dependê
 ## Fontes
 
 - [Exame — De Carajás para o mundo: a plataforma de IA da Nokia que funciona mesmo sem internet](https://exame.com/tecnologia/de-carajas-para-o-mundo-a-plataforma-de-ia-da-nokia-que-funciona-mesmo-sem-internet/)
-- [Mobile Time — Nokia CO / IA](https://www.mobiletime.com.br/noticias/11/09/2026/nokia-co-ia/)
+- [Nokia — lançamento do Cognitive Operations (press release)](https://www.nasdaq.com/press-release/nokia-launches-ai-and-edge-platform-help-mining-and-construction-industries-public)
 - [Nokia — Bell Labs e Vale: monitoramento cognitivo de rede e operação de mina](https://www.nokia.com/newsroom/nokia-bell-labs-and-vale-are-joining-efforts-to-create-a-network-and-mine-operation-cognitive-monitoring-service/)
+- [Mobile Time — Nokia e aplicações de missão crítica](https://www.mobiletime.com.br/noticias/27/06/2025/nokia-aplicacao-critica/)
 
 The Zero.
