@@ -5748,6 +5748,17 @@
       "updated_at": "2027-01-02T06:59:41Z",
       "threads": "https://www.threads.com/@hello.the.zero/post/DhrygQ5Dm1V",
       "story": "https://www.instagram.com/stories/hello.the.zero/4065565329164932472"
+    },
+    "plaud-invasao-gravacoes-transcricoes": {
+      "article_url": "https://www.thezero.com.br/noticia/plaud-invasao-gravacoes-transcricoes",
+      "pr": 1113,
+      "commit": "26f16b275a651aa709d107f7eed4f29f3b380a7d",
+      "image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/plaud-invasao-gravacoes-transcricoes.jpg",
+      "image_png": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/plaud-invasao-gravacoes-transcricoes.png",
+      "story_image_jpg": "https://raw.githubusercontent.com/laviorg/thezero/social-assets/plaud-invasao-gravacoes-transcricoes-story.jpg",
+      "ig": "https://www.instagram.com/p/Dhr_6DmwPAi/",
+      "slug": "plaud-invasao-gravacoes-transcricoes",
+      "updated_at": "2027-01-02T08:56:35Z"
     }
   }
 }
