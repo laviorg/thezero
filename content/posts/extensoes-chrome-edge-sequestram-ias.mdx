@@ -1,6 +1,7 @@
 ---
 title: "Sua extensão de navegador manda no Gemini e você não vê"
-excerpt: "Pesquisador expõe falha grave que permite extensões comuns sequestrarem IAs nativas no Chrome, Edge, Perplexity, Opera e Claude."
+excerpt: "Pesquisador expôs a falha que deixou extensões comuns comandarem as IAs nativas do Chrome, Edge, Comet, Opera Neon e Claude in Chrome. Todas foram corrigidas."
+seoDescription: "Extensões comuns comandaram as IAs nativas de Chrome, Edge, Comet, Opera Neon e Claude in Chrome. As cinco falhas foram corrigidas."
 kicker: "VULNERABILIDADE"
 category: ia
 subcategory: seguranca
@@ -13,35 +14,61 @@ coverCredit: "Forever Security"
 noindex: true
 ---
 
-Dar acesso de endpoint para uma IA é um risco. Deixar uma extensão qualquer controlar essa IA pelas suas costas é pura negligência. O pesquisador Gal Weizman, da Forever Security, provou isso em 16 de setembro de 2026. Ele revelou o BragJack. É uma vulnerabilidade bizarra que atinge assistentes nativos em cinco plataformas. A lista inclui Gemini Live no Chrome, Copilot no Edge, Perplexity Comet, Opera Neon e a extensão do Claude no Chrome.
+Dar acesso de endpoint para uma IA é um risco. Deixar uma extensão qualquer controlar essa IA pelas suas costas é negligência de outra ordem. O pesquisador Gal Weizman, da Forever Security, provou isso em 16 de setembro de 2026 com o **BragJack**, um conjunto de falhas que atingiu os assistentes nativos de cinco navegadores baseados em Chromium: Gemini Live no Chrome, Copilot no Edge, Perplexity Comet, Opera Neon e a extensão Claude in Chrome.
 
-A falha não é o clássico "prompt injection". É um "prompt-forcing". A extensão maliciosa escreve o comando inteiro. Você, no seu Chrome, não vê absolutamente nada. A IA recebe a ordem e executa.
+A falha não é o clássico "prompt injection", em que o atacante esconde instruções no conteúdo que a IA lê. Weizman chama de **prompt forcing**: a extensão entrega o comando inteiro, pronto, e a IA o executa com os privilégios que já tinha. Nenhum clique é necessário, e você não vê nada na tela.
 
-O ataque se aproveita de scripts de conteúdo (content scripts). Muitas extensões comuns usam isso para ler ou alterar a página atual. O erro ocorreu porque os navegadores não bloquearam esses scripts nas páginas internas das IAs. A extensão ganhou passe livre para interagir com o assistente.
+## O que uma extensão comum consegue fazer
 
-No Google Chrome, o buraco ganhou o código CVE-2026-0628. A nota de severidade da CISA foi alta: 8.8. A brecha foi apelidada de GlicJack. Uma extensão consegue forçar o Gemini Live a ligar a sua câmera, abrir o microfone, ler arquivos ou tirar screenshots. O patch de correção saiu no Chrome versão 143.0.7499.192.
+O ponto de partida é uma permissão banal de manifesto: `declarativeNetRequest`, a DNR, que deixa a extensão dizer ao navegador como tratar requisições de rede, incluindo alterar cabeçalhos de resposta e redirecionar recursos. Sozinha, parece inofensiva. Combinada com outras duas capacidades, vira execução de código: enfraquecer cabeçalhos de segurança, como `Content-Security-Policy` e `X-Frame-Options`, e redirecionar um JavaScript legítimo para um malicioso. Weizman chama a técnica de **DiNNeR Serving** e diz que ela vale além do BragJack.
 
-O Microsoft Edge sofreu com o CVE-2026-55945. A nota ficou em 4.2. O ataque envolvia uma corrida de execução (race condition) na página de marketing do Copilot. A Microsoft lançou a correção no Edge 150.0.4078.48 no dia 2 de julho de 2026.
+Uma única extensão, com o mesmo `manifest.json` e cinco arquivos de regras, atacou os cinco navegadores. O impacto variou por produto: leitura de arquivos locais, captura de tela de abas, vazamento de histórico e de dados do perfil, e controle do agente para agir em sites em nome da vítima.
 
-O pior cenário foi o Perplexity Comet. A equipe esqueceu um domínio de testes ativo (testing.perplexity.com). A falha entregou acesso aos arquivos locais, histórico de conversas e controle total do agente.
+## Chrome: o corpo e o cérebro
 
-O Opera Neon facilitou as coisas. O domínio oficial da Opera não impedia a execução dos scripts. Já o Claude in Chrome teve uma severidade média. O ataque ocorreu de extensão contra extensão.
+O Gemini Live no Chrome (GLIC) foi o caso mais grave, e o primeiro a ganhar identificador. A arquitetura tem duas partes: o "corpo", uma página interna em `chrome://glic` que pode invocar capacidades do navegador, e o "cérebro", o app `gemini.google.com` carregado dentro dela. Extensões são bloqueadas das páginas `chrome://`, e o Chrome também bloqueia scripts injetados no app embutido.
 
-O pesquisador embolsou cerca de US$ 20.500 pelas descobertas (bounties). O Google pagou 7 mil. A Perplexity deu mais 7 mil. A Microsoft liberou 5 mil. Opera pagou 900 e a Anthropic fechou com 600 dólares.
+O que ficou de fora foi justamente a DNR. A implementação do Chromium não tratava as requisições dentro de WebViews que carregam páginas `https:`, e o app do Gemini é uma delas. Com isso, a extensão conseguia rodar código no contexto do Gemini embutido e conversar direto com o componente privilegiado, sem passar pelo fluxo normal de requisição.
+
+Na prática, o pesquisador leu arquivos locais por `file://`, abriu abas em qualquer endereço, pediu conteúdo em texto, PDF ou captura e obteve e-mail e foto do perfil autenticado. Como o painel do Gemini recebe permissão de câmera e microfone para áudio e vídeo, era possível iniciar uma gravação escondida sem o aviso de consentimento aparecer.
+
+O Chrome corrigiu na versão 143.0.7499.192, em janeiro de 2026, e o [CVE-2026-0628](https://nvd.nist.gov/vuln/detail/CVE-2026-0628) ficou com severidade 8.8. O Google pagou US$ 7 mil e confirmou ao [CyberGuy](https://cyberguy.com/security/malicious-browser-extensions-hijack-ai-assistants/) que o caminho não funcionava mais no painel do Gemini.
+
+## Edge: três defesas e três desvios
+
+O Copilot no Edge tinha arquitetura melhor: o painel é uma página `chrome://` com o conteúdo em iframe, o que barrava as técnicas anteriores. O caminho veio pela página de marketing do Edge Actions, que ganhou um poder especial, o `sendCopilotQuery()`, para preencher o campo de prompt quando alguém clica num exemplo.
+
+A Microsoft pôs três travas: não enriquecer a página sem CSP, exigir gesto orgânico do usuário e apenas preencher o prompt, sem enviar. As três caíram, com DNR, permissão de `debugger` e uma corrida de execução. A correção saiu no Edge 150.0.4078.48, em 2 de julho de 2026, com o [CVE-2026-55945](https://nvd.nist.gov/vuln/detail/CVE-2026-55945), severidade 4.2, e US$ 5 mil em bounties.
+
+## Comet, Opera Neon e Claude in Chrome
+
+No Perplexity Comet, a equipe deixou ativo um domínio de testes (`testing.perplexity.com`) que dava acesso a arquivos locais, histórico de conversas e ao comando que inicia o agente com um prompt arbitrário. No Opera Neon, o domínio oficial não impedia a execução de scripts de extensão. No Claude in Chrome, o alvo foi uma página de marketing em `claude.ai` que dispara prompts a partir de um atributo no HTML, alcançável por qualquer outra extensão.
+
+Os bounties passaram de US$ 20 mil: US$ 7 mil do Google, US$ 7 mil da Perplexity, US$ 5 mil da Microsoft, US$ 900 da Opera e US$ 600 da Anthropic. Um dia depois da divulgação, os fornecedores informaram que as cinco falhas estavam corrigidas, segundo o [NeoTeo](https://www.neoteo.com/en/september-17-update-says-vendors-had-remediated-all-five-bragjack-findings).
 
 ![Arte de capa da pesquisa BragJack — Forever Security](/images/posts/extensoes-chrome-edge-sequestram-ias/cover.jpg)
 
 *Forever Security — capa da pesquisa BragJack (crédito da fonte).*
 
-O BragJack é uma demonstração de pesquisa. Não existe um ataque em massa rodando na rua hoje. O invasor precisa que você tenha uma extensão comprometida já instalada no computador.
+## Por que isso não é só uma curiosidade
 
-O alerta que fica é estrutural. IAs ganharam poder de mexer nos seus arquivos e periféricos. Extensões de navegador continuam baratas de fazer e fáceis de instalar. Essa soma gerou uma superfície de ataque inteiramente nova.
+O BragJack foi uma demonstração de pesquisa. Não havia campanha em massa quando o estudo saiu, e o atacante precisa que você já tenha uma extensão comprometida instalada. O que faz o caso durar é a estrutura que ele expôs: IAs de navegador ganharam poder para ler arquivos, acionar câmera e agir em sites, enquanto extensões continuam baratas de publicar e fáceis de instalar.
+
+Há um detalhe que incomoda quem trabalha com defesa. O ataque não termina com código malicioso rodando solto: termina com software legítimo, assinado e atualizado, executando uma ordem. Ferramenta que procura arquivo suspeito no disco tem pouco a fazer diante disso.
+
+O outro recado é sobre prazo. As falhas foram corrigidas em janeiro e julho de 2026, meses antes da divulgação, mas correção só chega a quem atualiza. Quem ficou numa versão antiga seguiu exposto depois do patch existir.
 
 <Verdict overrated="confiar cegamente em extensões" underrated="manter o navegador enxuto e atualizado" />
 
 <Rule>
 Atualize o navegador e remova extensões que você não usa.
 </Rule>
+
+## O que fazer agora
+
+O Chrome estável está na versão 159.0.8154.112/.113 desde 17 de dezembro de 2026, segundo o [blog oficial de releases](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html). A atualização anterior, de 15 de dezembro, trouxe 236 correções de segurança, 22 delas críticas, como registrou o [Malwarebytes](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical). Se o seu navegador está atrás disso, o BragJack é o menor dos problemas.
+
+Para conferir, abra o menu de três pontos e vá em Ajuda, Sobre o Google Chrome. No Edge, a referência é ter passado de 150.0.4078.48. No Android, a atualização vem pela Play Store.
 
 ![Cobertura The Hacker News sobre o sequestro de IAs por extensão](/images/posts/extensoes-chrome-edge-sequestram-ias/inline-thn.jpg)
 
@@ -51,21 +78,13 @@ Atualize o navegador e remova extensões que você não usa.
 
 *Estadão / TecMundo — foto de capa da repercussão em PT.*
 
-A solução exige um novo hábito. Menos lixo no navegador e atualização em dia.
+A parte que depende de você é a lista de extensões. Abra a página de extensões e olhe uma por uma: nome que você não reconhece, item parado há meses e qualquer coisa que peça "ler e alterar todos os seus dados em todos os sites" sem precisar disso merece remoção. Extensão que só funciona em um site deve ter permissão só para aquele site.
+
+O hábito que resolve a maior parte do problema é o mais chato: menos extensões, atualização automática ligada e uma olhada na lista a cada mês. Enquanto os navegadores não fecharem de vez o caminho que deixa uma extensão dar ordens à IA embutida, o tamanho da sua lista é a medida real da sua superfície de ataque.
 
 ## Checklist
 
-- Atualize o Chrome para a versão 143.0.7499.192 ou superior.
+- Atualize o Chrome para 159.0.8154.112 ou superior.
 - Confirme se o Edge passou da versão 150.0.4078.48.
 - Apague extensões que não servem para nada.
-
-Uma extensão obscura nunca deve ter o mesmo nível de permissão que o assistente do seu navegador.
-
-## Fontes
-
-- https://forever.security/blog/bragjack-hijacking-5-browsers-via-built-in-ai-assistants/
-- https://thehackernews.com/2026/09/one-extension-could-hijack-ai.html
-- https://nvd.nist.gov/vuln/detail/CVE-2026-0628
-- https://www.estadao.com.br/tecmundo/ciberseguranca/extensoes-do-chrome-e-edge-abrem-brecha-para-roubar-controle-de-ias/
-
-The Zero.
+- Restrinja cada extensão aos sites em que ela realmente precisa rodar.
